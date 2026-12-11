@@ -20,7 +20,7 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 .bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(230,195,110,.55),rgba(230,195,110,0) 70%)}
 .frame{position:absolute;inset:44px;border:2px solid var(--line);border-radius:6px}
 .wm{position:absolute;top:150px;left:0;right:0;text-align:center;font-weight:600;font-size:26px;letter-spacing:5px;color:var(--mut)}
-.cam{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:250px 100px 420px;color:var(--fg)}
+.cam{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:230px 100px 590px;color:var(--fg)}
 .serif{font-family:'Playfair',serif;font-weight:600}
 .xl{font-size:132px;line-height:1.04;letter-spacing:-1.5px}
 .l{font-size:100px;line-height:1.08;letter-spacing:-1px}
@@ -83,6 +83,11 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 .cdebt{position:absolute;right:0;top:0;bottom:0;width:0;background:repeating-linear-gradient(135deg,#b3262e 0 18px,#c43a40 18px 36px)}
 .clabs{position:relative;height:60px;margin-top:18px}
 .clabs div{position:absolute;font-weight:700;font-size:32px;white-space:nowrap}
+.sbt-wrap{position:absolute;left:60px;right:60px;top:1380px;z-index:80;text-align:center;pointer-events:none}
+.sbt{display:inline-block;max-width:960px;padding:18px 32px;border-radius:24px;background:rgba(8,16,34,.80);box-shadow:0 10px 40px rgba(0,0,0,.25);font-weight:800;font-size:48px;line-height:1.3;color:#fff}
+.sbt .w{display:inline-block;margin:0 .16em;will-change:transform}
+.sbt .w.g{color:#f3cf6b;text-shadow:0 0 18px rgba(243,207,107,.45)}
+.sbt .w.r{background:#e5484d;color:#fff;padding:0 .22em;border-radius:10px}
 #overlay{position:absolute;inset:0;pointer-events:none;z-index:90}
 #grain{position:absolute;inset:-60px;background:url('grain.png');background-size:540px 960px;mix-blend-mode:overlay;opacity:.18}
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,transparent 60%,rgba(0,0,0,.16) 100%)}
@@ -221,6 +226,7 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
   </div>
 </section>
 
+<div class="sbt-wrap"><div class="sbt" id="cap"></div></div>
 <div id="overlay"><div id="leak"></div><div id="alarm"></div><div id="grain"></div><div id="vig"></div></div>
 <div id="prog"></div>
 
@@ -328,6 +334,35 @@ function render(t){
     if(sc.dataset.fx) FX[sc.dataset.fx](sc,lt);
   });
 }
-window.render=render; render(0);
+
+// legendas animadas: *palavra* = destaque dourado, !palavra! = alerta vermelho, _ une palavras
+const CAPS=[[0.15,2.4,"Atenção: uma PEC aprovada no Senado"],[2.4,4.45,"pode !suspender! o pagamento do seu precatório."],
+[4.75,7.3,"A *PEC_26/2026* já passou pelo Senado"],[7.3,9.65,"e agora será votada na *Câmara*."],
+[9.95,12.3,"*Mudança_1:* o CNJ pode revisar o precatório"],[12.3,14.4,"e o pagamento fica !suspenso!"],[14.4,16.45,"!sem_prazo! para terminar."],
+[16.75,18.9,"*Cessionários*, atenção:"],[18.9,21.45,"a !falta_de_comunicação! da cessão está entre as hipóteses."],
+[21.75,23.5,"*Mudança_2:* câmara de conciliação"],[23.5,25.2,"Hoje, o deságio vai até *40%*."],[25.2,26.9,"Com a PEC, !sem_teto! expresso,"],[26.9,28.45,"e o acordo depende da *adesão* do credor."],
+[28.75,31.3,"*Mudança_3:* compensação obrigatória"],[31.3,34.65,"Ente credor com dívidas vencidas tem o precatório !abatido!."],
+[34.95,37.1,"O Ministério da Fazenda estima"],[37.1,39.05,"*R$_15_bilhões* a menos em 2027."],
+[39.35,41.9,"Atenção: a PEC ainda !não_é_lei!."],[41.9,45.1,"Comente *“PEC”* ou me chame no *WhatsApp*."]];
+const capEl=document.getElementById('cap');let capIdx=-1;
+function buildCap(txt){capEl.innerHTML=txt.split(' ').map(w=>{let c='';if(/^\*.*\*[.,:]?$/.test(w)){c='g';w=w.replace(/\*/g,'')}else if(/^!.*![.,:]?$/.test(w)){c='r';w=w.replace(/!/g,'')}return `<span class="w ${c}">${w.replace(/_/g,' ')}</span>`}).join('')}
+function renderCap(t){
+  const k=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);
+  const wrap=capEl.parentElement;
+  if(k<0){wrap.style.opacity=0;return}
+  if(k!==capIdx){buildCap(CAPS[k][2]);capIdx=k}
+  const [a,b]=CAPS[k],lt=t-a;
+  const out=clamp((t-(b-0.18))/0.18);
+  wrap.style.opacity=1-out;wrap.style.transform=`translateY(${-out*14}px)`;
+  capEl.style.transform=`scale(${0.94+0.06*eo(clamp(lt/0.25))})`;
+  capEl.style.opacity=clamp(lt/0.12);
+  capEl.querySelectorAll('.w').forEach((w,i)=>{
+    const p=clamp((lt-0.05-i*0.085)/0.28),e=eo(p);
+    w.style.opacity=clamp(p*2);
+    const pop=(w.classList.contains('r')||w.classList.contains('g'))?(1+0.08*Math.sin(Math.PI*p)):1;
+    w.style.transform=`translateY(${(1-e)*22}px) scale(${pop})`;
+  });
+}
+const _base=render; window.render=function(t){_base(t);renderCap(t)}; window.render(0);
 </script>
 </body></html>
