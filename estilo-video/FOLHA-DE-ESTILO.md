@@ -10,22 +10,32 @@
 
 Medições feitas com FFmpeg (cortes, volume, cores) e Whisper (fala e pausas). Fontes e efeitos foram identificados pela observação dos quadros; quando não é possível confirmar o nome exato de uma fonte, isso está indicado.
 
-{{TABELA}}
+| Vídeo | Duração | Fala | Trocas de cena | Legenda | Cores | Motion de destaque |
+|---|---|---|---|---|---|---|
+| 1. @tiagolemosx | 26 s | 3,1 palavras/s | 6 | Branca, 1 a 2 palavras, palavra final em lilás | Roxo e lilás neon | Texto atrás do apresentador, letreiro animado, moldura 3D, mosaico de telas |
+| 2. @tiagolemosx | 110 s | 2,9 palavras/s | 8 | Uma palavra por vez, branca com sombra | Madeira e vermelho quente, telas claras | Tela dividida com ilustração no alto, troca de figurino por personagem, selo "conteúdo ilustrativo" |
+| 3. @dailton_rolim | 68 s | 4,3 palavras/s | 1 | Frase inteira em 2 linhas, branca, pequena | Cor natural, sem tratamento | Prints de perfis como prova, seta vermelha, lista numerada |
+| 4. @tiagolemosx | 53 s | 3,5 palavras/s | 4 | Branca, 2 a 3 palavras | Laranja quente e telas azuis | Gravação da tela do editor, mostrando os bastidores |
+| 5. @oandrenuneu | 55 s | 3,4 palavras/s | 0 | Acumula palavra a palavra, palavra atual em lilás | Magenta e roxo | Painel "editando ao vivo", caixas de reconhecimento facial, contorno luminoso, onda sonora, cartão de mensagem direta |
 
 ### O que os cinco têm em comum
 
 1. **Apresentador falando para a câmera**, em formato vertical 9:16, enquadrado do peito para cima e centralizado.
-2. **Gancho escrito nos primeiros 1 a 3 segundos**, no alto da tela, em letras sem serifa muito grossas. Em três deles o gancho é em caixa alta com duas cores; em dois, é um cartão branco arredondado com texto preto.
-3. **Legenda dinâmica curta**, de 1 a 4 palavras por vez, em branco com sombra, posicionada entre o meio e o terço inferior da tela, acima da interface do Instagram. A maioria destaca uma palavra com cor diferente.
-4. **Poucos cortes de cena e muitas camadas por cima.** A detecção encontrou entre 0 e 8 trocas de cena por vídeo; o ritmo vem de cartões, janelas, imagens de apoio e textos que entram sobre o apresentador.
-5. **Fala corrida, sem respiros longos.** Entre 2,9 e 3,1 palavras por segundo, com a maior pausa abaixo de 0,8 segundo, o que indica remoção cuidadosa das pausas.
-6. **Fundo sonoro e efeitos de transição.** Nas pausas da fala o som não cai a silêncio (fica entre -26 e -38 dBFS), e há ruídos agudos curtos coincidindo com as trocas de cena, compatíveis com efeitos de passagem (whoosh). Esta conclusão vem da medição do áudio, não de audição.
-7. **Volume final próximo de -17 LUFS** em todos, medido sobre gravações de tela.
+2. **Gancho visual nos primeiros 1 a 3 segundos**, no alto da tela. Os vídeos 1 e 5 usam caixa alta em letras sem serifa muito grossas, com duas cores; os vídeos 2 e 4 usam um cartão branco arredondado com texto preto e emoji; o vídeo 3 abre com o print de um perfil como prova.
+3. **Legenda dinâmica curta**, de 1 a 4 palavras por vez, em branco com sombra, posicionada entre o meio e o terço inferior da tela, acima da interface do Instagram. Os vídeos 1 e 5 destacam uma palavra com cor diferente; os demais usam somente o branco.
+4. **Poucos cortes de cena e muitas camadas por cima.** A detecção encontrou entre 0 e 8 trocas completas de cena por vídeo; o ritmo vem de cartões, janelas, imagens de apoio e textos que entram sobre o apresentador.
+5. **Fala corrida, sem respiros longos.** Entre 2,9 e 4,3 palavras por segundo, com a maior pausa de cada vídeo abaixo de 0,8 segundo, o que indica remoção cuidadosa das pausas.
+6. **Fundo sonoro e efeitos de transição.** Nas pausas da fala o som não cai a silêncio (a média das pausas fica entre -21 e -36 dBFS, enquanto a voz fica perto de -17 dBFS), e há ruídos agudos curtos coincidindo com as trocas de cena, compatíveis com efeitos de passagem (whoosh). Esta conclusão vem da medição do áudio, não de audição.
+7. **Volume final entre -16,7 e -17,3 LUFS** em todos, medido sobre gravações de tela.
 8. **Chamada para ação no fim**, sempre visual e falada ao mesmo tempo.
 
 ### O diferencial de cada um
 
-{{DIFERENCIAIS}}
+* **Vídeo 1:** o mais denso. Muda de camada a cada um ou dois segundos e usa o recurso de texto atrás do apresentador, que dá profundidade. É o mais "tecnológico" dos cinco.
+* **Vídeo 2:** o mais didático. Divide a tela, com uma ilustração explicativa no alto e o apresentador embaixo, e marca as simulações como "conteúdo ilustrativo". O gancho é um cartão branco com emoji.
+* **Vídeo 3:** o mais cru e pessoal. Gravado no carro, sem tratamento de cor, com legenda simples. A força está na prova: prints de perfis e números reais, com seta vermelha apontando. É também o de fala mais rápida.
+* **Vídeo 4:** mostra os bastidores, filmando a tela do computador durante a edição. O efeito é de transparência e demonstração.
+* **Vídeo 5:** o mais elaborado na legenda, que se monta palavra por palavra com a palavra falada em destaque. Usa estética de painel técnico, com cronômetro e rótulos em fonte monoespaçada, e termina com um cartão simulando mensagem direta.
 
 ---
 
@@ -38,6 +48,12 @@ A Visalto trata de dinheiro e de processos judiciais, de modo que o vídeo preci
 * **Todo número aparece com a fonte na tela.** Valor, prazo, percentual ou decisão judicial só entram acompanhados de um pequeno selo indicando de onde vieram. Sem fonte comprovada, o número não entra.
 * **Simulações são marcadas como "exemplo ilustrativo".**
 * **Cor do mar de Maceió** como cor de destaque, em lugar do roxo e do magenta neon, que são comuns a três das cinco referências.
+
+### Prévia visual
+
+Os três quadros abaixo mostram, com uma silhueta no lugar do apresentador, como ficam o gancho, a legenda e o cartão de dado com a chamada final. A faixa listrada indica a área ocupada pela interface do Instagram.
+
+![prévia](previa-estilo.png)
 
 ### 2.2 Formato
 
