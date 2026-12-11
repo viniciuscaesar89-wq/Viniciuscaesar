@@ -1,6 +1,6 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
-**Situação:** PROPOSTA, aguardando aprovação de Vinicius Caesar.
+**Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
 **Versão:** 1.1, de 11/12/2026.
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
