@@ -1,208 +1,302 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <style>
+@font-face{font-family:'Playfair';src:url('fonts/PlayfairDisplay.ttf');font-weight:400 900;font-style:normal}
+@font-face{font-family:'Playfair';src:url('fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#070d1a}
-body{font-family:'Inter',sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
-#stage{position:absolute;inset:0;overflow:hidden}
-#bg{position:absolute;inset:-200px;background:
-  radial-gradient(circle at 20% 20%,rgba(245,184,0,.16),transparent 40%),
-  radial-gradient(circle at 80% 75%,rgba(40,90,220,.28),transparent 45%),
-  linear-gradient(180deg,#0a1428,#070d1a)}
-#grid{position:absolute;inset:-100px;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
-#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:50}
-#redglow{position:absolute;inset:0;box-shadow:inset 0 0 220px rgba(255,40,40,.0);z-index:40;pointer-events:none}
-#prog{position:absolute;top:0;left:0;height:12px;background:linear-gradient(90deg,#f5b800,#ffd84d);z-index:60}
-#brand{position:absolute;top:150px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:8px;font-size:26px;color:rgba(255,255,255,.55);z-index:30}
-#brand b{color:#f5b800}
-.scene{position:absolute;inset:0;padding:230px 90px 400px 90px;display:none;flex-direction:column;justify-content:center}
-.a{will-change:transform,opacity}
-.pill{display:inline-block;padding:16px 30px;border-radius:60px;font-weight:800;font-size:34px;letter-spacing:2px}
-.red{background:#ff2d3d;color:#fff}
-.gold{background:#f5b800;color:#0a1428}
-.ghost{border:3px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}
-h1{font-weight:900;font-size:92px;line-height:1.04;letter-spacing:-2px}
-h2{font-weight:900;font-size:76px;line-height:1.06;letter-spacing:-1.5px}
-p.b{font-weight:600;font-size:50px;line-height:1.3;color:rgba(255,255,255,.92)}
-p.s{font-weight:600;font-size:38px;line-height:1.35;color:rgba(255,255,255,.7)}
-.hl{color:#f5b800}
-.hr{color:#ff3b4a}
-.mark,.markr{white-space:nowrap}
-.mark{background:#f5b800;color:#0a1428;padding:0 12px;border-radius:8px}
-.markr{background:#ff2d3d;color:#fff;padding:0 12px;border-radius:8px}
-.card{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-radius:34px;padding:38px 42px}
-.mt20{margin-top:20px}.mt30{margin-top:30px}.mt40{margin-top:40px}.mt60{margin-top:60px}
-/* documento */
-#doc{position:relative;width:600px;height:500px;margin:60px auto 0;background:#f4f1e8;border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.5);padding:46px;color:#1a2238}
-#doc .t{font-weight:900;font-size:50px;letter-spacing:2px}
-#doc .l{height:18px;background:#d5d0c2;border-radius:9px;margin-top:26px}
-#doc .v{white-space:nowrap;font-weight:800;font-size:36px;margin-top:40px}
-#stamp{position:absolute;left:50%;top:56%;font-weight:900;font-size:104px;color:#ff2d3d;border:12px solid #ff2d3d;border-radius:20px;padding:4px 30px;letter-spacing:4px;background:rgba(244,241,232,.75)}
-.vote{display:flex;gap:30px;margin-top:50px}
-.vote .card{flex:1;text-align:center}
-.vote .k{font-weight:800;font-size:32px;color:rgba(255,255,255,.65);letter-spacing:2px}
-.vote .n{font-weight:900;font-size:110px;line-height:1.1}
-.vote .n i{font-style:normal;color:rgba(255,255,255,.35);font-size:70px}
-.cmp{display:flex;gap:26px;margin-top:44px}
-.cmp .card{flex:1}
-.cmp .k{font-weight:800;font-size:30px;letter-spacing:3px}
-.cmp .n{font-weight:900;font-size:64px;margin-top:10px;line-height:1.05}
-.cmp .d{font-weight:600;font-size:32px;margin-top:14px;color:rgba(255,255,255,.8);line-height:1.3}
-.eq{display:flex;align-items:center;justify-content:space-between;margin-top:46px}
-.eq .card{padding:30px 20px;text-align:center;width:390px;white-space:nowrap}
-.eq .n{font-weight:900;font-size:56px}
-.eq .k{font-weight:700;font-size:26px;color:rgba(255,255,255,.65);margin-top:6px}
-.eq .op{font-weight:900;font-size:80px;color:rgba(255,255,255,.5)}
-.track{position:relative;height:120px;margin-top:56px;border-radius:60px;background:rgba(255,255,255,.08);overflow:hidden}
-.track .fill{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#2b7bff,#5fa0ff);border-radius:60px}
-.track .lab{position:absolute;inset:0;display:flex;align-items:center;padding-left:40px;font-weight:900;font-size:44px;letter-spacing:2px}
-.pause{position:absolute;right:30px;top:20px;width:80px;height:80px;border-radius:50%;background:#ff2d3d;display:flex;align-items:center;justify-content:center;gap:12px}
-.pause span{width:14px;height:36px;background:#fff;border-radius:3px}
-.big{white-space:nowrap;font-weight:900;font-size:124px;line-height:1;letter-spacing:-4px}
-.quote{border-left:12px solid #ff2d3d;padding-left:34px}
-.btn{display:inline-block;background:#f5b800;color:#0a1428;font-weight:900;font-size:78px;padding:26px 70px;border-radius:30px;box-shadow:0 20px 60px rgba(245,184,0,.35)}
-.center{text-align:center}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#06101f}
+body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.cream{--r:#b3262e;--fg:#13213b;--g:#a8822e;--mut:rgba(19,33,59,.6);--line:rgba(168,130,46,.45)}
+.navy{--r:#e5484d;--fg:#f4eee2;--g:#d9b45e;--mut:rgba(244,238,226,.62);--line:rgba(217,180,94,.35)}
+.bg{position:absolute;inset:0}
+.cream .bg{background:radial-gradient(ellipse at 50% 42%,#fffbf3 0%,#f7f0e2 55%,#ecdfc4 100%)}
+.navy .bg{background:radial-gradient(ellipse at 50% 40%,#12264a 0%,#0a1730 55%,#050c19 100%)}
+.glow{position:absolute;width:1400px;height:1400px;border-radius:50%;left:-160px;top:200px}
+.cream .glow{background:radial-gradient(circle,rgba(214,176,92,.22),transparent 60%)}
+.navy .glow{background:radial-gradient(circle,rgba(217,180,94,.16),transparent 60%)}
+.sweep{position:absolute;top:-400px;width:520px;height:2800px;transform-origin:center;opacity:.0}
+.navy .sweep{background:linear-gradient(90deg,transparent,rgba(240,205,130,.10),transparent);opacity:1}
+.bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(230,195,110,.55),rgba(230,195,110,0) 70%)}
+.frame{position:absolute;inset:44px;border:2px solid var(--line);border-radius:6px}
+.wm{position:absolute;top:150px;left:0;right:0;text-align:center;font-weight:700;font-size:24px;letter-spacing:12px;color:var(--mut)}
+.wm b{color:var(--g);font-weight:700}
+.edge{position:absolute;left:0;right:0;height:4px;background:linear-gradient(90deg,transparent,#e8c879,transparent);box-shadow:0 0 30px 6px rgba(232,200,121,.6);z-index:5}
+.cam{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:250px 100px 400px;color:var(--fg)}
+.serif{font-family:'Playfair',serif;font-weight:600}
+.xl{font-size:128px;line-height:1.04;letter-spacing:-1.5px}
+.l{font-size:98px;line-height:1.08;letter-spacing:-1px}
+.m{font-size:76px;line-height:1.14;letter-spacing:-.5px}
+.em{font-style:italic;color:var(--g)}
+.scene .alert{color:var(--r)}
+.pause.alert span{background:var(--r);box-shadow:0 0 40px rgba(229,72,77,.45)}
+.scene .hair.alert{background:var(--r)}
+.sub{font-weight:500;font-size:44px;line-height:1.42;color:var(--mut)}
+.lab{font-weight:700;font-size:28px;letter-spacing:10px;text-transform:uppercase;color:var(--g)}
+.caps{font-weight:700;font-size:42px;letter-spacing:6px;text-transform:uppercase;color:var(--g)}
+.ln{display:block;overflow:hidden;padding:0 0 .12em;margin-bottom:-.12em}
+.ln>.in{display:inline-block;will-change:transform}
+.hair{height:3px;width:200px;background:var(--g);transform-origin:left center}
+.c{text-align:center}.c .hair{margin-left:auto;margin-right:auto;transform-origin:center}
+.mt1{margin-top:24px}.mt2{margin-top:44px}.mt3{margin-top:70px}
+.num{font-family:'Playfair',serif;font-weight:700;font-size:290px;line-height:.85;color:transparent;-webkit-text-stroke:3px var(--g)}
+.votes{display:flex;align-items:center;justify-content:center;gap:70px}
+.vote{text-align:center}
+.vote .v{font-family:'Playfair',serif;font-weight:600;font-size:150px;line-height:1}
+.vote .v i{font-style:italic;color:var(--g);font-size:90px;margin:0 14px}
+.vdiv{width:3px;height:250px;background:var(--g);transform-origin:center}
+.pause{display:flex;gap:44px;justify-content:center;height:190px;align-items:flex-end}
+.pause span{width:46px;height:190px;background:var(--g);border-radius:8px;transform-origin:bottom}
+.stack{display:grid}.stack>*{grid-area:1/1}
+.big{font-family:'Playfair',serif;font-weight:700;font-size:190px;line-height:1;letter-spacing:-3px}
+#overlay{position:absolute;inset:0;pointer-events:none;z-index:90}
+#grain{position:absolute;inset:-60px;background:url('grain.png');background-size:540px 960px;mix-blend-mode:overlay;opacity:.2}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,transparent 60%,rgba(0,0,0,.16) 100%)}
+#prog{position:absolute;top:0;left:0;height:6px;background:linear-gradient(90deg,#a8822e,#e8c879);z-index:95}
 </style></head>
-<body><div id="stage">
-<div id="bg"></div><div id="grid"></div>
+<body>
+
+<!-- 1 GANCHO -->
+<section class="scene navy" data-s="0" data-e="3.4">
+  <div class="cam c">
+    <div class="lab a" data-k="none">PEC 26/2026 · aprovada no Senado</div>
+    <div class="serif xl mt2">
+      <span class="ln a" data-k="none"><span class="in">Seu precatório</span></span>
+      <span class="ln a" data-k="none"><span class="in">pode ser</span></span>
+      <span class="ln a" data-k="hero"><span class="in em alert" style="font-size:150px">suspenso.</span></span>
+    </div>
+    <div class="hair alert a mt3" data-t="1.3" data-k="draw"></div>
+    <div class="caps alert a mt2" data-t="1.55" data-k="track">E sem prazo para acabar</div>
+  </div>
+</section>
+
+<!-- 2 PEC -->
+<section class="scene cream" data-s="3.4" data-e="6.6">
+  <div class="cam c">
+    <div class="lab a" data-t="0.25" data-k="track" style="font-size:24px">Proposta de Emenda à Constituição</div>
+    <div class="serif xl mt2"><span class="ln a" data-t="0.4"><span class="in">PEC <span class="em">26</span>/2026</span></span></div>
+    <div class="hair a mt2" data-t="0.9" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.1" data-k="fade">Aprovada pelo Senado em<br>10 de dezembro de 2026.</div>
+  </div>
+</section>
+
+<!-- 3 PLACAR -->
+<section class="scene cream" data-s="6.6" data-e="10">
+  <div class="cam c">
+    <div class="lab a" data-t="0.1" data-k="track">Placar no Senado</div>
+    <div class="votes mt3">
+      <div class="vote a" data-t="0.3" data-k="fade"><div class="v"><span class="cnt" data-t="0.3" data-to="68">68</span><i>x</i><span class="cnt" data-t="0.3" data-to="7">7</span></div><div class="lab mt1" style="color:var(--mut)">1º turno</div></div>
+      <div class="vdiv a" data-t="0.5" data-k="growy"></div>
+      <div class="vote a" data-t="0.7" data-k="fade"><div class="v"><span class="cnt" data-t="0.7" data-to="66">66</span><i>x</i><span class="cnt" data-t="0.7" data-to="8">8</span></div><div class="lab mt1" style="color:var(--mut)">2º turno</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 CAMARA -->
+<section class="scene navy" data-s="10" data-e="13.2">
+  <div class="cam c">
+    <div class="serif l">
+      <span class="ln a" data-t="0.35"><span class="in">Agora, a palavra</span></span>
+      <span class="ln a" data-t="0.5"><span class="in">é da <span class="em">Câmara.</span></span></span>
+    </div>
+    <div class="hair a mt2" data-t="1.0" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.2" data-k="fade">Três mudanças afetam diretamente<br>os precatórios.</div>
+  </div>
+</section>
+
+<!-- 5 MUDANCA 01 -->
+<section class="scene cream" data-s="13.2" data-e="16.6">
+  <div class="cam">
+    <div class="num a" data-t="0.2" data-k="clip">01</div>
+    <div class="serif l mt2">
+      <span class="ln a" data-t="0.55"><span class="in">Incidente de</span></span>
+      <span class="ln a" data-t="0.7"><span class="in em">conformidade</span></span>
+    </div>
+    <div class="hair a mt2" data-t="1.1" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.3" data-k="fade">Revisão do precatório em colegiado<br>do CNJ, com participação do Executivo.</div>
+  </div>
+</section>
+
+<!-- 6 SUSPENSO -->
+<section class="scene navy" data-s="16.6" data-e="20.2">
+  <div class="cam c">
+    <div class="pause alert"><span class="a" data-t="0.3" data-k="growy"></span><span class="a" data-t="0.45" data-k="growy"></span></div>
+    <div class="serif l mt3">
+      <span class="ln a" data-t="0.8"><span class="in">O pagamento</span></span>
+      <span class="ln a" data-t="0.95"><span class="in">fica <span class="em alert">suspenso.</span></span></span>
+    </div>
+    <div class="caps alert a mt2" data-t="1.7" data-k="track">Sem prazo máximo definido</div>
+  </div>
+</section>
+
+<!-- 7 CESSAO -->
+<section class="scene cream" data-s="20.2" data-e="23.4">
+  <div class="cam">
+    <div class="lab alert a" data-t="0.3" data-k="track">Atenção, cessionários</div>
+    <div class="serif m mt2">
+      <span class="ln a" data-t="0.5"><span class="in">Uma das hipóteses é a</span></span>
+      <span class="ln a" data-t="0.65"><span class="in em alert">falta de comunicação</span></span>
+      <span class="ln a" data-t="0.8"><span class="in">da cessão.</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- 8 MUDANCA 02 -->
+<section class="scene cream" data-s="23.4" data-e="26.8">
+  <div class="cam">
+    <div class="num a" data-t="0.2" data-k="clip">02</div>
+    <div class="serif l mt2">
+      <span class="ln a" data-t="0.55"><span class="in">Câmara de</span></span>
+      <span class="ln a" data-t="0.7"><span class="in em">conciliação</span></span>
+    </div>
+    <div class="hair a mt2" data-t="1.1" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.3" data-k="fade">Para precatórios de elevado valor<br>devidos pela União.</div>
+  </div>
+</section>
+
+<!-- 9 DESAGIO -->
+<section class="scene navy" data-s="26.8" data-e="31">
+  <div class="cam c">
+    <div class="stack">
+      <div>
+        <div class="lab a" data-t="0.3" data-x="1.95" data-k="track">Hoje, nos acordos diretos</div>
+        <div class="big mt2"><span class="ln a" data-t="0.45" data-x="1.95"><span class="in">até <span class="em">40%</span></span></span></div>
+        <div class="sub a mt1" data-t="0.8" data-x="1.95" data-k="fade">de deságio máximo</div>
+      </div>
+      <div>
+        <div class="lab alert a" data-t="2.35" data-k="track">Com a PEC</div>
+        <div class="big mt2"><span class="ln a" data-t="2.5"><span class="in em alert">sem teto</span></span></div>
+        <div class="sub a mt1" data-t="2.85" data-k="fade">deságio mínimo, sem limite expresso.<br>O acordo depende da adesão do credor.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 MUDANCA 03 -->
+<section class="scene cream" data-s="31" data-e="34.4">
+  <div class="cam">
+    <div class="num a" data-t="0.2" data-k="clip">03</div>
+    <div class="serif l mt2">
+      <span class="ln a" data-t="0.55"><span class="in">Compensação</span></span>
+      <span class="ln a" data-t="0.7"><span class="in em">obrigatória</span></span>
+    </div>
+    <div class="hair a mt2" data-t="1.1" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.3" data-k="fade">Precatórios de Estados, DF e municípios<br>abatidos de dívidas com outros entes.</div>
+  </div>
+</section>
+
+<!-- 11 NUMERO -->
+<section class="scene navy" data-s="34.4" data-e="37.8">
+  <div class="cam c">
+    <div class="lab a" data-t="0.25" data-k="track">Impacto estimado</div>
+    <div class="big mt2"><span class="ln a" data-t="0.4"><span class="in">R$ <span class="em"><span class="cnt" data-t="0.4" data-to="15" data-d="1.3">15</span> bi</span></span></span></div>
+    <div class="sub a mt2" data-t="1.0" data-k="fade">a menos em pagamentos<br>de precatórios em 2027.</div>
+    <div class="lab a mt3" data-t="1.5" data-k="fade" style="font-size:22px;letter-spacing:6px;color:var(--mut)">Estimativa do Ministério da Fazenda</div>
+  </div>
+</section>
+
+<!-- 12 NAO E LEI -->
+<section class="scene cream" data-s="37.8" data-e="40.6">
+  <div class="cam c">
+    <div class="serif xl">
+      <span class="ln a" data-t="0.35"><span class="in">Ainda <span class="em alert">não</span></span></span>
+      <span class="ln a" data-t="0.5"><span class="in">é lei.</span></span>
+    </div>
+    <div class="hair a mt2" data-t="0.95" data-k="draw"></div>
+    <div class="sub a mt2" data-t="1.1" data-k="fade">Falta a votação na Câmara,<br>em dois turnos.</div>
+  </div>
+</section>
+
+<!-- 13 CTA -->
+<section class="scene navy" data-s="40.6" data-e="44.6" data-last="1">
+  <div class="cam c">
+    <div class="sub a" data-t="0.35" data-k="fade" style="color:var(--fg)">Tem precatório?</div>
+    <div class="lab a mt3" data-t="0.7" data-k="track">Comente</div>
+    <div class="big mt1"><span class="ln a" data-t="0.85"><span class="in em">“PEC”</span></span></div>
+    <div class="sub a mt2" data-t="1.4" data-k="fade">e eu explico como isso<br>afeta o seu caso.</div>
+    <div class="hair a mt3" data-t="2.0" data-k="draw"></div>
+    <div class="lab a mt2" data-t="2.2" data-k="track" style="color:var(--fg)">Visalto <span style="color:var(--g)">Precatórios</span></div>
+  </div>
+</section>
+
+<div id="overlay"><div id="grain"></div><div id="vig"></div></div>
 <div id="prog"></div>
-<div id="brand">VISALTO <b>PRECATÓRIOS</b></div>
 
-<!-- CENA 1: GANCHO -->
-<div class="scene" data-s="0" data-e="3.3" data-noin="1">
-  <div class="a" data-t="0" data-k="none"><span class="pill red">ATENÇÃO, CREDOR DE PRECATÓRIO</span></div>
-  <h1 class="a mt30" data-t="0" data-k="none">O Senado aprovou uma PEC que pode <span class="markr">suspender</span> o seu pagamento</h1>
-  <div id="doc" class="a" data-t="0" data-k="float">
-    <div class="t">PRECATÓRIO</div>
-    <div class="l" style="width:90%"></div><div class="l" style="width:70%"></div><div class="l" style="width:82%"></div>
-    <div class="v">Valor: R$ ●●●.●●●,●●</div>
-    <div id="stamp" class="a" data-t="0.4" data-k="stamp">SUSPENSO</div>
-  </div>
-  <h2 class="a mt40 center hr" data-t="1.25" data-k="pop">SEM PRAZO PARA ACABAR.</h2>
-  <p class="s a mt20 center" data-t="2.0" data-k="up">Fica até o final: o deságio pode não ter teto.</p>
-</div>
-
-<!-- CENA 2: O QUE É -->
-<div class="scene" data-s="3.3" data-e="9.2">
-  <div class="a" data-t="0.05" data-k="up"><span class="pill ghost">ENTENDA RÁPIDO</span></div>
-  <div class="big a mt40 hl" data-t="0.2" data-k="pop">PEC 26/2026</div>
-  <p class="b a mt30" data-t="0.7" data-k="up">A chamada <b class="hl">PEC do ajuste fiscal</b> foi aprovada pelo Senado em <b>10/12/2026</b>.</p>
-  <div class="vote">
-    <div class="card a" data-t="1.4" data-k="up"><div class="k">1º TURNO</div><div class="n"><span class="cnt" data-t="1.5" data-to="68" data-d="0.8">68</span> <i>x</i> <span class="cnt" data-t="1.5" data-to="7" data-d="0.8">7</span></div></div>
-    <div class="card a" data-t="1.8" data-k="up"><div class="k">2º TURNO</div><div class="n"><span class="cnt" data-t="1.9" data-to="66" data-d="0.8">66</span> <i>x</i> <span class="cnt" data-t="1.9" data-to="8" data-d="0.8">8</span></div></div>
-  </div>
-  <p class="b a mt60" data-t="3.0" data-k="up">E já seguiu para a <span class="mark">Câmara dos Deputados</span>.</p>
-  <p class="s a mt30" data-t="3.8" data-k="up">São 3 mudanças que mexem diretamente com precatórios:</p>
-</div>
-
-<!-- CENA 3: MUDANÇA 1 -->
-<div class="scene" data-s="9.2" data-e="16.2">
-  <div class="a" data-t="0.05" data-k="up"><span class="pill gold">MUDANÇA 1 DE 3</span></div>
-  <h2 class="a mt30" data-t="0.2" data-k="up">Incidente de <span class="hl">conformidade</span></h2>
-  <p class="b a mt30" data-t="0.7" data-k="up">O precatório pode passar por revisão em um colegiado do <b>CNJ</b>, com participação do <b>Poder Executivo</b>.</p>
-  <div class="track a" data-t="1.6" data-k="up"><div class="fill" data-t="1.8" data-w="62"></div><div class="lab">PAGAMENTO</div><div class="pause a" data-t="3.0" data-k="stamp"><span></span><span></span></div></div>
-  <p class="b a mt40" data-t="3.2" data-k="up">Enquanto isso, o pagamento fica <span class="markr">suspenso</span> e a PEC <b class="hr">não fixa prazo máximo</b>.</p>
-  <p class="s a mt40" data-t="4.4" data-k="up">Entre as hipóteses: erro de cálculo, duplicidade, divergência de valor e <b class="hl">falta de comunicação da cessão</b>.</p>
-</div>
-
-<!-- CENA 4: MUDANÇA 2 -->
-<div class="scene" data-s="16.2" data-e="24.2">
-  <div class="a" data-t="0.05" data-k="up"><span class="pill gold">MUDANÇA 2 DE 3</span></div>
-  <h2 class="a mt30" data-t="0.2" data-k="up">Câmara de <span class="hl">conciliação</span></h2>
-  <p class="b a mt30" data-t="0.7" data-k="up">Para precatórios de <b>elevado valor</b> devidos pela União, antes de entrarem no orçamento.</p>
-  <div class="cmp">
-    <div class="card a" data-t="1.7" data-k="up"><div class="k" style="color:#7fb0ff">HOJE</div><div class="n">até 40%</div><div class="d">de deságio máximo nos acordos diretos</div></div>
-    <div class="card a" data-t="2.5" data-k="up" style="border-color:#ff2d3d;background:rgba(255,45,61,.12)"><div class="k hr">COM A PEC</div><div class="n">sem teto</div><div class="d">percentual <b>mínimo</b> de deságio, sem limite expresso</div></div>
-  </div>
-  <p class="b a mt40" data-t="4.0" data-k="up">O acordo depende da <span class="mark">adesão do credor</span>.</p>
-  <p class="s a mt30" data-t="4.9" data-k="up">Sem acordo homologado até 30 de junho, o precatório segue para o orçamento do ano seguinte.</p>
-</div>
-
-<!-- CENA 5: MUDANÇA 3 -->
-<div class="scene" data-s="24.2" data-e="30.4">
-  <div class="a" data-t="0.05" data-k="up"><span class="pill gold">MUDANÇA 3 DE 3</span></div>
-  <h2 class="a mt30" data-t="0.2" data-k="up">Compensação <span class="hl">obrigatória</span></h2>
-  <p class="b a mt30" data-t="0.7" data-k="up">Estados, DF e municípios com dívidas vencidas com outros entes terão o precatório <b>abatido</b> dessas dívidas.</p>
-  <div class="eq">
-    <div class="card a" data-t="1.7" data-k="pop"><div class="n">R$ 100 mi</div><div class="k">precatório</div></div>
-    <div class="op a" data-t="2.0" data-k="pop">−</div>
-    <div class="card a" data-t="2.2" data-k="pop" ><div class="n hr">R$ 60 mi</div><div class="k">dívida</div></div>
-  </div>
-  <div class="center a mt30" data-t="2.8" data-k="pop"><div class="card" style="display:inline-block;padding:26px 60px;border-color:#f5b800"><span class="n" style="font-weight:900;font-size:64px" >= <span class="hl">R$ 40 mi</span> a receber</span></div></div>
-  <p class="s a mt20 center" data-t="2.9" data-k="up">Exemplo ilustrativo</p>
-  <p class="b a mt40" data-t="3.8" data-k="up">E atenção: os <span class="markr">alimentares</span> não foram excluídos expressamente da proposta.</p>
-</div>
-
-<!-- CENA 6: NÚMEROS -->
-<div class="scene" data-s="30.4" data-e="36.4">
-  <div class="a" data-t="0.05" data-k="up"><span class="pill ghost">POR QUE ISSO IMPORTA</span></div>
-  <div class="big a mt40 hl" data-t="0.25" data-k="pop">R$ <span class="cnt" data-t="0.3" data-to="15" data-d="1.0">15</span> bi</div>
-  <p class="b a mt20" data-t="0.8" data-k="up">a menos em pagamentos de precatórios só em <b>2027</b>, segundo estimativa do Ministério da Fazenda.</p>
-  <p class="b a mt30" data-t="1.9" data-k="up">De 2027 a 2030: <span class="mark">R$ 63,5 bilhões</span>.</p>
-  <div class="quote a mt60" data-t="3.0" data-k="up"><p class="b" style="font-weight:800;font-size:52px">“reabre a porta ao calote dos precatórios”</p><p class="s mt20">Conselho Federal da OAB, nota pública de 09/12/2026</p></div>
-</div>
-
-<!-- CENA 7: CTA -->
-<div class="scene" data-s="36.4" data-e="43.2" data-noout="1">
-  <h1 class="a center" data-t="0.1" data-k="pop">AINDA <span class="hr">NÃO</span> É LEI.</h1>
-  <p class="b a mt30 center" data-t="0.7" data-k="up">Falta a votação na Câmara, em <b>dois turnos</b>.</p>
-  <p class="b a mt60 center" data-t="1.6" data-k="up">Tem precatório e quer saber como isso afeta <b class="hl">o seu caso</b>?</p>
-  <div class="center a mt60" data-t="2.4" data-k="pop"><span class="btn pulse">COMENTE “PEC”</span></div>
-  <p class="s a mt60 center" data-t="3.4" data-k="up">Salve este vídeo e envie para quem tem precatório.</p>
-  <p class="s a mt30 center" style="font-size:26px;color:rgba(255,255,255,.45)" data-t="3.8" data-k="up">Fontes: Senado Federal, Câmara dos Deputados, CFOAB e Migalhas (dez/2026).</p>
-</div>
-
-<div id="redglow"></div>
-<div id="flash"></div>
-</div>
 <script>
-const DUR=43.2;
+const DUR=44.6, TR=0.8;
 const clamp=x=>Math.max(0,Math.min(1,x));
-const eo=x=>1-Math.pow(1-x,3);
-const bo=x=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eo=x=>1-Math.pow(2,-10*x);            // expo out
+const ei=x=>x===0?0:Math.pow(2,10*x-10);    // expo in
+const eio=x=>x<.5?Math.pow(2,20*x-10)/2:(2-Math.pow(2,-20*x+10))/2;
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
 const scenes=[...document.querySelectorAll('.scene')];
+scenes.forEach((sc,i)=>{
+  const bg=document.createElement('div');bg.className='bg';
+  bg.innerHTML='<div class="glow"></div><div class="sweep"></div>'+
+    (sc.classList.contains('navy')?Array.from({length:14},(_,k)=>`<div class="bokeh" data-b="${k}"></div>`).join(''):'')+
+    '<div class="frame"></div><div class="wm">VISALTO <b>PRECATÓRIOS</b></div>';
+  sc.prepend(bg);
+  const prev=scenes[i-1];
+  sc.dataset.tr = !prev ? 'none' : (prev.classList.contains('navy')!==sc.classList.contains('navy') ? 'wipe':'cut');
+  if(sc.dataset.tr==='wipe'){const e=document.createElement('div');e.className='edge';sc.appendChild(e)}
+  sc.querySelectorAll('.bokeh').forEach(b=>{const k=+b.dataset.b;const s=60+rnd(k)*160;b.style.width=b.style.height=s+'px';b.style.filter=`blur(${4+rnd(k+9)*10}px)`;b.style.opacity=.25+rnd(k+3)*.45});
+  sc.querySelectorAll('.a').forEach((el,j)=>el.dataset.j=j);
+});
+function fmt(n){return n.toString()}
 function render(t){
   document.getElementById('prog').style.width=(clamp(t/DUR)*100)+'%';
-  document.getElementById('bg').style.transform=`translate(${Math.sin(t*.35)*60}px,${Math.cos(t*.27)*60}px)`;
-  document.getElementById('grid').style.transform=`translateY(${(t*30)%90}px)`;
-  // tremor e flash no carimbo
-  const st=document.getElementById('stage');
-  let sh=0; if(t>0.5&&t<0.95){const k=1-(t-0.5)/0.45; sh=k*22;}
-  st.style.transform=sh?`translate(${Math.sin(t*90)*sh}px,${Math.cos(t*77)*sh}px)`:'none';
-  document.getElementById('flash').style.opacity= t>=0.5&&t<0.75 ? (0.55*(1-(t-0.5)/0.25)) : 0;
-  const rg = t<3.3 ? 0.35+0.25*Math.sin(t*6) : 0;
-  document.getElementById('redglow').style.boxShadow=`inset 0 0 240px rgba(255,40,40,${rg})`;
-  for(const sc of scenes){
-    const s=+sc.dataset.s,e=+sc.dataset.e;
-    if(t<s||t>=e){sc.style.display='none';continue}
-    sc.style.display='flex';
-    const lt=t-s;
-    let op=1,tx=0,scl=1;
-    if(!sc.dataset.noin){const k=eo(clamp(lt/0.35)); op=k; tx=(1-k)*140;}
-    if(!sc.dataset.noout){const k=clamp((t-(e-0.3))/0.3); if(k>0){op*=1-k; tx-=eo(k)*140; scl=1-0.04*k;}}
-    sc.style.opacity=op; sc.style.transform=`translateX(${tx}px) scale(${scl})`;
+  const g=document.getElementById('grain');
+  const f=Math.floor(t*24);g.style.transform=`translate(${(rnd(f)-.5)*60}px,${(rnd(f+7)-.5)*60}px)`;
+  scenes.forEach((sc,i)=>{
+    const s=+sc.dataset.s,e=+sc.dataset.e,last=!!sc.dataset.last;
+    if(t<s||t>=e+TR||(last&&t>=e)){sc.style.display='none';return}
+    sc.style.display='block';sc.style.zIndex=i+1;
+    const lt=t-s,dur=e-s;
+    // transição de entrada
+    if(sc.dataset.tr==='wipe'){
+      const p=eio(clamp(lt/0.8));
+      sc.style.clipPath=p<1?`inset(${(1-p)*100}% 0 0 0)`:'none';
+      const ed=sc.querySelector('.edge');ed.style.top=((1-p)*1920-2)+'px';ed.style.opacity=(p>0&&p<1)?1:0;
+    } else sc.style.clipPath='none';
+    // fundo vivo (tempo global para continuidade)
+    sc.querySelector('.glow').style.transform=`translate(${Math.sin(t*.25)*140}px,${Math.cos(t*.2)*160}px)`;
+    const sw=sc.querySelector('.sweep');sw.style.left=(((t*.09+.15)%1)*2400-900)+'px';sw.style.transform='rotate(18deg)';
+    sc.querySelectorAll('.bokeh').forEach(b=>{const k=+b.dataset.b;
+      const x=rnd(k+1)*1080+Math.sin(t*.3+k)*60, y=((rnd(k+2)*2100 - t*(18+rnd(k+5)*22))%2100+2100)%2100-90;
+      b.style.transform=`translate(${x}px,${y}px)`});
+    // câmera
+    const cam=sc.querySelector('.cam');cam.style.transform=`scale(${1+0.045*eo(clamp(lt/dur))*(lt/dur)})`;
+    // elementos
     sc.querySelectorAll('.a').forEach(el=>{
-      const t0=+el.dataset.t, k=el.dataset.k, x=lt-t0;
-      if(k==='none'){el.style.opacity=1;return}
-      if(k==='float'){el.style.transform=`translateY(${Math.sin(lt*2.2)*10}px) rotate(${-2+Math.sin(lt*1.5)}deg)`;return}
-      if(x<0){el.style.opacity=0;return}
-      if(k==='up'){const p=eo(clamp(x/0.45));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*60}px)`}
-      else if(k==='pop'){const p=clamp(x/0.45);el.style.opacity=clamp(x/0.15);el.style.transform=`scale(${0.5+0.5*bo(p)})`}
-      else if(k==='stamp'){const p=clamp(x/0.18);const base=el.id==='stamp'?'translate(-50%,-50%) rotate(-14deg) ':'';el.style.opacity=clamp(x/0.08);el.style.transform=base+`scale(${2.6-1.6*eo(p)})`}
+      const k=el.dataset.k||'line', t0=+(el.dataset.t||0), j=+el.dataset.j;
+      const tx= el.dataset.x? +el.dataset.x : (last?1e9: dur-0.55+j*0.025);
+      const pin= k==='none'||k==='hero' ? 1 : eo(clamp((lt-t0)/(k==='line'?0.9:0.85)));
+      const pout= ei(clamp((lt-tx)/0.45));
+      const vis = (k==='none'||k==='hero'||lt>=t0);
+      if(!vis){ if(k==='line'){el.firstElementChild.style.transform='translateY(115%)'} else el.style.opacity=0; return;}
+      if(k==='line'||k==='none'||k==='hero'){
+        const inn=el.firstElementChild;
+        if(!inn){el.style.opacity=1-pout;el.style.filter=`blur(${pout*10}px)`;return;}
+        let tr=`translateY(${(1-pin)*115 - pout*115}%)`;
+        if(k==='hero'){const h=eo(clamp(lt/1.1)); tr+=` scale(${1.12-0.12*h})`; inn.style.textShadow=`0 0 ${40*(1-h)+18}px rgba(229,72,77,${0.6-0.35*h})`; inn.style.letterSpacing=(6*(1-h))+'px';}
+        inn.style.transform=tr;
+      } else if(k==='fade'){
+        el.style.opacity=pin*(1-pout);el.style.filter=`blur(${(1-pin)*14+pout*12}px)`;el.style.transform=`translateY(${(1-pin)*36}px)`;
+      } else if(k==='track'){
+        el.style.opacity=pin*(1-pout);el.style.letterSpacing=((fs=>fs>30||fs<26?6:10)(parseFloat(getComputedStyle(el).fontSize)))+(1-pin)*22+'px';el.style.filter=`blur(${pout*10}px)`;
+      } else if(k==='draw'){
+        el.style.transform=`scaleX(${pin*(1-pout)})`;
+      } else if(k==='growy'){
+        el.style.transform=`scaleY(${pin*(1-pout)})`;
+      } else if(k==='clip'){
+        el.style.clipPath=`inset(0 ${(1-pin)*100}% 0 0)`;el.style.opacity=1-pout;el.style.transform=`translateX(${(1-pin)*-40}px)`;
+      }
     });
     sc.querySelectorAll('.cnt').forEach(el=>{
-      const p=eo(clamp((lt-(+el.dataset.t))/(+el.dataset.d)));
-      el.textContent=Math.round(p*(+el.dataset.to));
+      const d=+(el.dataset.d||0.9);const p=eo(clamp((lt-(+el.dataset.t))/d));
+      el.textContent=fmt(Math.round(p*(+el.dataset.to)));
     });
-    sc.querySelectorAll('.fill').forEach(el=>{
-      const p=eo(clamp((lt-(+el.dataset.t))/1.1));
-      el.style.width=(p*(+el.dataset.w))+'%';
-    });
-    sc.querySelectorAll('.pulse').forEach(el=>{
-      const x=lt-2.85; el.style.display='inline-block';
-      el.style.transform= x>0?`scale(${1+0.05*Math.sin(x*7)})`:'none';
-    });
-  }
+  });
 }
 window.render=render; render(0);
 </script>
