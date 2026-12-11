@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
+**Versão:** 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9 e a seção 2.7.2 com novos efeitos e regras de uso. Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -70,6 +70,54 @@ Medições: FFmpeg (resolução, cortes, volume) e Whisper (fala e idioma). Os e
 * **Profundidade real:** objetos que passam atrás e na frente do apresentador (órbita, texto atrás, cenário reconstruído).
 * **Uma transição assinatura** repetida em todo o vídeo cria identidade.
 * **Volume em -14 LUFS**, igual ao padrão desta folha.
+
+### Estudo complementar: vídeos 8 e 9 (enviados em 11/12/2026)
+
+Medições: FFmpeg (resolução, quadros por segundo, cortes, volume) e Whisper (fala). Os efeitos foram descritos pela observação quadro a quadro, com quadros extraídos a cada segundo e ampliações dos trechos principais.
+
+| Vídeo | Duração | Formato | Áudio | Trocas de cena detectadas | Cores | Volume |
+|---|---|---|---|---|---|---|
+| 8. @fillrocha | 45,9 s | 1080 x 1920, 30 qps | Narração em português | 17 | Muda a cada bloco: preto e branco com laranja, colagem creme com vermelho e mostarda, neon laranja e verde | -14,5 LUFS |
+| 9. @ninja.automacoes | 34,3 s | 1080 x 1920, 25 qps | Narração em português | 5 (os demais efeitos acontecem sobre o mesmo plano) | Fundo escuro, amarelo, azul royal e creme | -14,1 LUFS |
+
+**Vídeo 8: o mesmo efeito em estilos completamente diferentes.** A tese do vídeo é que palavras e elementos podem passar atrás do apresentador em qualquer estilo. Cada bloco troca de cenário, de cor e de tipografia. Efeitos observados:
+1. **Palavras atrás em cena dessaturada (0 a 3 s):** imagem em preto e branco e uma única cor viva (laranja). Palavras enormes em caixa alta condensada passam atrás do corpo ("ESSAS", "SÓ PALAVRAS"), enquanto palavras pequenas em fonte monoespaçada flutuam espalhadas pelo cenário ("IDEIA", "SENTIDO", "GRAVIDADE") e uma lista é digitada no canto inferior esquerdo, precedida de "+".
+2. **Explosão de adesivos (4 s):** ícones em relevo surgem em volta dele de uma vez (coração com contador, foto polaroide, relógio, gráfico, balão de conversa, rosquinha 3D).
+3. **Tipografia mista (5 e 6 s):** "O ESTILO das PALAVRAS", com a palavra de ligação em itálico manuscrito e um selo numerado em círculo.
+4. **Colagem (7 a 9 s):** o apresentador recortado em preto e branco, com contorno vermelho desenhado à mão e deslocado do corpo, rabiscos (coroa, estrelas, setas), blocos de papel mostarda e a palavra "COMPLETAMENTE" montada com letras recortadas de revistas diferentes, seguida de "DIFERENTES" e do adesivo "TAMBÉM".
+5. **Estilo esportivo (10 s):** recorte do apresentador correndo sobre uma faixa diagonal enorme em vermelho, com a palavra "ALGO" escrita dentro da faixa.
+6. **Estilo limpo e calmo (11 a 13 s):** cenário de montanha e arquitetura, e depois fundo cinza liso com um círculo branco luminoso atrás da cabeça e legenda pequena em serifa itálica ("mais limpo").
+7. **Plano de detalhe (14 a 16 s):** mãos digitando no notebook vistas de cima, com o texto do comando rolando na tela.
+8. **Rastreamento facial (17 a 19 s):** rótulo "RASTREAMENTO FACIAL / VARRENDO 097%", cantos de visor nas bordas, malha de pontos sobre o rosto e anéis que seguem os olhos com pequenos números ao lado.
+9. **Rastreamento do corpo (20 a 24 s):** esqueleto laranja ligando as articulações ("CORPO 13 ARTICULAÇÕES", "MÃO 21 PONTOS"), depois "PONTA DO DEDO / TRAVADO" e um pequeno objeto em pixels que fica pousado na ponta do dedo enquanto a mão se move.
+10. **Som visível (25 a 27 s):** formas de onda brancas e laranja contornando o corpo, cada uma com uma pílula de rótulo ("SWISH", "TORCIDA", "RISE"), mostrando os efeitos sonoros.
+11. **Painel na mão (38 s):** painel de vidro com a linha do tempo da edição, que ele parece segurar e tocar.
+12. **Chamada final em neon (42 a 45 s):** imagem em preto e branco, "CLICA em" escrito à mão em neon na parede, "SAIBA MAIS" dentro de uma caixa neon, e a cor do neon passa de laranja para verde no momento da ênfase. A frase final ("como ter acesso a essa tecnologia") aparece em letra manuscrita.
+
+**Vídeo 9: vitrine com sumário fixo.** O apresentador fica sentado, em plano fixo, num cenário escuro, e 20 efeitos passam em cerca de 25 segundos. O que segura tudo é um **sumário lateral fixo** no canto direito: "NESTE VÍDEO 11/20", a lista dos 20 efeitos, o item atual destacado em pílula branca e um selo amarelo no rodapé. O título de abertura vem em duas pílulas ("20 efeitos de vídeo em 20 segundos" e "feito pelo Claude", com destaque amarelo). Efeitos observados:
+1. **Vídeo em camadas:** lâminas em perspectiva com etiquetas (SALA, TÍTULO, ELE, LISTA, SOM).
+2. **Texto atrás:** "texto" em serifa itálica e "ATRÁS" em serifa grande, atrás do corpo.
+3. **Cursor selecionando o apresentador:** caixa de seleção com alças e medida ("496 x 773") em volta dele, e um cursor com etiqueta, como se um editor o estivesse arrastando.
+4. **Zoom no título:** o vídeo encolhe para um cartão sobre fundo creme, com "ZOOM" em serifa enorme embaixo.
+5. **Órbita de letras:** "Ó R B I T A" em letras espaçadas girando em volta dele.
+6. **Cartas de storyboard:** fileira de cartões no rodapé, cada um com uma cena do vídeo.
+7. **Retrato de código:** a figura do apresentador redesenhada com caracteres de texto em azul e amarelo.
+8. **Desintegração:** a figura se desfaz em partículas.
+9. **Comentário na tela:** balão de comentário com "Comenta QUERO", resposta e coração.
+10. **Página de roteiro:** página creme em fonte de máquina de escrever ("INT. ESTÚDIO - DIA"), com a linha atual marcada em amarelo.
+11. **Soltar arquivo:** área azul tracejada "Solte o vídeo bruto" e o cartão do arquivo caindo nela.
+12. **Vídeo de fundo:** o vídeo dentro da moldura de um celular, com o tempo de gravação abaixo.
+13. **Foco que muda de plano**, **chamada recebida** (notificação no topo), **teclado do celular** (digitando no rodapé), **mural de posts** (grade de quadradinhos com contador subindo) e **capa de jornal** (primeira página fictícia com a foto dele em meio-tom).
+14. **Fechamento:** fundo escuro, legenda grande palavra por palavra, com a próxima palavra já visível em cinza. Chamada final: "Toque em / Saiba mais", em caixa amarela com sombra azul deslocada, e uma seta amarela que pulsa para baixo.
+
+**O que os dois acrescentam ao que já foi aprendido:**
+* **Um efeito, vários figurinos.** O mesmo recurso (texto atrás) pode ser documental, colagem, esportivo ou limpo. Cada vídeo deve escolher o figurino que combina com o tema, em vez de misturar todos.
+* **Dessaturar e deixar uma cor só** é a forma mais rápida de dar acabamento de cinema: preto e branco com dourado, no seu caso.
+* **Rótulos técnicos em fonte monoespaçada** ("VARRENDO 097%", "13 ARTICULAÇÕES") dão sensação de análise e precisão.
+* **Elementos da vida real do público** (comentário, notificação, teclado, página de documento, capa de jornal) prendem a atenção porque o espectador os reconhece na hora.
+* **Sumário fixo com contador** transforma uma lista em série e segura a pessoa até o fim para ver o último item.
+* **A chamada final muda de cor no momento da ênfase**, o que funciona como um segundo gancho.
+* **Volume entre -14,1 e -14,5 LUFS**, confirmando o padrão de -14 desta folha.
 
 ---
 
@@ -181,6 +229,35 @@ Adaptados ao tema de precatórios, sempre em dourado, branco creme e azul escuro
 * A transição assinatura é sempre a mesma, para virar marca reconhecível.
 * Efeitos de bastidores (camadas, checklist, linha do tempo) servem para mostrar método e cuidado com o caso, nunca para prometer resultado.
 
+### 2.7.2 Novos efeitos do catálogo (versão própria, a partir dos vídeos 8 e 9)
+
+Mesmas regras do catálogo anterior: dourado, branco creme e azul escuro, vermelho só para alerta, nenhum texto ou marca dos modelos, e todo número com fonte comprovada. Elementos que imitam aplicativos (comentário, notificação, jornal) levam sempre a marcação "ilustrativo" e nunca usam nomes, marcas ou dados reais de terceiros.
+
+| Efeito | Como fica nos seus vídeos | Quando usar | Viabilidade aqui |
+|---|---|---|---|
+| **Sumário fixo com contador** | Painel no canto com "NESTE VÍDEO 2/5" e os itens do vídeo; o item atual em pílula creme | Vídeos de lista ("5 erros ao vender seu precatório") | Pronto para usar |
+| **Preto e branco com dourado** | Imagem dessaturada, palavras-chave em dourado passando atrás de você, palavras pequenas espalhadas pelo cenário | Abertura e trechos de impacto | Pronto para usar (recorte e cópias em preto e branco já existem) |
+| **Colagem de alerta** | Você recortado com contorno vermelho desenhado à mão, letras recortadas, rabiscos e papel creme | Golpes, cuidados e alertas | Pronto para usar |
+| **Visor de análise** | Cantos de visor, rótulo "ANALISANDO O CASO 097%" em fonte monoespaçada e malha sobre um documento | Explicar a análise de um precatório | Pronto para usar sobre documentos; sobre o rosto em movimento, exige uma etapa de rastreamento facial |
+| **Objeto na ponta do dedo** | Um selo "PRECATÓRIO" ou uma moeda dourada pousada no seu dedo enquanto você fala | Momento de apresentar o tema | Exige rastreamento da mão e gravação com o gesto planejado |
+| **Painel na mão** | Painel de vidro com a linha do processo, que você "segura" | Bastidores do método | Exige gravação com o gesto combinado antes |
+| **Cursor selecionando você** | Caixa de seleção dourada com medidas e um cursor que puxa sua imagem para o lado | Transição de tela cheia para tela dividida | Pronto para usar |
+| **Zoom no título** | Seu vídeo encolhe para um cartão sobre fundo creme, com a palavra-chave enorme em serifa | Virada de assunto | Pronto para usar |
+| **Página do documento** | Página creme em fonte de máquina de escrever, com a linha lida marcada em dourado | Ler um trecho de lei, como o art. 100 da Constituição | Pronto para usar, sempre com o texto oficial copiado da fonte |
+| **Comentário na tela** | Balão "Comenta PRECATÓRIO" com uma resposta sua | Chamada para comentar | Pronto para usar, marcado como ilustrativo |
+| **Teclado e notificação** | Teclado digitando a dúvida do cliente; notificação de mensagem no topo | Gancho com a pergunta mais comum | Pronto para usar, com textos genéricos e marcados como ilustrativos |
+| **Retrato em palavras** | Sua figura redesenhada com termos do tema (precatório, cessão, ofício, esfera) | Abertura de série | Pronto para usar |
+| **Desintegração** | Um elemento se desfaz em partículas douradas (exemplo: a palavra "ESPERA") | Mostrar o que a antecipação resolve | Pronto para usar |
+| **Capa de jornal própria** | Primeira página com um nome criado para você e conferido antes, para não coincidir com nenhum jornal existente, sua foto em meio-tom e manchete com fonte | Resumo de uma mudança de lei ou decisão | Pronto para usar; nunca imitar jornal real |
+| **Som visível** | Ondas douradas contornando o corpo nos momentos de efeito sonoro | Uso pontual em vídeos de bastidores | Pronto para usar |
+| **Chamada final em neon** | Imagem em preto e branco, "CHAMA NO WHATSAPP" escrito à mão em neon, caixa neon que muda de dourado para creme na ênfase, seta que pulsa | Fechamento | Pronto para usar |
+| **Legenda de fechamento** | Fundo escuro, palavra por palavra em tamanho grande, com a próxima palavra em cinza | Frase final de impacto | Pronto para usar |
+
+**Regras novas de uso:**
+* **Um figurino por vídeo.** Escolha um estilo (documental em preto e branco e dourado, colagem de alerta ou limpo e calmo) e mantenha do começo ao fim. A troca de figurino só vale em vídeo que fale de estilos, como no vídeo 8.
+* **Ritmo de vitrine só em vitrine.** O vídeo 9 troca de efeito quase a cada segundo porque o assunto é a própria lista de efeitos. Nos seus vídeos de conteúdo, continua valendo um efeito de destaque a cada 3 a 6 segundos.
+* **Rótulos técnicos com conteúdo real.** Percentuais de "análise" são elementos de cena; não podem sugerir prazo, valor ou resultado do caso.
+
 ### 2.8 Cortes
 
 * Retirar toda pausa acima de 0,35 segundo, gaguejos e repetições.
@@ -239,3 +316,4 @@ Adaptados ao tema de precatórios, sempre em dourado, branco creme e azul escuro
 8. Chamada final visível e falada, com perfil e WhatsApp conferidos dígito por dígito.
 9. Nenhuma menção à Visalto.
 10. Arquivo final em 4K vertical (2160 x 3840).
+11. Elementos que imitam aplicativos, jornais ou notificações marcados como ilustrativos, sem nomes ou dados reais de terceiros.
