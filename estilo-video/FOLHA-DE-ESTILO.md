@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
+**Versão:** 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -36,6 +36,40 @@ Medições feitas com FFmpeg (cortes, volume, cores) e Whisper (fala e pausas). 
 * **Vídeo 3:** o mais cru e pessoal. Gravado no carro, sem tratamento de cor, com legenda simples. A força está na prova: prints de perfis e números reais, com seta vermelha apontando. É também o de fala mais rápida.
 * **Vídeo 4:** mostra os bastidores, filmando a tela do computador durante a edição. O efeito é de transparência e demonstração.
 * **Vídeo 5:** o mais elaborado na legenda, que se monta palavra por palavra com a palavra falada em destaque. Usa estética de painel técnico, com cronômetro e rótulos em fonte monoespaçada, e termina com um cartão simulando mensagem direta.
+
+### Estudo complementar: vídeos 6 e 7 (enviados em 11/12/2026)
+
+Medições: FFmpeg (resolução, cortes, volume) e Whisper (fala e idioma). Os efeitos foram descritos pela observação quadro a quadro.
+
+| Vídeo | Duração | Áudio | Trocas de cena | Legenda | Cores | Volume |
+|---|---|---|---|---|---|---|
+| 6. @tiagolemosx | 58,7 s | Narração em português | 9 | Branca, 2 a 3 palavras, sem caixa, centro da tela | Roxo, lilás e laranja quente | -14,1 LUFS |
+| 7. @oandrenuneu | 25,7 s | Música em inglês, sem narração | 15 | Sem legenda; o texto vem da própria interface | Escuro com laranja coral, creme e magenta | -14,1 LUFS |
+
+**Vídeo 6: vitrine de efeitos, filmada na tela.** O apresentador abre falando para a câmera, com um cartão branco arredondado no alto ("Editando" e um emoji). A partir do sexto segundo a câmera, na mão, filma o monitor e mostra cada efeito rodando no editor. Efeitos mostrados:
+1. **Camadas explodidas:** o vídeo se separa em quatro ou cinco lâminas de vidro em perspectiva (fundo, apresentador, título, ícones), mostrando como a edição é montada. O título "ALTO NÍVEL" e ícones em quadrados arredondados ficam em lâminas diferentes.
+2. **Cenário reconstruído:** o fundo real é removido, o cenário é desenhado em linhas (estrutura em arame) e depois iluminado, virando um estúdio com luzes neon.
+3. **Objeto 3D que acompanha a fala:** uma casa 3D gira ao lado do apresentador e se abre em planta, com etiquetas numeradas (01 SALA, 02 COZINHA, 03 JANTAR...) que aparecem quando a fala cita cada cômodo.
+4. **Modo documentário:** mesa com mapa antigo em papel, fotografias antigas espalhadas, título de data em letras grandes ("6 DE JUNHO DE 1944"), câmera que entra na foto e mapa com o país destacado em hachura vermelha e legenda de território.
+5. **Infográfico 3D:** a Terra se abre em corte, com as camadas nomeadas por rótulos ligados por linhas.
+6. **Fechamento:** mosaico de vários vídeos prontos, mostrando volume de produção.
+
+**Vídeo 7: bastidores em formato de comando.** O vídeo inteiro simula uma conversa em um aplicativo: o autor digita um comando, aparece "Editando com..." e o resultado surge sobre uma transição de pontos (meio-tom laranja que se desfaz e revela o vídeo). Corte a cada 1 a 2 segundos, no ritmo da música. Efeitos mostrados:
+1. **Widgets de vidro:** cartões translúcidos estilo celular flutuando ao redor do apresentador: número grande, gráfico de barras pequeno, barra de progresso "Renderizando", cartão de perfil, selo "HD" em anel verde, tocador de música, e no rodapé a pílula "Editado pelo...".
+2. **Documentário em preto e branco:** imagem em preto e branco com um halo magenta atrás da cabeça, manchete empilhada em caixa alta condensada ("UM VÍDEO. 7 EFEITOS. ZERO APPS."), faixa de nome magenta com o perfil abaixo, e um cursor clicando em "Seguir", que vira "Seguindo".
+3. **Órbita:** telas de celular com miniaturas de vídeos girando em volta do apresentador, passando na frente e atrás dele.
+4. **Tela dividida clara:** fundo creme, gráfico de barras com valores ("Meus 7 Reels mais vistos", em milhares de visualizações) e uma linha de média tracejada; o apresentador em cartão arredondado embaixo.
+5. **Holofote:** palavra em neon vermelho e branco atrás da cabeça, com o entorno escurecido como em um palco.
+6. **Checklist do processo:** painel escuro translúcido "O Claude está editando seu vídeo", com etapas marcadas uma a uma em verde e rótulos técnicos à direita em fonte monoespaçada.
+7. **Linha do tempo:** painel roxo com as faixas da edição (legenda, cortes, efeitos) e a porcentagem de renderização subindo.
+8. **Chamada final:** "Comenta 'PALAVRA'" com a palavra em cor, faixa "que eu te mando tudo" e um mosaico de capas de vídeos.
+
+**O que os dois acrescentam aos cinco primeiros:**
+* **Mostrar o processo é conteúdo.** Os dois revelam como o resultado é feito (lâminas, checklist, linha do tempo), o que transmite domínio técnico.
+* **Cada efeito é uma cena com começo, meio e fim**, e não um enfeite solto. O vídeo 7 troca de efeito a cada 2 a 4 segundos, sempre com a mesma transição de marca (os pontos).
+* **Profundidade real:** objetos que passam atrás e na frente do apresentador (órbita, texto atrás, cenário reconstruído).
+* **Uma transição assinatura** repetida em todo o vídeo cria identidade.
+* **Volume em -14 LUFS**, igual ao padrão desta folha.
 
 ---
 
@@ -124,6 +158,28 @@ O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segund
 * **Mapas por esfera:** quando a fala citar a esfera do precatório, o mapa acompanha. Municipal: municípios de Alagoas acendendo um a um. Estadual: o estado de Alagoas preenchido em dourado, com os vizinhos. Federal: a câmera se afasta até mostrar o Brasil inteiro, com Alagoas destacado. Ao citar Alagoas ou Maceió, a câmera volta ao estado e marca Maceió com um alfinete pulsante. Contornos a partir de bases públicas do IBGE.
 * **Marcações no rosto:** cantos dourados que enquadram o rosto e acompanham o zoom, com uma etiqueta curta do que está sendo dito.
 * **Letreiros vazados:** a palavra-chave repetida em contorno, correndo atrás de você nos trechos em tela cheia.
+
+### 2.7.1 Catálogo de efeitos "fora da caixinha" (versão própria, a partir dos vídeos 6 e 7)
+
+Adaptados ao tema de precatórios, sempre em dourado, branco creme e azul escuro. Nenhum efeito copia a marca, os textos ou as cores dos modelos. Todo número exibido precisa de fonte comprovada; sem fonte, o efeito usa só palavras.
+
+| Efeito | Como fica nos seus vídeos | Quando usar | Viabilidade aqui |
+|---|---|---|---|
+| **Transição assinatura** | Pontos dourados em meio-tom que se juntam e revelam a próxima cena | Em toda troca de bloco do vídeo | Pronto para usar |
+| **Órbita de documentos** | Folhas e selos (ofício, decisão, cessão) girando em volta de você, passando atrás e na frente | Quando a fala listar documentos ou etapas | Pronto para usar (usa o recorte do apresentador) |
+| **Widgets de vidro** | Cartões translúcidos ao redor: esfera do precatório, base legal, etapa do processo | Ao apresentar um caso ou um conceito com 3 a 5 informações | Pronto para usar |
+| **Camadas explodidas** | A cena se separa em lâminas em perspectiva (fundo, você, título, ícones) | Abertura ou trecho de bastidores | Pronto para usar (perspectiva 2,5D) |
+| **Holofote** | Palavra em dourado luminoso atrás da sua cabeça, entorno escurecido | Palavra de impacto ("ANTECIPAR", "ALERTA" em vermelho) | Pronto para usar |
+| **Checklist do processo** | Painel escuro com etapas da análise marcadas uma a uma | Explicar como o caso é analisado | Pronto para usar, com as etapas reais informadas por você |
+| **Documentário** | Imagem em preto e branco com halo dourado, manchete empilhada, faixa com seu nome, mapa antigo com hachura | Histórico de uma lei, emenda ou decisão | Pronto para usar; datas e nomes só com fonte oficial |
+| **Tela dividida clara** | Fundo creme com gráfico ou linha do tempo, você em cartão embaixo | Comparações e números com fonte | Pronto para usar |
+| **Cenário reconstruído** | Seu fundo real trocado por um estúdio azul escuro e dourado, desenhado em linhas e depois iluminado | Abertura de série ou vídeo especial | Possível com o recorte atual; fica melhor com gravação em fundo liso e boa luz |
+| **Objeto 3D que acompanha a fala** | Exemplo: pilha de processos ou prédio de tribunal que se abre em etapas numeradas | Explicar um fluxo em etapas | Possível com modelo 3D; exige mais tempo de produção |
+
+**Regras de uso do catálogo:**
+* No máximo um efeito de destaque a cada 3 a 6 segundos; entre eles, legenda, zoom e layout seguram o ritmo.
+* A transição assinatura é sempre a mesma, para virar marca reconhecível.
+* Efeitos de bastidores (camadas, checklist, linha do tempo) servem para mostrar método e cuidado com o caso, nunca para prometer resultado.
 
 ### 2.8 Cortes
 
