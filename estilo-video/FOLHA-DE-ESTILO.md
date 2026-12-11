@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9 e a seção 2.7.2 com novos efeitos e regras de uso. Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
+**Versão:** 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9, a seção 2.7.2 com novos efeitos e regras de uso, e o ajuste de velocidade dos movimentos (mais lentos e suaves). Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -189,16 +189,18 @@ Os códigos acima são a proposta de tom e podem ser ajustados. **Outras cores s
 
 O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segundos.
 
-* **Palavra gigante atrás de você:** as palavras-chave da fala aparecem enormes, entre o fundo e o seu recorte, batendo na tela (entram grandes e desfocadas e assentam em 0,24 segundo, com tremor curto). Uma a cada 2 a 4 segundos nos trechos de explicação.
+**Velocidade (ajuste pedido em 11/12/2026):** os movimentos precisam ser legíveis, sem nada passando rápido demais. Entradas entre 0,4 e 0,9 segundo, saídas entre 0,3 e 0,6 segundo, curvas suaves (sem aceleração brusca e com rebote leve) e trocas de layout de 0,9 segundo. A energia vem da quantidade de acontecimentos e do som, não da pressa de cada animação.
+
+* **Palavra gigante atrás de você:** as palavras-chave da fala aparecem enormes, entre o fundo e o seu recorte, batendo na tela (entram grandes e desfocadas e assentam em cerca de 0,4 segundo, com tremor leve). Uma a cada 2 a 4 segundos nos trechos de explicação.
 * **Gancho em batida:** as palavras do gancho entram uma a uma, no ritmo da fala, com um clarão rápido e um impacto grave no momento da palavra principal.
-* **Tremor de impacto:** a imagem treme por 0,3 segundo nas palavras fortes (alerta, número, palavra principal da frase).
+* **Tremor de impacto:** a imagem treme de leve, por 0,5 segundo, nas palavras fortes (alerta, número, palavra principal da frase).
 * **Adesivos:** frases curtas em faixa dourada inclinada, que entram batendo e saem varrendo para o lado.
 * **Cartão de prova:** painel azul escuro com borda dourada, que entra voando da lateral com desfoque e sai pelo lado oposto. Rótulo em caixa alta, texto em branco creme, selo de fonte em dourado.
 * **Selo de fonte:** todo dado, valor ou base legal leva a fonte no cartão (exemplo: "FONTE: CF, ART. 100, § 13"). Sem fonte comprovada, o dado não entra.
 * **Etiquetas e listas:** itens que estouram na tela um a um (escala de 30% a 100%, com rebote), cada um com um efeito sonoro de estalo.
 * **Chamada final:** painel que entra com rebote, clarão e tremor; o botão e o número pulsam quando são mencionados na fala.
 * Os painéis ficam na faixa acima da cabeça, sobre fundo azul escuro, para não cobrir o rosto e manter a leitura sobre fundos claros.
-* **Alternância de layouts:** o vídeo troca de layout a cada 2 a 6 segundos, sempre com transição rápida (0,5 segundo) e som de deslocamento:
+* **Alternância de layouts:** o vídeo troca de layout a cada 2 a 6 segundos, sempre com transição suave (0,9 segundo) e som de deslocamento:
   * **Tela cheia:** você ocupa a tela, com zoom no rosto e palavras grandes na frente do peito ou atrás de você.
   * **Tela dividida:** você reduzido em um quadro com moldura dourada na parte de baixo, e em cima um painel azul escuro com a ilustração do que está sendo dito.
   * **Círculo:** você em um círculo dourado pequeno, enquanto um mapa ou gráfico ocupa a tela.
