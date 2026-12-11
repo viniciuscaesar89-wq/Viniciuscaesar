@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.2, de 11/12/2026. Motion revisado a pedido de Vinicius Caesar: agressivo e dinâmico, próximo dos modelos de referência.
+**Versão:** 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -58,7 +58,7 @@ Os três quadros abaixo mostram, com uma silhueta no lugar do apresentador, como
 ### 2.2 Formato
 
 * Publicação: Instagram profissional {{PERFIL}}, no formato Reels.
-* Vertical 1080 x 1920, 30 quadros por segundo, H.264.
+* **Entrega sempre em 4K vertical: 2160 x 3840**, 30 quadros por segundo, H.264 em qualidade máxima. O projeto é montado em 1080 x 1920 e renderizado em 4K, o que deixa textos, gráficos e mapas nítidos. A imagem da câmera só ganha nitidez real se a gravação original também for em 4K.
 * **Área segura:** textos e elementos importantes entre 12% e 72% da altura da tela. A faixa inferior (cerca de 28%) fica livre, porque nas cinco referências ela é coberta por botões, nome do perfil e legenda do Instagram.
 * Duração recomendada: 30 a 60 segundos. As referências vão de 26 a 110 segundos.
 
@@ -116,6 +116,14 @@ O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segund
 * **Etiquetas e listas:** itens que estouram na tela um a um (escala de 30% a 100%, com rebote), cada um com um efeito sonoro de estalo.
 * **Chamada final:** painel que entra com rebote, clarão e tremor; o botão e o número pulsam quando são mencionados na fala.
 * Os painéis ficam na faixa acima da cabeça, sobre fundo azul escuro, para não cobrir o rosto e manter a leitura sobre fundos claros.
+* **Alternância de layouts:** o vídeo troca de layout a cada 2 a 6 segundos, sempre com transição rápida (0,5 segundo) e som de deslocamento:
+  * **Tela cheia:** você ocupa a tela, com zoom no rosto e palavras grandes na frente do peito ou atrás de você.
+  * **Tela dividida:** você reduzido em um quadro com moldura dourada na parte de baixo, e em cima um painel azul escuro com a ilustração do que está sendo dito.
+  * **Círculo:** você em um círculo dourado pequeno, enquanto um mapa ou gráfico ocupa a tela.
+* **Ilustrações que se desenham:** diagramas com linhas que se traçam, nós que estouram, linhas do tempo, fluxos com seta e documento em movimento, listas de verificação marcadas no momento da fala. Ilustrações que não são dado real levam a marca "conteúdo ilustrativo".
+* **Mapas por esfera:** quando a fala citar a esfera do precatório, o mapa acompanha. Municipal: municípios de Alagoas acendendo um a um. Estadual: o estado de Alagoas preenchido em dourado, com os vizinhos. Federal: a câmera se afasta até mostrar o Brasil inteiro, com Alagoas destacado. Ao citar Alagoas ou Maceió, a câmera volta ao estado e marca Maceió com um alfinete pulsante. Contornos a partir de bases públicas do IBGE.
+* **Marcações no rosto:** cantos dourados que enquadram o rosto e acompanham o zoom, com uma etiqueta curta do que está sendo dito.
+* **Letreiros vazados:** a palavra-chave repetida em contorno, correndo atrás de você nos trechos em tela cheia.
 
 ### 2.8 Cortes
 
@@ -126,6 +134,8 @@ O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segund
 ### 2.9 Zoom
 
 * Zoom de impacto em quase toda frase: a câmera "salta" de 100% para 108% a 122% em 0,18 segundo, no início da frase ou na palavra forte.
+* **Zoom no rosto:** nas frases de conexão ("esse vídeo é para você", "depende do seu caso"), a câmera avança devagar até 130% a 140%, centrada no rosto.
+* **Zoom out de impacto:** na palavra principal, a câmera volta de uma vez para 100%, com tremor, e a palavra grande bate na tela no mesmo quadro.
 * Em listas, a câmera avança um degrau a cada item (por exemplo 105%, 110%, 115%, 120%).
 * Volta para 100% na troca de assunto ou quando entra um cartão.
 * O tremor de impacto acompanha os zooms mais fortes.
@@ -172,3 +182,4 @@ O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segund
 7. Volume final conferido.
 8. Chamada final visível e falada, com perfil e WhatsApp conferidos dígito por dígito.
 9. Nenhuma menção à Visalto.
+10. Arquivo final em 4K vertical (2160 x 3840).
