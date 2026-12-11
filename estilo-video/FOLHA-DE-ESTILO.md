@@ -1,8 +1,8 @@
-# Folha de Estilo de Vídeo: Visalto Precatórios
+# Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** PROPOSTA, aguardando aprovação de Vinicius Caesar.
-**Versão:** 1.0, de 11/12/2026.
-**Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para a Visalto.
+**Versão:** 1.1, de 11/12/2026.
+**Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
 
@@ -43,11 +43,11 @@ Medições feitas com FFmpeg (cortes, volume, cores) e Whisper (fala e pausas). 
 
 ### 2.1 Identidade
 
-A Visalto trata de dinheiro e de processos judiciais, de modo que o vídeo precisa transmitir **confiança, clareza e prova**. Os vídeos de referência vendem "efeito"; o seu estilo vende **segurança**. Por isso, a assinatura do estilo é esta:
+Os vídeos tratam de dinheiro e de processos judiciais, de modo que precisam transmitir **confiança, clareza e prova**. Os vídeos de referência vendem "efeito"; o seu estilo vende **segurança**. Todo vídeo sai **em seu nome**, sem marca da Visalto. A assinatura do estilo é esta:
 
 * **Todo número aparece com a fonte na tela.** Valor, prazo, percentual ou decisão judicial só entram acompanhados de um pequeno selo indicando de onde vieram. Sem fonte comprovada, o número não entra.
 * **Simulações são marcadas como "exemplo ilustrativo".**
-* **Cor do mar de Maceió** como cor de destaque, em lugar do roxo e do magenta neon, que são comuns a três das cinco referências.
+* **Dourado sobre branco creme** como marca visual, com o azul escuro usado com moderação, em lugar do roxo e do magenta neon, que são comuns a três das cinco referências.
 
 ### Prévia visual
 
@@ -57,44 +57,47 @@ Os três quadros abaixo mostram, com uma silhueta no lugar do apresentador, como
 
 ### 2.2 Formato
 
+* Publicação: Instagram profissional {{PERFIL}}, no formato Reels.
 * Vertical 1080 x 1920, 30 quadros por segundo, H.264.
 * **Área segura:** textos e elementos importantes entre 12% e 72% da altura da tela. A faixa inferior (cerca de 28%) fica livre, porque nas cinco referências ela é coberta por botões, nome do perfil e legenda do Instagram.
 * Duração recomendada: 30 a 60 segundos. As referências vão de 26 a 110 segundos.
 
-### 2.3 Fontes
+### 2.3 Fonte
 
-| Uso | Fonte | Peso |
-|---|---|---|
-| Gancho e títulos | Inter Display | Black (900), caixa alta |
-| Legendas | Inter Display | ExtraBold (800), caixa baixa |
-| Rótulos técnicos e selos de fonte | JetBrains Mono | SemiBold (600), caixa alta, espaçamento largo |
+Fonte única: **Candara**, em todos os textos do vídeo.
 
-As três são gratuitas e de uso comercial livre (licença SIL Open Font License). A Candara continua sendo a fonte dos seus documentos; se preferir usá-la também nos vídeos, basta me enviar o arquivo da fonte e eu substituo nas legendas.
+| Uso | Estilo |
+|---|---|
+| Gancho e títulos | Candara Bold, caixa alta |
+| Legendas | Candara Bold, caixa baixa |
+| Rótulos e selos de fonte | Candara Bold, caixa alta, letras pequenas e espaçadas |
+| Textos de apoio em cartões | Candara Regular |
+
+A Candara é uma fonte da Microsoft e não vem instalada neste servidor de edição. Para renderizar os vídeos com ela, preciso dos arquivos da fonte do seu computador (no Windows, ficam em C:\Windows\Fonts: Candara, Candara Negrito, Candara Itálico e Candara Negrito Itálico).
 
 ### 2.4 Cores
 
 | Nome | Código | Uso |
 |---|---|---|
-| Azul-noite | #0B1A2A | Fundos, cartões escuros, texto sobre cartões claros |
-| Verde-mar | #2CD3C1 | Palavra em destaque na legenda, fio sob o gancho, botão final |
-| Âmbar | #F2B544 | Números, valores e a linha de impacto do gancho |
-| Branco quente | #F7F4EE | Texto principal e cartões claros |
-| Coral | #FF6B5B | Somente para alerta ou erro a evitar, no máximo uma vez por vídeo |
+| Dourado | #C9A227 | Cor principal de destaque: palavra-chave da legenda, linha de impacto do gancho, fio sob o gancho, borda dos cartões, botão final |
+| Branco creme | #F5EFE0 | Texto principal e fundo dos cartões claros |
+| Azul escuro | #0F1E33 | Uso moderado: texto sobre cartões claros, texto do botão, faixas de fundo quando necessário |
+| Vermelho | #C62828 | Somente para chamar atenção: alerta, risco, prazo ou erro a evitar |
 
-Se a Visalto já tiver cores oficiais de marca, elas substituem esta paleta.
+Os códigos acima são a proposta de tom e podem ser ajustados. **Outras cores são liberadas** quando o vídeo ou a situação pedir para identificar algo específico (por exemplo, verde para indicar algo positivo em uma comparação), sempre em pontos isolados, sem substituir a paleta principal.
 
 ### 2.5 Gancho (0 a 3 segundos)
 
 * Até 6 palavras, em até 3 linhas, caixa alta, no topo da área segura.
-* Uma das linhas em âmbar; as demais em branco quente.
-* Um fio verde-mar curto abaixo do texto.
+* Uma das linhas em dourado; as demais em branco creme.
+* Um fio dourado curto abaixo do texto.
 * Entrada: as linhas sobem 12 pixels com esmaecimento, uma após a outra, em 0,3 segundo cada.
 * Sai quando a primeira legenda entra.
 
 ### 2.6 Legendas
 
 * 1 a 3 palavras por vez, sincronizadas palavra a palavra pelo Whisper.
-* Palavra-chave da frase em verde-mar; números e valores em âmbar; o restante em branco quente.
+* Palavra-chave da frase em dourado; o restante em branco creme. Palavras de alerta, quando houver, em vermelho.
 * Posição fixa a cerca de 60% da altura, nunca sobre o rosto.
 * Sombra escura suave para leitura em qualquer fundo; sem contorno grosso.
 * Entrada discreta: sobe 6 pixels com esmaecimento em 0,12 segundo. Sem pulos, sem tremores.
@@ -102,10 +105,11 @@ Se a Visalto já tiver cores oficiais de marca, elas substituem esta paleta.
 
 ### 2.7 Motion
 
-* **Cartão de prova:** cartão claro com borda âmbar à esquerda, rótulo em JetBrains Mono, valor grande em Inter Display. Entra da lateral em 0,25 segundo, permanece o tempo da frase e sai.
-* **Selo de fonte:** rótulo pequeno em JetBrains Mono no rodapé do cartão (exemplo: "FONTE: TRF5", conforme o caso real).
+* **Cartão de prova:** cartão branco creme com borda dourada à esquerda, rótulo pequeno em caixa alta, valor grande em azul escuro. Entra da lateral em 0,25 segundo, permanece o tempo da frase e sai.
+* **Selo de fonte:** rótulo pequeno no rodapé do cartão (exemplo: "FONTE: TRF5", conforme o caso real).
 * **Valores** sobem em contagem numérica até o número final.
-* **Marca-texto:** em trechos de documento ou decisão, uma faixa verde-mar translúcida passa sob a frase importante.
+* **Marca-texto:** em trechos de documento ou decisão, uma faixa dourada translúcida passa sob a frase importante.
+* **Alerta:** quando houver risco ou prazo, um contorno ou selo vermelho, uma única vez na cena.
 * **Um único efeito especial por vídeo,** no máximo (por exemplo, texto atrás do apresentador ou recorte com contorno). O restante deve ser sóbrio.
 
 ### 2.8 Cortes
@@ -136,12 +140,15 @@ Se a Visalto já tiver cores oficiais de marca, elas substituem esta paleta.
 
 ### 2.12 Chamada final
 
-* Botão em pílula verde-mar, com texto azul-noite (exemplo: "Fale com a Visalto"), acima da área ocupada pela interface do Instagram.
+* Contato: {{CONTATO}}.
+* Botão em pílula dourada, com texto azul escuro ("Fale comigo no WhatsApp"), acima da área ocupada pela interface do Instagram, com o número logo abaixo em branco creme e a assinatura {{PERFIL}}.
 * A mesma chamada dita em voz, ao mesmo tempo.
-* Alternativa: convite para comentar uma palavra-chave, como PRECATÓRIO.
+* Alternativa: convite para comentar uma palavra-chave, como PRECATÓRIO, ou para chamar no direct.
+* Nenhuma menção à Visalto.
 
 ### 2.13 O que não usar (para que o estilo seja seu)
 
+* Nome, logotipo ou cores da Visalto.
 * Paleta roxa ou magenta com neon.
 * Cartão branco de gancho com emoji de caveira.
 * Painéis do tipo "editando ao vivo" com cronômetro e caixas de reconhecimento facial.
@@ -158,4 +165,5 @@ Se a Visalto já tiver cores oficiais de marca, elas substituem esta paleta.
 5. Nenhuma pausa acima de 0,35 segundo.
 6. Música licenciada, abaixo da voz.
 7. Volume final conferido.
-8. Chamada final visível e falada.
+8. Chamada final visível e falada, com perfil e WhatsApp conferidos dígito por dígito.
+9. Nenhuma menção à Visalto.
