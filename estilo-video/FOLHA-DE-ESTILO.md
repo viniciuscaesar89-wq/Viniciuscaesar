@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.1, de 11/12/2026.
+**Versão:** 1.2, de 11/12/2026. Motion revisado a pedido de Vinicius Caesar: agressivo e dinâmico, próximo dos modelos de referência.
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -96,34 +96,39 @@ Os códigos acima são a proposta de tom e podem ser ajustados. **Outras cores s
 
 ### 2.6 Legendas
 
-* 1 a 3 palavras por vez, sincronizadas palavra a palavra pelo Whisper.
-* Palavra-chave da frase em dourado; o restante em branco creme. Palavras de alerta, quando houver, em vermelho.
-* Posição fixa a cerca de 60% da altura, nunca sobre o rosto.
-* Sombra escura suave para leitura em qualquer fundo; sem contorno grosso.
-* Entrada discreta: sobe 6 pixels com esmaecimento em 0,12 segundo. Sem pulos, sem tremores.
+* Legenda que se monta palavra por palavra, no tempo exato da fala (sincronizada pelo Whisper), com 1 a 3 palavras por bloco.
+* Cada palavra entra com impacto: surge maior (cerca de 135%) e assenta no tamanho final em 0,16 segundo, com leve rebote.
+* A palavra que está sendo dita acende em dourado; ao terminar, volta ao branco creme, exceto as palavras-chave, que ficam em dourado. Palavras de alerta ficam em vermelho.
+* Posição fixa logo abaixo do queixo, sobre o peito, nunca sobre o rosto.
+* Sombra escura forte para leitura em qualquer fundo.
 * Ortografia revisada antes da entrega, com atenção a termos como precatório, RPV, cessão de crédito e ordem cronológica.
 
 ### 2.7 Motion
 
-* **Cartão de prova:** cartão branco creme com borda dourada à esquerda, rótulo pequeno em caixa alta, valor grande em azul escuro. Entra da lateral em 0,25 segundo, permanece o tempo da frase e sai.
-* **Selo de fonte:** rótulo pequeno no rodapé do cartão (exemplo: "FONTE: TRF5", conforme o caso real).
-* **Valores** sobem em contagem numérica até o número final.
-* **Marca-texto:** em trechos de documento ou decisão, uma faixa dourada translúcida passa sob a frase importante.
-* **Alerta:** quando houver risco ou prazo, um contorno ou selo vermelho, uma única vez na cena.
-* **Um único efeito especial por vídeo,** no máximo (por exemplo, texto atrás do apresentador ou recorte com contorno). O restante deve ser sóbrio.
+O motion é **agressivo e dinâmico**, com algo novo na tela a cada 1 a 3 segundos.
+
+* **Palavra gigante atrás de você:** as palavras-chave da fala aparecem enormes, entre o fundo e o seu recorte, batendo na tela (entram grandes e desfocadas e assentam em 0,24 segundo, com tremor curto). Uma a cada 2 a 4 segundos nos trechos de explicação.
+* **Gancho em batida:** as palavras do gancho entram uma a uma, no ritmo da fala, com um clarão rápido e um impacto grave no momento da palavra principal.
+* **Tremor de impacto:** a imagem treme por 0,3 segundo nas palavras fortes (alerta, número, palavra principal da frase).
+* **Adesivos:** frases curtas em faixa dourada inclinada, que entram batendo e saem varrendo para o lado.
+* **Cartão de prova:** painel azul escuro com borda dourada, que entra voando da lateral com desfoque e sai pelo lado oposto. Rótulo em caixa alta, texto em branco creme, selo de fonte em dourado.
+* **Selo de fonte:** todo dado, valor ou base legal leva a fonte no cartão (exemplo: "FONTE: CF, ART. 100, § 13"). Sem fonte comprovada, o dado não entra.
+* **Etiquetas e listas:** itens que estouram na tela um a um (escala de 30% a 100%, com rebote), cada um com um efeito sonoro de estalo.
+* **Chamada final:** painel que entra com rebote, clarão e tremor; o botão e o número pulsam quando são mencionados na fala.
+* Os painéis ficam na faixa acima da cabeça, sobre fundo azul escuro, para não cobrir o rosto e manter a leitura sobre fundos claros.
 
 ### 2.8 Cortes
 
 * Retirar toda pausa acima de 0,35 segundo, gaguejos e repetições.
 * Disfarçar cada corte de fala com mudança de enquadramento (ver zoom) ou com a entrada de um elemento gráfico.
-* Troca visual a cada 2 a 4 segundos: corte, zoom, cartão, imagem ou mudança de legenda de destaque.
+* Troca visual a cada 1 a 3 segundos: corte, zoom, palavra gigante, cartão, adesivo ou etiqueta.
 
 ### 2.9 Zoom
 
-* Plano base em 100%.
-* Ênfase em 112% nas frases de impacto, alternando com o plano base a cada corte.
-* Aproximação lenta de 100% para 104% em explicações mais longas.
-* No máximo uma mudança de zoom a cada 3 segundos, para não cansar.
+* Zoom de impacto em quase toda frase: a câmera "salta" de 100% para 108% a 122% em 0,18 segundo, no início da frase ou na palavra forte.
+* Em listas, a câmera avança um degrau a cada item (por exemplo 105%, 110%, 115%, 120%).
+* Volta para 100% na troca de assunto ou quando entra um cartão.
+* O tremor de impacto acompanha os zooms mais fortes.
 
 ### 2.10 Ritmo
 
@@ -134,7 +139,7 @@ Os códigos acima são a proposta de tom e podem ser ajustados. **Outras cores s
 
 * Trilha instrumental, sem letra, de andamento moderado e tom sério, sempre com licença de uso comercial.
 * Trilha abaixo da voz, entre -28 e -32 dBFS nas pausas, com redução automática quando você fala.
-* Efeitos: passagem suave na entrada de cartões, clique leve na contagem de valores. Sem efeitos cômicos.
+* Efeitos em todo movimento visível: impacto grave nas palavras principais, passagem (whoosh) em cartões, adesivos e palavras gigantes, estalo em etiquetas. Sem efeitos cômicos.
 * Voz limpa: redução de ruído, equalização e compressão leves.
 * Volume final em torno de -14 LUFS, com pico máximo de -1 dBTP, que é a referência usual para redes sociais. As referências mediram cerca de -17 LUFS, mas a medição foi feita sobre gravações de tela e pode não refletir o arquivo original.
 
