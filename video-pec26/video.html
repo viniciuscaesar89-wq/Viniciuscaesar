@@ -7,8 +7,8 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#06101f}
 body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 .scene{position:absolute;inset:0;overflow:hidden;display:none}
-.cream{--r:#b3262e;--fg:#13213b;--g:#a8822e;--mut:rgba(19,33,59,.66);--line:rgba(168,130,46,.45)}
-.navy{--r:#ec4a50;--fg:#f4eee2;--g:#dcb862;--mut:rgba(244,238,226,.72);--line:rgba(217,180,94,.35)}
+.cream{--r:#b3262e;--fg:#13213b;--g:#a8822e;--mut:rgba(19,33,59,.66);--line:rgba(168,130,46,.38);--bgc:#f7f0e2;--trk:rgba(19,33,59,.08)}
+.navy{--r:#ec4a50;--fg:#f4eee2;--g:#dcb862;--mut:rgba(244,238,226,.72);--line:rgba(217,180,94,.32);--bgc:#0d1d3a;--trk:rgba(244,238,226,.08)}
 .bg{position:absolute;inset:0}
 .cream .bg{background:radial-gradient(ellipse at 50% 42%,#fffbf3 0%,#f7f0e2 55%,#ecdfc4 100%)}
 .navy .bg{background:radial-gradient(ellipse at 50% 40%,#13284d 0%,#0a1730 55%,#050c19 100%)}
@@ -22,12 +22,12 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 .wm{position:absolute;top:150px;left:0;right:0;text-align:center;font-weight:600;font-size:26px;letter-spacing:5px;color:var(--mut)}
 .cam{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:250px 100px 420px;color:var(--fg)}
 .serif{font-family:'Playfair',serif;font-weight:600}
-.xl{font-size:130px;line-height:1.04;letter-spacing:-1.5px}
+.xl{font-size:132px;line-height:1.04;letter-spacing:-1.5px}
 .l{font-size:100px;line-height:1.08;letter-spacing:-1px}
-.m{font-size:82px;line-height:1.14;letter-spacing:-.5px}
+.m{font-size:80px;line-height:1.1;letter-spacing:-.5px}
 .em{font-style:italic;color:var(--g)}
-.sub{font-weight:500;font-size:50px;line-height:1.38;color:var(--mut)}
-.lab{font-weight:700;font-size:30px;letter-spacing:9px;text-transform:uppercase;color:var(--g)}
+.sub{font-weight:500;font-size:46px;line-height:1.38;color:var(--mut)}
+.lab{font-weight:700;font-size:28px;letter-spacing:8px;text-transform:uppercase;color:var(--g)}
 .caps{font-weight:700;font-size:44px;letter-spacing:5px;text-transform:uppercase;color:var(--g)}
 .scene .alert{color:var(--r)}
 .scene .hair.alert{background:var(--r)}
@@ -36,142 +36,187 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 .ln>.in{display:inline-block;will-change:transform}
 .hair{height:3px;width:200px;background:var(--g);transform-origin:left center}
 .c{text-align:center}.c .hair{margin-left:auto;margin-right:auto;transform-origin:center}
-.mt1{margin-top:24px}.mt2{margin-top:46px}.mt3{margin-top:74px}
-.num{font-family:'Playfair',serif;font-weight:700;font-size:270px;line-height:.85;color:transparent;-webkit-text-stroke:3px var(--g)}
-.big{font-family:'Playfair',serif;font-weight:700;font-size:170px;line-height:1;letter-spacing:-3px}
-.row{display:flex;align-items:baseline;justify-content:space-between}
-.contact{display:inline-flex;flex-direction:column;gap:18px;align-items:center}
-.wa{display:inline-flex;align-items:center;gap:22px;font-weight:700;font-size:52px;color:var(--fg);letter-spacing:1px}
-.wa .dot{width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center}
-.wa .dot svg{width:34px;height:34px}
-.ig{font-weight:600;font-size:40px;color:var(--g);letter-spacing:2px}
+.mt1{margin-top:22px}.mt2{margin-top:44px}.mt3{margin-top:80px}
+.hdr{display:flex;align-items:center;gap:26px}
+.nums{font-family:'Playfair',serif;font-weight:700;font-size:110px;line-height:.9;color:transparent;-webkit-text-stroke:2.5px var(--g)}
+.big{font-family:'Playfair',serif;font-weight:700;font-size:176px;line-height:1;letter-spacing:-3px}
+/* linha do tempo */
+.tl{position:relative;padding-left:150px}
+.tl-line{position:absolute;left:40px;top:44px;height:580px;width:4px;background:var(--line)}
+.tl-fill{position:absolute;left:0;top:0;width:100%;height:290px;background:var(--g);transform-origin:top}
+.node{position:relative;height:290px}
+.dot{position:absolute;left:-152px;top:0;width:88px;height:88px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.done .dot{background:var(--g)}
+.now .dot{background:var(--r)}
+.now .ring{position:absolute;left:-152px;top:0;width:88px;height:88px;border-radius:50%;border:4px solid var(--r)}
+.next .dot{border:4px solid var(--line);background:var(--bgc)}
+.nt{font-family:'Playfair',serif;font-weight:600;font-size:76px;line-height:1.05}
+.ns{font-weight:500;font-size:44px;color:var(--mut);margin-top:10px}
+.tag{display:inline-block;margin-left:18px;vertical-align:middle;background:var(--r);color:#fff;font-weight:800;font-size:24px;letter-spacing:4px;padding:8px 16px;border-radius:8px}
+/* fluxo */
+.flow{position:relative;height:300px}
+.f-line{position:absolute;left:80px;width:720px;top:78px;height:4px;background:var(--line)}
+.f-fill{position:absolute;left:80px;width:0;top:78px;height:4px;background:var(--g)}
+.st{position:absolute;top:0;width:160px;text-align:center}
+.circ{width:160px;height:160px;border-radius:50%;border:4px solid var(--g);background:var(--bgc);display:flex;align-items:center;justify-content:center}
+.st .lb{font-weight:600;font-size:38px;margin-top:22px;color:var(--fg);white-space:nowrap;margin-left:-60px;margin-right:-60px}
+.redc{position:absolute;left:0;top:0;width:160px;height:160px;border-radius:50%;background:var(--r);display:flex;align-items:center;justify-content:center;gap:16px;box-shadow:0 0 60px rgba(236,74,80,.55)}
+.redc span{width:22px;height:70px;background:#fff;border-radius:4px}
+.token{position:absolute;top:58px;width:44px;height:44px;border-radius:50%;background:#f1d27f;box-shadow:0 0 30px 8px rgba(241,210,127,.6)}
+/* lista */
+.li{display:flex;align-items:center;gap:30px;font-weight:600;font-size:54px;margin-top:36px;position:relative}
+.li .b{width:20px;height:20px;background:var(--g);transform:rotate(45deg);flex:none}
+.li.alert .b{background:var(--r)}
+.hl{position:absolute;left:-20px;top:-8px;bottom:-8px;width:0;background:rgba(179,38,46,.12);border-left:6px solid var(--r);border-radius:6px}
+/* barras */
+.rowl{display:flex;justify-content:space-between;align-items:baseline}
+.trk{position:relative;height:74px;border-radius:37px;background:var(--trk);margin-top:16px;overflow:visible}
+.fl{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:37px}
+.fl.gold{background:linear-gradient(90deg,#b8903a,#e3c172)}
+.fl.red{background:linear-gradient(90deg,#c43a40,rgba(236,74,80,.85) 70%,rgba(236,74,80,0))}
+.cap{position:absolute;left:40%;top:-30px;bottom:-30px;width:0;border-left:4px dashed var(--fg);opacity:.75}
+.capl{position:absolute;left:40%;top:-74px;transform:translateX(-50%);font-weight:700;font-size:26px;letter-spacing:3px;white-space:nowrap}
+.v{font-family:'Playfair',serif;font-weight:700;font-size:62px}
+/* compensação */
+.ctrk{position:relative;height:120px;border-radius:20px;background:var(--trk);overflow:hidden}
+.cfill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#b8903a,#e3c172)}
+.cdebt{position:absolute;right:0;top:0;bottom:0;width:0;background:repeating-linear-gradient(135deg,#b3262e 0 18px,#c43a40 18px 36px)}
+.clabs{position:relative;height:60px;margin-top:18px}
+.clabs div{position:absolute;font-weight:700;font-size:32px;white-space:nowrap}
 #overlay{position:absolute;inset:0;pointer-events:none;z-index:90}
 #grain{position:absolute;inset:-60px;background:url('grain.png');background-size:540px 960px;mix-blend-mode:overlay;opacity:.18}
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,transparent 60%,rgba(0,0,0,.16) 100%)}
 #alarm{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(236,40,50,.55) 100%)}
 #leak{position:absolute;width:1700px;height:1700px;border-radius:50%;left:-310px;top:110px;opacity:0;background:radial-gradient(circle,rgba(255,226,160,.55),rgba(255,210,130,.18) 35%,transparent 65%);mix-blend-mode:screen}
 #prog{position:absolute;top:0;left:0;height:6px;background:linear-gradient(90deg,#a8822e,#e8c879);z-index:95}
+.contact{display:inline-flex;flex-direction:column;gap:18px;align-items:center}
+.wa{display:inline-flex;align-items:center;gap:22px;font-weight:700;font-size:52px;color:var(--fg);letter-spacing:1px}
+.wa .dt{width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center}
+.wa .dt svg{width:34px;height:34px}
+.ig{font-weight:600;font-size:40px;color:var(--g);letter-spacing:2px}
 </style></head>
 <body>
 
-<!-- 1 GANCHO -->
-<section class="scene navy" data-s="0" data-e="4.2" data-hook="1">
+<!-- 1 GANCHO: so duas frases, com tempo de leitura -->
+<section class="scene navy" data-s="0" data-e="4.6" data-hook="1">
   <div class="cam c">
     <div class="a" data-k="none"><span class="pill">ALERTA AO CREDOR</span></div>
     <div class="serif xl mt2">
       <span class="ln a" data-k="none"><span class="in">Seu precatório</span></span>
       <span class="ln a" data-k="none"><span class="in">pode ser</span></span>
-      <span class="ln a" data-k="hero"><span class="in em alert" id="hero" style="font-size:156px">suspenso.</span></span>
+      <span class="ln a" data-k="none"><span class="in em alert" id="hero" style="font-size:158px">suspenso.</span></span>
     </div>
-    <div class="hair alert a mt3" data-t="1.3" data-k="draw"></div>
-    <div class="caps alert a mt2" data-t="1.45" data-k="track">E sem prazo para acabar</div>
-    <div class="sub a mt2" data-t="2.5" data-k="fade" style="font-size:42px">O Senado já aprovou. Entenda.</div>
+    <div class="hair alert a mt3" data-t="1.9" data-k="draw"></div>
+    <div class="caps alert a mt2" data-t="2.05" data-k="track">E sem prazo para acabar</div>
   </div>
 </section>
 
-<!-- 2 PEC -->
-<section class="scene cream" data-s="4.2" data-e="9.2">
+<!-- 2 LINHA DO TEMPO -->
+<section class="scene cream" data-s="4.6" data-e="9.8">
+  <div class="cam">
+    <div class="lab a" data-t="0.3" data-k="track">Onde está a PEC 26/2026</div>
+    <div class="tl mt3">
+      <div class="tl-line a" data-t="0.4" data-k="growy"><div class="tl-fill a" data-t="1.3" data-k="growy" data-d="1.0"></div></div>
+      <div class="node done">
+        <div class="dot a" data-t="0.55" data-k="pop"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="a" data-t="0.7" data-k="fade"><div class="nt">Senado</div><div class="ns">Aprovada em 10/12/2026</div></div>
+      </div>
+      <div class="node now">
+        <div class="ring a" data-t="2.4" data-k="ring"></div>
+        <div class="dot a" data-t="2.2" data-k="pop"></div>
+        <div class="a" data-t="2.3" data-k="fade"><div class="nt">Câmara<span class="tag">AGORA</span></div><div class="ns">Votação em dois turnos</div></div>
+      </div>
+      <div class="node next" style="height:auto">
+        <div class="dot a" data-t="3.0" data-k="pop"></div>
+        <div class="a" data-t="3.1" data-k="fade"><div class="nt" style="color:var(--mut)">Promulgação</div><div class="ns">Só então passa a valer</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 MUDANCA 01: FLUXO -->
+<section class="scene navy" data-s="9.8" data-e="16.6" data-fx="flow">
+  <div class="cam">
+    <div class="hdr"><div class="nums a" data-t="0.25" data-k="clip">01</div>
+      <div class="serif m"><span class="ln a" data-t="0.4"><span class="in">Incidente de</span></span><span class="ln a" data-t="0.55"><span class="in em">conformidade</span></span></div></div>
+    <div class="sub a mt2" data-t="0.9" data-k="fade">Revisão em colegiado do CNJ,<br>com participação do Executivo.</div>
+    <div class="flow mt3">
+      <div class="f-line a" data-t="1.4" data-k="drawx"></div>
+      <div class="f-fill"></div>
+      <div class="st" style="left:0"><div class="circ a" data-t="1.5" data-k="pop"><svg width="70" height="84" viewBox="0 0 70 84"><rect x="3" y="3" width="64" height="78" rx="8" fill="none" stroke="currentColor" stroke-width="5"/><path d="M15 24h40M15 38h40M15 52h26" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div><div class="lb a" data-t="1.6" data-k="fade">Precatório</div></div>
+      <div class="st" style="left:360px"><div class="circ a" data-t="1.65" data-k="pop"><span class="serif" style="font-size:52px;color:var(--g)">CNJ</span></div><div class="lb a" data-t="1.75" data-k="fade">Revisão</div></div>
+      <div class="st" style="left:720px"><div class="circ a" data-t="1.8" data-k="pop" style="border-color:var(--line)"></div><div class="redc a" data-t="3.9" data-k="pop"><span></span><span></span></div><div class="lb a" data-t="1.9" data-k="fade">Pagamento</div></div>
+      <div class="token"></div>
+    </div>
+    <div class="caps alert a mt2" data-t="4.2" data-k="track">Suspenso, sem prazo máximo</div>
+  </div>
+</section>
+
+<!-- 4 HIPOTESES -->
+<section class="scene cream" data-s="16.6" data-e="21.6">
+  <div class="cam">
+    <div class="lab a" data-t="0.3" data-k="track">O que pode levar à revisão</div>
+    <div class="li a mt2" data-t="0.55" data-k="slide"><span class="b"></span>Erro de cálculo</div>
+    <div class="li a" data-t="0.85" data-k="slide"><span class="b"></span>Duplicidade</div>
+    <div class="li a" data-t="1.15" data-k="slide"><span class="b"></span>Divergência de valor</div>
+    <div class="li alert a" data-t="1.7" data-k="slide"><div class="hl a" data-t="2.0" data-k="fillw" data-w="104"></div><span class="b"></span>Falta de comunicação<br>da cessão</div>
+    <div class="lab alert a mt3" data-t="2.6" data-k="track">Atenção, cessionários</div>
+    <div class="sub a mt1" data-t="2.9" data-k="fade" style="font-size:34px">Entre outras hipóteses.</div>
+  </div>
+</section>
+
+<!-- 5 MUDANCA 02: BARRAS -->
+<section class="scene navy" data-s="21.6" data-e="28.6">
+  <div class="cam">
+    <div class="hdr"><div class="nums a" data-t="0.25" data-k="clip">02</div>
+      <div class="serif m"><span class="ln a" data-t="0.4"><span class="in">Câmara de</span></span><span class="ln a" data-t="0.55"><span class="in em">conciliação</span></span></div></div>
+    <div class="sub a mt2" data-t="0.9" data-k="fade">Para precatórios de elevado valor<br>devidos pela União.</div>
+    <div class="mt3" style="position:relative">
+      <div class="rowl a" data-t="1.6" data-k="fade"><span class="lab" style="color:var(--mut)">Deságio hoje</span><span class="v">até 40%</span></div>
+      <div class="trk a" data-t="1.6" data-k="fade"><div class="fl gold a" data-t="1.9" data-k="fillw" data-w="40"></div></div>
+      <div class="rowl a mt3" data-t="2.9" data-k="fade"><span class="lab alert">Com a PEC</span><span class="v alert" style="font-style:italic">sem teto</span></div>
+      <div class="trk a" data-t="2.9" data-k="fade"><div class="fl red a" data-t="3.2" data-k="fillw" data-w="100" data-d="1.6"></div></div>
+      <div class="cap a" data-t="2.0" data-k="growy" style="top:96px;height:340px;bottom:auto"></div>
+    </div>
+    <div class="sub a mt3" data-t="4.6" data-k="fade" style="font-size:40px">Deságio mínimo, sem limite expresso.<br><b style="color:var(--fg)">O acordo depende da adesão do credor.</b></div>
+  </div>
+</section>
+
+<!-- 6 MUDANCA 03: COMPENSACAO -->
+<section class="scene cream" data-s="28.6" data-e="34.8">
+  <div class="cam">
+    <div class="hdr"><div class="nums a" data-t="0.25" data-k="clip">03</div>
+      <div class="serif m"><span class="ln a" data-t="0.4"><span class="in">Compensação</span></span><span class="ln a" data-t="0.55"><span class="in em">obrigatória</span></span></div></div>
+    <div class="sub a mt2" data-t="0.9" data-k="fade">Estados, DF e municípios com dívidas<br>vencidas com outros entes.</div>
+    <div class="rowl a mt3" data-t="1.6" data-k="fade"><span class="lab" style="color:var(--mut)">Precatório</span><span class="v">R$ 100 mi</span></div>
+    <div class="ctrk a mt1" data-t="1.6" data-k="fade"><div class="cfill a" data-t="1.7" data-k="fillw" data-w="100" data-d="0.9"></div><div class="cdebt a" data-t="2.7" data-k="fillw" data-w="60" data-d="1.0"></div></div>
+    <div class="clabs"><div class="a alert" data-t="3.1" data-k="fade" style="right:0">Dívida abatida: R$ 60 mi</div></div>
+    <div class="rowl a mt2" data-t="3.8" data-k="fade"><span class="lab">Valor a receber</span><span class="v" style="color:var(--g)">R$ <span class="cnt" data-t="3.8" data-from="100" data-to="40" data-d="0.9">100</span> mi</span></div>
+    <div class="lab a mt2" data-t="4.3" data-k="fade" style="font-size:22px;letter-spacing:5px;color:var(--mut)">Exemplo ilustrativo</div>
+  </div>
+</section>
+
+<!-- 7 NUMERO -->
+<section class="scene navy" data-s="34.8" data-e="39.2">
   <div class="cam c">
-    <div class="lab a" data-t="0.35" data-k="track">Aprovada no Senado · 10/12/2026</div>
-    <div class="serif xl mt2"><span class="ln a" data-t="0.5"><span class="in">PEC <span class="em">26</span>/2026</span></span></div>
-    <div class="hair a mt2" data-t="1.0" data-k="draw"></div>
-    <div class="sub a mt2" data-t="1.2" data-k="fade">Agora, segue para a<br>Câmara dos Deputados.</div>
-  </div>
-</section>
-
-<!-- 3 MUDANCA 01 -->
-<section class="scene navy" data-s="9.2" data-e="15">
-  <div class="cam">
-    <div class="num a" data-t="0.3" data-k="clip">01</div>
-    <div class="serif l mt2">
-      <span class="ln a" data-t="0.6"><span class="in">Incidente de</span></span>
-      <span class="ln a" data-t="0.75"><span class="in em">conformidade</span></span>
-    </div>
-    <div class="sub a mt2" data-t="1.3" data-k="fade">O precatório passa por revisão<br>no CNJ, com participação<br>do Poder Executivo.</div>
-    <div class="hair alert a mt3" data-t="2.4" data-k="draw"></div>
-    <div class="caps alert a mt2" data-t="2.55" data-k="track" style="font-size:40px">Pagamento suspenso,<br>sem prazo máximo</div>
-  </div>
-</section>
-
-<!-- 4 CESSAO -->
-<section class="scene cream" data-s="15" data-e="20">
-  <div class="cam">
-    <div class="lab alert a" data-t="0.35" data-k="track">Atenção, cessionários</div>
-    <div class="serif m mt2">
-      <span class="ln a" data-t="0.55"><span class="in">A <span class="em alert">falta de comunicação</span></span></span>
-      <span class="ln a" data-t="0.7"><span class="in">da cessão está entre</span></span>
-      <span class="ln a" data-t="0.85"><span class="in">as hipóteses.</span></span>
-    </div>
-  </div>
-</section>
-
-<!-- 5 MUDANCA 02 -->
-<section class="scene navy" data-s="20" data-e="24.4">
-  <div class="cam">
-    <div class="num a" data-t="0.3" data-k="clip">02</div>
-    <div class="serif l mt2">
-      <span class="ln a" data-t="0.6"><span class="in">Câmara de</span></span>
-      <span class="ln a" data-t="0.75"><span class="in em">conciliação</span></span>
-    </div>
-    <div class="sub a mt2" data-t="1.3" data-k="fade">Para precatórios de elevado<br>valor devidos pela União.</div>
-  </div>
-</section>
-
-<!-- 6 DESAGIO -->
-<section class="scene cream" data-s="24.4" data-e="29.6">
-  <div class="cam">
-    <div class="lab a" data-t="0.3" data-k="track" style="color:var(--mut)">Hoje, nos acordos diretos</div>
-    <div class="big mt1"><span class="ln a" data-t="0.45"><span class="in">até <span class="em">40%</span></span></span></div>
-    <div class="hair a mt2" data-t="1.3" data-k="draw" data-op=".5" style="width:100%;height:2px"></div>
-    <div class="lab alert a mt2" data-t="1.6" data-k="track">Com a PEC</div>
-    <div class="big mt1"><span class="ln a" data-t="1.75"><span class="in em alert">sem teto</span></span></div>
-    <div class="sub a mt2" data-t="2.6" data-k="fade" style="font-size:44px">O acordo depende da adesão do credor.</div>
-  </div>
-</section>
-
-<!-- 7 MUDANCA 03 -->
-<section class="scene navy" data-s="29.6" data-e="34.4">
-  <div class="cam">
-    <div class="num a" data-t="0.3" data-k="clip">03</div>
-    <div class="serif l mt2">
-      <span class="ln a" data-t="0.6"><span class="in">Compensação</span></span>
-      <span class="ln a" data-t="0.75"><span class="in em">obrigatória</span></span>
-    </div>
-    <div class="sub a mt2" data-t="1.3" data-k="fade">Precatórios de Estados, DF<br>e municípios abatidos de<br>dívidas com outros entes.</div>
-  </div>
-</section>
-
-<!-- 8 NUMERO -->
-<section class="scene cream" data-s="34.4" data-e="38.6">
-  <div class="cam c">
-    <div class="lab a" data-t="0.3" data-k="track">Impacto estimado</div>
+    <div class="lab a" data-t="0.3" data-k="track">Impacto estimado em 2027</div>
     <div class="big mt2"><span class="ln a" data-t="0.45"><span class="in">R$ <span class="em"><span class="cnt" data-t="0.45" data-to="15" data-d="1.4">15</span> bi</span></span></span></div>
-    <div class="sub a mt2" data-t="1.1" data-k="fade">a menos em pagamentos<br>de precatórios em 2027.</div>
+    <div class="sub a mt2" data-t="1.1" data-k="fade">a menos em pagamentos<br>de precatórios.</div>
     <div class="lab a mt3" data-t="1.6" data-k="fade" style="font-size:22px;letter-spacing:5px;color:var(--mut)">Estimativa do Ministério da Fazenda</div>
   </div>
 </section>
 
-<!-- 9 NAO E LEI -->
-<section class="scene navy" data-s="38.6" data-e="41.4">
+<!-- 8 CTA -->
+<section class="scene cream" data-s="39.2" data-e="45" data-last="1">
   <div class="cam c">
-    <div class="serif xl">
-      <span class="ln a" data-t="0.3"><span class="in">Ainda <span class="em alert">não</span></span></span>
-      <span class="ln a" data-t="0.45"><span class="in">é lei.</span></span>
-    </div>
-    <div class="sub a mt2" data-t="1.0" data-k="fade">Falta a votação na Câmara.</div>
-  </div>
-</section>
-
-<!-- 10 CTA -->
-<section class="scene cream" data-s="41.4" data-e="45" data-last="1">
-  <div class="cam c">
-    <div class="sub a" data-t="0.3" data-k="fade" style="color:var(--fg)">Tem precatório?</div>
-    <div class="lab a mt2" data-t="0.55" data-k="track">Comente</div>
-    <div class="big mt1"><span class="ln a" data-t="0.65"><span class="in em">“PEC”</span></span></div>
-    <div class="hair a mt2" data-t="1.2" data-k="draw"></div>
+    <div class="lab alert a" data-t="0.3" data-k="track">Ainda não é lei</div>
+    <div class="sub a mt2" data-t="0.55" data-k="fade" style="color:var(--fg)">Tem precatório?</div>
+    <div class="lab a mt2" data-t="0.8" data-k="track">Comente</div>
+    <div class="big mt1"><span class="ln a" data-t="0.9"><span class="in em">“PEC”</span></span></div>
+    <div class="hair a mt2" data-t="1.4" data-k="draw"></div>
     <div class="contact mt2">
-      <div class="wa a" data-t="1.35" data-k="fade"><span class="dot"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>(82) 99129-4358</div>
-      <div class="ig a" data-t="1.6" data-k="fade">@viniciuscaesar_</div>
+      <div class="wa a" data-t="1.6" data-k="fade"><span class="dt"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>(82) 99129-4358</div>
+      <div class="ig a" data-t="1.85" data-k="fade">@viniciuscaesar_</div>
     </div>
   </div>
 </section>
@@ -182,10 +227,10 @@ body{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
 <script>
 const DUR=45, TR=1.0;
 const clamp=x=>Math.max(0,Math.min(1,x));
-const eo=x=>1-Math.pow(1-x,4);                  // quart out (suave)
+const eo=x=>1-Math.pow(1-x,4);
 const eo5=x=>1-Math.pow(1-x,5);
-const ei=x=>x*x*x;
-const sio=x=>-(Math.cos(Math.PI*x)-1)/2;        // sine in-out
+const sio=x=>-(Math.cos(Math.PI*x)-1)/2;
+const bo=x=>{const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
 const scenes=[...document.querySelectorAll('.scene')];
 scenes.forEach((sc,i)=>{
@@ -198,69 +243,89 @@ scenes.forEach((sc,i)=>{
   sc.querySelectorAll('.a').forEach((el,j)=>el.dataset.j=j);
 });
 const starts=scenes.slice(1).map(s=>+s.dataset.s);
+const FX={
+  flow(sc,lt){
+    // ficha percorre o fluxo: precatório -> CNJ (pausa) -> pagamento (para)
+    let p=0;
+    if(lt>=1.9) p=0.5*sio(clamp((lt-1.9)/1.0));
+    if(lt>=3.1) p=0.5+0.5*sio(clamp((lt-3.1)/0.8));
+    const tok=sc.querySelector('.token'), fill=sc.querySelector('.f-fill');
+    tok.style.left=(80+720*p-22)+'px'; fill.style.width=(720*p)+'px';
+    tok.style.opacity=lt<1.85?0:clamp((lt-1.85)/0.2);
+    // ao chegar ao CNJ, ficha pulsa (análise)
+    const pulse= lt>2.9&&lt<3.1 ? 1.25 : (lt>3.9? 0.0001: 1);
+    tok.style.transform=`scale(${lt>3.9? 1-clamp((lt-3.9)/0.25):(lt>2.7&&lt<3.2?1+0.25*Math.sin((lt-2.7)*Math.PI/0.5):1)})`;
+  }
+};
 function render(t){
   document.getElementById('prog').style.width=(clamp(t/DUR)*100)+'%';
   const f=Math.floor(t*24);document.getElementById('grain').style.transform=`translate(${(rnd(f)-.5)*60}px,${(rnd(f+7)-.5)*60}px)`;
-  // alarme vermelho no gancho
-  let al=0;[-0.3,0.85,1.7].forEach((p,k)=>{const x=t-p;if(x>=0&&x<0.8)al=Math.max(al,(k===2?.5:1)*Math.sin(Math.PI*Math.min(1,x/0.8))*(1-x/0.8*0.3))});
-  document.getElementById('alarm').style.opacity=al*0.85;
-  // brilho de luz nas transições
+  let al=0;[-0.3,1.1,2.5].forEach((p,k)=>{const x=t-p;if(x>=0&&x<1.0)al=Math.max(al,(k===2?.45:1)*Math.sin(Math.PI*x));});
+  document.getElementById('alarm').style.opacity=al*0.8;
   let lk=0,li=0;starts.forEach((s,k)=>{const x=(t-s+0.35)/1.2;if(x>0&&x<1){lk=Math.sin(Math.PI*x);li=k}});
-  const L=document.getElementById('leak');L.style.opacity=lk*0.28;L.style.transform=`translate(${(li%2?1:-1)*(300-600*clamp((t%100)%1))}px,${(rnd(li)-.5)*500}px)`;
+  const L=document.getElementById('leak');L.style.opacity=lk*0.28;L.style.transform=`translate(${(li%2?1:-1)*200}px,${(rnd(li)-.5)*500}px)`;
   scenes.forEach((sc,i)=>{
     const s=+sc.dataset.s,e=+sc.dataset.e,last=!!sc.dataset.last;
     if(t<s||t>=e+TR||(last&&t>=e)){sc.style.display='none';return}
     sc.style.display='block';sc.style.zIndex=i+1;
     const lt=t-s,dur=e-s;
-    // dissolução suave com profundidade
-    const pin= i===0?1:sio(clamp(lt/TR));
-    sc.style.opacity=pin;
+    sc.style.opacity= i===0?1:sio(clamp(lt/TR));
     sc.querySelector('.glow').style.transform=`translate(${Math.sin(t*.25)*140}px,${Math.cos(t*.2)*160}px)`;
     const sw=sc.querySelector('.sweep');sw.style.left=(((t*.09+.15)%1)*2400-900)+'px';sw.style.transform='rotate(18deg)';
     sc.querySelectorAll('.bokeh').forEach(b=>{const k=+b.dataset.b;
       const x=rnd(k+1)*1080+Math.sin(t*.3+k)*60, y=((rnd(k+2)*2100 - t*(18+rnd(k+5)*22))%2100+2100)%2100-90;
       b.style.transform=`translate(${x}px,${y}px)`});
-    // câmera: entra levemente afastada e avança devagar
     const cam=sc.querySelector('.cam');
-    let sc0 = 0.965+0.035*eo5(clamp(lt/1.4)) + 0.03*sio(clamp(lt/(dur+TR)));
-    if(sc.dataset.hook){ const h=eo5(clamp(t/0.7)); sc0=1.07-0.07*h + 0.03*sio(clamp(t/4.2));
-      let sh=0; if(t<0.35) sh=(1-t/0.35)*10; if(t>1.3&&t<1.55) sh=(1-(t-1.3)/0.25)*6;
-      cam.style.transform=`translate(${Math.sin(t*95)*sh}px,${Math.cos(t*80)*sh}px) scale(${sc0})`;
-    } else cam.style.transform=`scale(${sc0})`;
-    // brilho glitch na palavra principal
+    let sc0=0.97+0.03*eo5(clamp(lt/1.4))+0.025*sio(clamp(lt/(dur+TR)));
+    if(sc.dataset.hook) sc0=1.0+0.035*sio(clamp(t/4.6));
+    cam.style.transform=`scale(${sc0})`;
     const hero=sc.querySelector('#hero');
-    if(hero){const g=(t>0.2&&t<0.38)||(t>1.3&&t<1.42)||(t>2.9&&t<2.98);
-      const gl=eo(clamp(t/1.2));
-      hero.style.textShadow=(g?'-7px 0 rgba(0,210,255,.55), 7px 0 rgba(255,40,60,.7), ':'')+`0 0 ${46-26*gl}px rgba(236,74,80,${0.75-0.4*gl})`;}
+    if(hero){const g=(t>0.3&&t<0.42);const gl=eo(clamp(t/1.5));
+      hero.style.textShadow=(g?'-5px 0 rgba(0,210,255,.45), 5px 0 rgba(255,40,60,.6), ':'')+`0 0 ${46-24*gl}px rgba(236,74,80,${0.75-0.4*gl})`;}
     sc.querySelectorAll('.a').forEach(el=>{
       const k=el.dataset.k||'line', t0=+(el.dataset.t||0), j=+el.dataset.j;
-      const tx= last?1e9: dur-0.5+j*0.02;
-      const D= k==='line'?1.1:1.0;
-      const pin= k==='none'||k==='hero' ? 1 : eo(clamp((lt-t0)/D));
+      const tx= last?1e9: dur-0.5+j*0.015;
+      const D=+(el.dataset.d|| (k==='line'?1.1:k==='pop'?0.7:k==='fillw'?1.2:1.0));
+      const raw=clamp((lt-t0)/D);
+      const pin= k==='none' ? 1 : (k==='pop'?bo(raw):eo(raw));
       const pout= sio(clamp((lt-tx)/0.5));
-      const vis=(k==='none'||k==='hero'||lt>=t0);
+      const vis=(k==='none'||lt>=t0);
       if(!vis){ if(k==='line'){el.firstElementChild.style.transform='translateY(120%)'} else el.style.opacity=0; return;}
-      if(k==='line'||k==='none'||k==='hero'){
+      const blurOut=pout?`blur(${pout*10}px)`:'';
+      if(k==='line'||k==='none'){
         const inn=el.firstElementChild;
-        if(!inn){el.style.opacity=1-pout;el.style.filter=`blur(${pout*10}px)`;return;}
+        if(!inn){el.style.opacity=1-pout;el.style.filter=blurOut;return;}
         inn.style.transform=`translateY(${(1-pin)*120}%) skewY(${(1-pin)*4}deg)`;
-        inn.style.filter=`blur(${(1-pin)*6}px)`;
-        el.style.opacity=1-pout; el.style.transform=`translateY(${-pout*40}px)`;el.style.filter=pout?`blur(${pout*10}px)`:'none';
+        inn.style.filter=pin<1?`blur(${(1-pin)*6}px)`:'none';
+        el.style.opacity=1-pout; el.style.transform=`translateY(${-pout*40}px)`;el.style.filter=blurOut;
       } else if(k==='fade'){
-        el.style.opacity=pin*(1-pout);el.style.filter=`blur(${(1-pin)*12+pout*10}px)`;el.style.transform=`translateY(${(1-pin)*34-pout*30}px)`;
+        el.style.opacity=pin*(1-pout);el.style.filter=`blur(${(1-pin)*12+pout*10}px)`;el.style.transform=`translateY(${(1-pin)*30-pout*30}px)`;
+      } else if(k==='slide'){
+        el.style.opacity=clamp(raw*2)*(1-pout);el.style.transform=`translateX(${(1-pin)*-90}px)`;el.style.filter=`blur(${(1-pin)*8+pout*10}px)`;
       } else if(k==='track'){
-        const fs=parseFloat(getComputedStyle(el).fontSize);const base=fs>40?5:(fs<26?5:9);
-        el.style.opacity=pin*(1-pout);el.style.letterSpacing=base+(1-pin)*18+'px';el.style.filter=`blur(${(1-pin)*6+pout*10}px)`;
+        const fs=parseFloat(getComputedStyle(el).fontSize);const base=fs>40?5:(fs<26?5:8);
+        el.style.opacity=pin*(1-pout);el.style.letterSpacing=base+(1-pin)*16+'px';el.style.filter=`blur(${(1-pin)*6+pout*10}px)`;
       } else if(k==='draw'){
-        el.style.transform=`scaleX(${pin})`;el.style.opacity=(1-pout)*(+(el.dataset.op||1));
+        el.style.transform=`scaleX(${pin})`;el.style.opacity=1-pout;
+      } else if(k==='drawx'){
+        el.style.transformOrigin='left center';el.style.transform=`scaleX(${pin})`;el.style.opacity=1-pout;
+      } else if(k==='growy'){
+        el.style.transformOrigin='top center';el.style.transform=`scaleY(${pin})`;el.style.opacity=1-pout;
+      } else if(k==='pop'){
+        el.style.opacity=clamp(raw*3)*(1-pout);el.style.transform=`scale(${0.4+0.6*pin})`;el.style.filter=blurOut;
+      } else if(k==='fillw'){
+        el.style.width=(+el.dataset.w*pin)+'%';el.style.opacity=1-pout;
+      } else if(k==='ring'){
+        const ph=((lt-t0)%1.3)/1.3;el.style.transform=`scale(${1+ph*0.9})`;el.style.opacity=(1-ph)*0.9*(1-pout);
       } else if(k==='clip'){
-        el.style.clipPath=`inset(0 ${(1-pin)*100}% 0 0)`;el.style.opacity=1-pout;el.style.transform=`translateX(${(1-pin)*-40}px)`;el.style.filter=pout?`blur(${pout*10}px)`:'none';
+        el.style.clipPath=`inset(0 ${(1-pin)*100}% 0 0)`;el.style.opacity=1-pout;el.style.transform=`translateX(${(1-pin)*-30}px)`;el.style.filter=blurOut;
       }
     });
     sc.querySelectorAll('.cnt').forEach(el=>{
-      const d=+(el.dataset.d||0.9);const p=eo(clamp((lt-(+el.dataset.t))/d));
-      el.textContent=Math.round(p*(+el.dataset.to));
+      const d=+(el.dataset.d||0.9);const p=eo(clamp((lt-(+el.dataset.t))/d));const fr=+(el.dataset.from||0);
+      el.textContent=Math.round(fr+(+el.dataset.to-fr)*p);
     });
+    if(sc.dataset.fx) FX[sc.dataset.fx](sc,lt);
   });
 }
 window.render=render; render(0);
