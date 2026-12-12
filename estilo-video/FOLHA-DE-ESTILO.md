@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9, a seção 2.7.2 com novos efeitos e regras de uso, e o ajuste de velocidade dos movimentos (mais lentos e suaves). Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
+**Versão:** 1.6, de 12/12/2026. Acrescentado o estudo do carrossel 10 (20 efeitos em quatro grupos) e a seção 2.7.3 com 13 efeitos novos e a regra de montagem por grupos. Versão anterior: 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9, a seção 2.7.2 com novos efeitos e regras de uso, e o ajuste de velocidade dos movimentos (mais lentos e suaves). Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -118,6 +118,55 @@ Medições: FFmpeg (resolução, quadros por segundo, cortes, volume) e Whisper 
 * **Sumário fixo com contador** transforma uma lista em série e segura a pessoa até o fim para ver o último item.
 * **A chamada final muda de cor no momento da ênfase**, o que funciona como um segundo gancho.
 * **Volume entre -14,1 e -14,5 LUFS**, confirmando o padrão de -14 desta folha.
+
+### Estudo complementar: carrossel 10 (enviado em 12/12/2026)
+
+**Origem e método.** Post em carrossel do perfil @gut1n (Pedro Augusto), com 7 imagens. É um catálogo ilustrado de 20 efeitos, e não um vídeo. O Instagram só libera as imagens com login, por isso o estudo foi feito a partir dos prints enviados por Vinicius Caesar: imagens 1 a 6 (a imagem 7 não foi recebida). Cada efeito aparece em um quadro parado com nome e descrição de uma linha. O movimento descrito abaixo vem dessas descrições do próprio post, e não de observação do efeito rodando.
+
+**Como o post é montado.** Fundo creme quadriculado, título em preto com destaque em faixa laranja ("20 efeitos de vídeo pro Claude"), numeração "01 / 07" no topo e cartões de borda verde-limão. Os 20 efeitos são separados em quatro grupos, sinalizados por bolinhas: **atrás de você** (6), **movimento** (5), **na tela** (6) e **visual** (3). A chamada é "Comente 'L30' que te mando o guia completo no direct".
+
+| Nº | Nome no post | Descrição do próprio post | Grupo | Já existe nesta folha? |
+|---|---|---|---|---|
+| 01 | orbit | Seus reels giram em volta da cabeça | Atrás de você | Sim (órbita) |
+| 02 | locked-on | Uma mira trava no rosto e a câmera segue | Movimento | Parcial (marcações no rosto) |
+| 03 | spotlight | Apaga as luzes e só você fica aceso | Visual | Sim (holofote) |
+| 04 | comment-box | Um comentário se digita e é publicado | Na tela | Sim (comentário na tela) |
+| 05 | backdrop-word | Uma palavra gigante cai atrás de você | Atrás de você | Sim (palavra gigante atrás) |
+| 06 | rabbit-hole | O vídeo vira um túnel girando | Movimento | Não |
+| 07 | glass-widgets | Janelas de vidro flutuam em volta | Na tela | Sim (widgets de vidro) |
+| 08 | moody | Uma cor com clima de cinema | Visual | Não |
+| 09 | phone-fan | Seus reels abrem em leque de celulares | Atrás de você | Não |
+| 10 | todo | Um checklist do lado vai sendo marcado | Na tela | Sim (checklist do processo) |
+| 11 | swipe | Um antes e depois passa por você | Movimento | Não |
+| 12 | tap | O botão Seguir vira Seguindo | Na tela | Sim (usado na versão 5) |
+| 13 | lineup | Cards numerados em arco sobre a cabeça | Atrás de você | Não |
+| 14 | split-headline | Uma manchete te empurra pra baixo | Movimento | Parcial (tela dividida, sem o empurrão) |
+| 15 | reject-stamp | Um carimbo vermelho bate na tela | Na tela | Não |
+| 16 | cover-star | Você vira capa de revista | Visual | Não |
+| 17 | led-sign | As luzes caem e um letreiro de LED acende | Atrás de você | Não |
+| 18 | place-in-grid | Você encolhe pro meio do seu perfil | Movimento | Não |
+| 19 | tape-label | Uma fita amarela com a sua frase no peito | Na tela | Não |
+| 20 | huge-strike | Palavra gigante atrás e um risco vermelho | Atrás de você | Não |
+
+**Detalhes visuais observados nos quadros:**
+* **Mira travada:** quatro cantos brancos finos em volta do rosto e uma etiqueta laranja "FOCO" na base.
+* **Túnel:** quatro ou cinco cópias do vídeo, cada uma menor e um pouco mais girada, com borda branca, formando um corredor em espiral.
+* **Clima de cinema:** imagem mais escura, contraste alto e cor fria nas sombras, sem nenhum texto.
+* **Leque:** três telas de celular com o apresentador, abertas em leque sobre fundo claro, com o título "SEUS REELS".
+* **Antes e depois:** linha vertical branca com um botão redondo de arrastar no meio; à esquerda a imagem sem tratamento ("ANTES"), à direita a imagem tratada e quente ("DEPOIS").
+* **Cards em arco:** quatro cartões brancos inclinados com números laranja de 1 a 4, em semicírculo acima da cabeça.
+* **Manchete que empurra:** bloco creme no alto com selo "NOVO" e título com destaque em laranja; o vídeo fica comprimido na metade de baixo.
+* **Carimbo:** palavra em vermelho, caixa alta, dentro de um retângulo vermelho inclinado, com textura de tinta.
+* **Capa de revista:** nome da revista em serifa enorme atrás da cabeça, chamada em caixa alta à esquerda com uma linha em laranja, e frase em itálico à direita.
+* **Letreiro de LED:** fundo apagado e palavra em pontos de luz laranja, como painel de LED, atrás da cabeça.
+* **Grade do perfil:** o vídeo encolhe para o quadrado central de uma grade de 3 x 3 com capas coloridas, sobre o fundo desfocado.
+* **Fita:** faixa amarela inclinada sobre o peito, com texto preto em fonte monoespaçada.
+* **Palavra riscada:** palavra gigante em serifa branca atrás da cabeça, cortada por um traço vermelho horizontal.
+
+**O que o carrossel acrescenta ao que já foi aprendido:**
+* **Separar os efeitos em grupos** (atrás de você, movimento, na tela, visual) ajuda a montar cada vídeo com variedade: o ideal é usar pelo menos um de cada grupo, sem repetir o mesmo grupo duas vezes seguidas.
+* **Cada efeito tem um nome curto e fixo.** Isso facilita pedir e revisar edições: Vinicius pode indicar "carimbo aos 12 segundos" em vez de descrever o efeito.
+* **Onze efeitos são novos** em relação ao que esta folha já tinha e dois completam efeitos existentes (ver seção 2.7.3). Os outros sete confirmam escolhas que já estão no estilo.
 
 ---
 
@@ -259,6 +308,28 @@ Mesmas regras do catálogo anterior: dourado, branco creme e azul escuro, vermel
 * **Um figurino por vídeo.** Escolha um estilo (documental em preto e branco e dourado, colagem de alerta ou limpo e calmo) e mantenha do começo ao fim. A troca de figurino só vale em vídeo que fale de estilos, como no vídeo 8.
 * **Ritmo de vitrine só em vitrine.** O vídeo 9 troca de efeito quase a cada segundo porque o assunto é a própria lista de efeitos. Nos seus vídeos de conteúdo, continua valendo um efeito de destaque a cada 3 a 6 segundos.
 * **Rótulos técnicos com conteúdo real.** Percentuais de "análise" são elementos de cena; não podem sugerir prazo, valor ou resultado do caso.
+
+### 2.7.3 Novos efeitos do catálogo (versão própria, a partir do carrossel 10)
+
+Mesmas regras dos catálogos anteriores: dourado, branco creme e azul escuro, vermelho só para alerta, nenhum texto, nome ou marca dos modelos, e todo número com fonte comprovada.
+
+| Efeito | Grupo | Como fica nos seus vídeos | Quando usar | Viabilidade aqui |
+|---|---|---|---|---|
+| **Carimbo de alerta** | Na tela | Carimbo vermelho inclinado com textura de tinta, batendo com som seco: "CUIDADO", "MITO" ou "ATENÇÃO" | Golpes, promessas falsas e mitos sobre precatórios | Pronto para usar. Nunca usar palavras que pareçam decisão judicial ("INDEFERIDO", "REPROVADO") sobre caso real |
+| **Palavra riscada** | Atrás de você | Palavra gigante em dourado atrás da cabeça, cortada por um traço vermelho que se desenha | Desfazer um mito ("ESPERAR" riscado quando a fala apresenta outras alternativas) | Pronto para usar |
+| **Cards numerados em arco** | Atrás de você | Quatro cartões creme com números dourados em semicírculo acima da cabeça, acendendo um a um | Etapas de um processo, com as etapas reais | Pronto para usar |
+| **Letreiro de LED** | Atrás de você | O fundo escurece e uma palavra acende em pontos de luz dourados ("PRECATÓRIO", "ALAGOAS") | Abertura e gancho | Pronto para usar |
+| **Fita no peito** | Na tela | Faixa dourada inclinada sobre o peito, com texto azul escuro em fonte monoespaçada ("PRECATÓRIO ESTADUAL") | Apresentar o tema do vídeo nos primeiros segundos | Pronto para usar |
+| **Mira travada** | Movimento | Cantos dourados finos em volta do rosto, etiqueta "FOCO" e câmera que acompanha o rosto | Frase principal do vídeo | Pronto para usar com você parado; se você se mover muito, exige uma etapa de rastreamento do rosto |
+| **Túnel** | Movimento | O vídeo se repete em cópias menores e giradas, com borda dourada, formando um corredor | Transição para um assunto mais profundo ("vamos entender o processo") | Pronto para usar |
+| **Antes e depois** | Movimento | Linha dourada com botão de arrastar que passa sobre você, revelando o outro lado | Comparar duas situações com base real (exemplo: precatório comum e precatório com cessão) | Pronto para usar; o conteúdo dos dois lados precisa de fonte |
+| **Manchete que empurra** | Movimento | Bloco creme desce do topo com uma manchete e empurra você para a metade de baixo | Notícia, mudança de lei ou decisão, sempre com a fonte na tela | Pronto para usar |
+| **Grade do perfil** | Movimento | Você encolhe para o quadrado central de uma grade 3 x 3 com as capas dos seus vídeos | Chamada final para seguir o perfil | Pronto para usar, com capas reais dos seus vídeos |
+| **Leque de celulares** | Atrás de você | Três telas de celular abrindo em leque com trechos dos seus vídeos | Divulgar uma série ou outros vídeos seus | Pronto para usar, com vídeos seus já publicados |
+| **Capa de revista** | Visual | Nome de revista criado para você em serifa enorme atrás da cabeça, chamadas laterais em dourado | Vídeo especial ou de marco (exemplo: "guia do precatório em Alagoas") | Pronto para usar; o nome não pode coincidir com revista existente |
+| **Clima de cinema** | Visual | Imagem mais escura, contraste alto e sombras em azul escuro, combinando com a paleta | Trechos de alerta ou de bastidores | Pronto para usar, pelo tratamento de cor do editor (sem filtros manuais) |
+
+**Regra nova de montagem:** cada vídeo usa efeitos dos quatro grupos (atrás de você, movimento, na tela, visual) e nunca repete o mesmo grupo duas vezes seguidas. Os nomes da coluna "Efeito" passam a ser os nomes oficiais para pedir e revisar edições.
 
 ### 2.8 Cortes
 
