@@ -3,15 +3,19 @@
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 #root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
 .band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
-.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
 .hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
 .w{display:inline-block;}
 .m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
-.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.wi{display:inline-block;color:#FBF5EA;text-shadow:0 6px 24px rgba(0,0,0,.55);}
 .acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
-.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.glass{position:relative;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:38px;box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.9);}
 .gold{color:#F5B700;}
+.glass .gold{color:#A97400;}
+.glass .quiet{color:rgba(42,34,22,.78);text-shadow:none;}
+.glass .wi{color:#2A2216;text-shadow:none;}
+.glass .acc{background:linear-gradient(180deg,#E9B21A 0%,#C88F00 55%,#9C6A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:none;}
 </style>
   <div id="root" data-composition-id="regra" data-width="1080" data-height="1920" data-layout-allow-overflow>
     <div class="band" style="top:278px;">
@@ -20,7 +24,7 @@
         <div class="quiet" style="margin-top:20px;font-size:36px"><span class="w rg-q"><span class="wi">PRECATÓRIO</span></span> <span class="w rg-q"><span class="wi">APRESENTADO</span></span> <span class="w rg-q"><span class="wi">ATÉ</span></span></div>
         <div class="hero" style="font-size:93px;margin-top:4px"><span class="m"><span class="w rg-h"><span class="wi acc">1º</span></span></span> <span class="m"><span class="w rg-h"><span class="wi acc">DE</span></span></span> <span class="m"><span class="w rg-h"><span class="wi acc">FEVEREIRO</span></span></span></div>
         <div id="rg-row" style="margin-top:18px;display:flex;align-items:center;gap:16px;font:800 34px 'Inter';letter-spacing:.02em;">
-          <svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" stroke="#F5B700" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" stroke="#A97400" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>SÓ ENTRA NO ORÇAMENTO DO <span class="gold">ANO SEGUINTE</span></span>
         </div>
       </div>

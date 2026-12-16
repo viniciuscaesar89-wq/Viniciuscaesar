@@ -3,28 +3,31 @@
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 #root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
 .band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
-.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
 .hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
 .w{display:inline-block;}
 .m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
-.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.wi{display:inline-block;color:#FBF5EA;text-shadow:0 6px 24px rgba(0,0,0,.55);}
 .acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
-.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.glass{position:relative;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:38px;box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.9);}
 .gold{color:#F5B700;}
-.ct{margin-top:30px;display:flex;align-items:center;gap:20px;font:800 50px 'Inter';letter-spacing:.01em;color:#fff;}
+.glass .gold{color:#A97400;}
+.glass .quiet{color:rgba(42,34,22,.78);text-shadow:none;}
+.glass .wi{color:#2A2216;text-shadow:none;}
+.glass .acc{background:linear-gradient(180deg,#E9B21A 0%,#C88F00 55%,#9C6A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:none;}
+.ct{margin-top:30px;display:flex;align-items:center;gap:20px;font:800 50px 'Inter';letter-spacing:.01em;color:#2A2216;}
 #fn-ig{margin-top:40px;}</style>
   <div id="root" data-composition-id="final" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="fn-scrim" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,16,.55) 0%,rgba(4,8,16,.82) 45%,rgba(4,8,16,.9) 100%)"></div>
+    <div id="fn-scrim" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,12,6,.5) 0%,rgba(16,12,6,.78) 45%,rgba(16,12,6,.88) 100%)"></div>
     <div style="position:absolute;left:0;right:0;top:400px;display:flex;justify-content:center;">
-      <div class="glass" id="fn-card" style="width:940px;height:800px;display:flex;flex-direction:column;align-items:center;padding-top:56px;">
-        <span class="chip" id="fn-chip"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="#0A1322"/></svg>ME RESPONDE AQUI NOS COMENTÁRIOS</span>
+      <div class="glass" id="fn-card" style="width:940px;height:700px;display:flex;flex-direction:column;align-items:center;padding-top:56px;">
+        <span class="chip" id="fn-chip"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="#2A2216"/></svg>ME RESPONDE AQUI NOS COMENTÁRIOS</span>
         <div class="hero" style="font-size:103px;margin-top:34px"><span class="m"><span class="w fn-h1"><span class="wi">EM</span></span></span> <span class="m"><span class="w fn-h1"><span class="wi">QUE</span></span></span> <span class="m"><span class="w fn-h1"><span class="wi">ETAPA</span></span></span></div>
         <div class="hero" style="font-size:103px;margin-top:0"><span class="m"><span class="w fn-h2"><span class="wi acc">VOCÊ</span></span></span> <span class="m"><span class="w fn-h2"><span class="wi acc">ESTÁ?</span></span></span></div>
-        <div id="fn-div" style="width:640px;height:2px;margin-top:40px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent)"></div>
-        <div class="ct" id="fn-ig"><svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#F5B700" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#F5B700" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#F5B700"/></svg><span data-var-text="instagram">@viniciuscaesar_</span></div>
-        <div class="ct" id="fn-wa"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#F5B700" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#F5B700"/></svg><span data-var-text="whatsapp">(82) 99129-4358</span></div>
-        <div id="fn-brand" style="margin-top:44px;font:800 30px 'Inter';letter-spacing:.3em;color:rgba(255,255,255,.7)">VISALTO PRECATÓRIOS</div>
+        <div id="fn-div" style="width:640px;height:2px;margin-top:40px;background:linear-gradient(90deg,transparent,rgba(169,116,0,.55),transparent)"></div>
+        <div class="ct" id="fn-ig"><svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#A97400" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#A97400" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#A97400"/></svg><span data-var-text="instagram">@viniciuscaesar_</span></div>
+        <div class="ct" id="fn-wa"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#A97400" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#A97400"/></svg><span data-var-text="whatsapp">(82) 99129-4358</span></div>
       </div>
     </div>
   </div>
@@ -38,7 +41,7 @@
     tl.fromTo("#fn-div",{scaleX:0},{scaleX:1,duration:.6,ease:"power2.inOut"},1.4);
     tl.fromTo("#fn-ig",{opacity:0,y:24,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.5,ease:"expo.out"},2.1);
     tl.fromTo("#fn-wa",{opacity:0,y:24,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.5,ease:"expo.out"},2.35);
-    tl.fromTo("#fn-brand",{opacity:0,scale:1.12},{opacity:1,scale:1,duration:.9,ease:"expo.out"},2.7);
+
     window.__timelines["final"] = tl;
   </script>
 </template>

@@ -14,15 +14,19 @@ BASE_CSS = """
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 #root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
 .band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
-.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
 .hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
 .w{display:inline-block;}
 .m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
-.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.wi{display:inline-block;color:#FBF5EA;text-shadow:0 6px 24px rgba(0,0,0,.55);}
 .acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
-.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.glass{position:relative;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:38px;box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.9);}
 .gold{color:#F5B700;}
+.glass .gold{color:#A97400;}
+.glass .quiet{color:rgba(42,34,22,.78);text-shadow:none;}
+.glass .wi{color:#2A2216;text-shadow:none;}
+.glass .acc{background:linear-gradient(180deg,#E9B21A 0%,#C88F00 55%,#9C6A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:none;}
 """
 def scene(cid, body, js, extra_css=""):
     doc = f"""<template>
@@ -91,10 +95,10 @@ d = add("clock", 3.74, 7.04)
 fs = fit("VAI PARAR", 600, 120)
 scene("clock", f"""    <div class="band" style="flex-direction:row;justify-content:center;gap:40px;top:296px;">
       <svg id="ck" width="200" height="200" viewBox="0 0 200 200" style="overflow:visible">
-        <circle cx="100" cy="100" r="84" fill="rgba(10,15,26,.6)" stroke="rgba(255,255,255,.18)" stroke-width="10"/>
+        <circle cx="100" cy="100" r="84" fill="rgba(250,244,232,.96)" stroke="rgba(214,163,30,.35)" stroke-width="10"/>
         <circle id="ck-arc" cx="100" cy="100" r="84" fill="none" stroke="#F5B700" stroke-width="10" stroke-linecap="round" stroke-dasharray="527.8" stroke-dashoffset="527.8" transform="rotate(-90 100 100)"/>
-        <g id="ck-hand"><line x1="100" y1="100" x2="100" y2="38" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
-        <circle cx="100" cy="100" r="10" fill="#fff"/>
+        <g id="ck-hand"><line x1="100" y1="100" x2="100" y2="38" stroke="#2A2216" stroke-width="9" stroke-linecap="round"/></g>
+        <circle cx="100" cy="100" r="10" fill="#2A2216"/>
         <g id="ck-stop" opacity="0"><rect x="78" y="128" width="12" height="34" rx="4" fill="#FF5A4E"/><rect x="110" y="128" width="12" height="34" rx="4" fill="#FF5A4E"/></g>
       </svg>
       <div style="text-align:left;">
@@ -121,7 +125,7 @@ def tile(i, mon, day):
     return f"""<div class="tile cal-t{i}"><div class="mon">{mon}</div><div class="day">{day}</div></div>"""
 scene("cal", f"""    <div class="band" style="top:282px;">
       <div class="glass" id="cal-card" style="width:940px;height:300px;">
-        <div style="position:absolute;top:30px;left:0;right:0;text-align:center"><span class="chip" id="cal-chip"><svg width="26" height="26" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5" fill="#0A1322"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#0A1322" stroke-width="2.6" fill="none"/></svg>PRAZOS SUSPENSOS</span></div>
+        <div style="position:absolute;top:30px;left:0;right:0;text-align:center"><span class="chip" id="cal-chip"><svg width="26" height="26" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5" fill="#2A2216"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#2A2216" stroke-width="2.6" fill="none"/></svg>PRAZOS SUSPENSOS</span></div>
         <div style="position:absolute;top:104px;left:70px;">{tile(1,"DEZ","20")}</div>
         <div style="position:absolute;top:104px;right:70px;">{tile(2,"JAN","20")}</div>
         <div id="cal-line" style="position:absolute;top:184px;left:330px;width:280px;height:8px;border-radius:4px;background:repeating-linear-gradient(90deg,#F5B700 0 22px,transparent 22px 36px);transform-origin:0 50%"></div>
@@ -136,8 +140,8 @@ f"""    tl.fromTo("#cal-card",{{opacity:0,y:-30,scale:.96}},{{opacity:1,y:0,scal
     tl.fromTo("#cal-chip",{{opacity:0,scale:.8}},{{opacity:1,scale:1,duration:.45,ease:"expo.out"}},2.55);
     tl.to("#cal-card",{{opacity:0,y:-20,filter:"blur(10px)",duration:.22,ease:"power2.in"}},{d-0.25:.3f});""",
 """.tile{width:236px;height:168px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.4);}
-.mon{height:48px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.12em;display:flex;align-items:center;justify-content:center;}
-.day{height:120px;display:flex;align-items:center;justify-content:center;color:#0A1322;font-family:'MontserratV';font-weight:900;font-size:90px;letter-spacing:-.03em;}""")
+.mon{height:48px;background:#F5B700;color:#2A2216;font:900 28px 'Inter';letter-spacing:.12em;display:flex;align-items:center;justify-content:center;}
+.day{height:120px;display:flex;align-items:center;justify-content:center;color:#2A2216;font-family:'MontserratV';font-weight:900;font-size:90px;letter-spacing:-.03em;}""")
 
 # 5 preso na fila
 title("fila", add("fila", 15.87, 17.18), quiet="SEU DINHEIRO CONTINUA", qstyle="blur", qt=0.0, hero="PRESO NA *FILA.*", ht=0.08, hstyle="mask")
@@ -151,7 +155,7 @@ scene("regra", f"""    <div class="band" style="top:278px;">
         <div class="quiet" style="margin-top:20px;font-size:36px">{words_html("PRECATÓRIO APRESENTADO ATÉ", "rg-q")}</div>
         <div class="hero" style="font-size:{fs}px;margin-top:4px">{words_html("*1º* *DE* *FEVEREIRO*", "rg-h", True)}</div>
         <div id="rg-row" style="margin-top:18px;display:flex;align-items:center;gap:16px;font:800 34px 'Inter';letter-spacing:.02em;">
-          <svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" stroke="#F5B700" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" stroke="#A97400" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>SÓ ENTRA NO ORÇAMENTO DO <span class="gold">ANO SEGUINTE</span></span>
         </div>
       </div>
@@ -171,7 +175,7 @@ title("antecipa", add("antecipa", 33.29, 35.53), chip="QUEM ANTECIPA", hero="FAZ
 # 10 checklist
 d = add("lista", 35.53, 44.58)
 items = [("Cede o precatório", 0.06), ("Recebe um valor agora", 1.5), ("Deságio negociado antes", 3.47), ("Quem compra assume a espera", 5.67)]
-rows = "".join(f"""        <div class="row" id="ls-r{i}" style="top:{108+i*62}px"><svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="3"/><circle class="ls-fill" id="ls-f{i}" cx="23" cy="23" r="20" fill="#F5B700"/><path id="ls-k{i}" d="M13 23.5l7 7 13-14" fill="none" stroke="#0A1322" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30" stroke-dashoffset="30"/></svg><span>{esc(t)}</span></div>\n""" for i, (t, _) in enumerate(items))
+rows = "".join(f"""        <div class="row" id="ls-r{i}" style="top:{108+i*62}px"><svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="rgba(42,34,22,.25)" stroke-width="3"/><circle class="ls-fill" id="ls-f{i}" cx="23" cy="23" r="20" fill="#F5B700"/><path id="ls-k{i}" d="M13 23.5l7 7 13-14" fill="none" stroke="#2A2216" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30" stroke-dashoffset="30"/></svg><span>{esc(t)}</span></div>\n""" for i, (t, _) in enumerate(items))
 js = '    tl.fromTo("#ls-card",{opacity:0,y:-30,scale:.96},{opacity:1,y:0,scale:1,duration:.55,ease:"expo.out"},0.0);\n'
 js += '    tl.fromTo("#ls-chip",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"expo.out"},0.15);\n'
 for i, (_, t) in enumerate(items):
@@ -183,7 +187,7 @@ scene("lista", f"""    <div class="band" style="top:278px;">
       <div class="glass" id="ls-card" style="width:940px;height:376px;">
         <div style="position:absolute;top:28px;left:0;right:0;text-align:center"><span class="chip" id="ls-chip">QUEM ANTECIPA</span></div>
 {rows}      </div>
-    </div>""", js, """.row{position:absolute;left:96px;display:flex;align-items:center;gap:22px;font:700 38px 'Inter';color:#fff;}""")
+    </div>""", js, """.row{position:absolute;left:96px;display:flex;align-items:center;gap:22px;font:700 38px 'Inter';color:#2A2216;}""")
 
 # 11 escolha
 title("escolha", add("escolha", 44.58, 47.30), quiet="SE O SEU JÁ VIROU PRECATÓRIO,", hero="A ESCOLHA É *SIMPLES*", ht=1.3, hstyle="mask")
@@ -193,38 +197,37 @@ d = add("versus", 47.30, 49.80)
 scene("versus", f"""    <div class="band" style="top:296px;flex-direction:row;justify-content:center;gap:0;">
       <div class="glass vs" id="vs-l"><div class="vq">ESPERAR</div><div class="vh">ANOS</div><div id="vs-x" style="position:absolute;left:60px;right:60px;top:160px;height:8px;border-radius:4px;background:#FF5A4E;transform-origin:0 50%"></div></div>
       <div id="vs-or">OU</div>
-      <div class="glass vs" id="vs-r" style="border-color:rgba(245,183,0,.6)"><div id="vs-fill"></div><div class="vq" style="position:relative;color:#0A1322">RESOLVER</div><div class="vh" style="position:relative;color:#0A1322">AGORA</div></div>
+      <div class="glass vs" id="vs-r" style="border-color:rgba(245,183,0,.6)"><div id="vs-fill"></div><div class="vq" style="position:relative;color:#2A2216">RESOLVER</div><div class="vh" style="position:relative;color:#2A2216">AGORA</div></div>
     </div>""",
 f"""    tl.fromTo("#vs-l",{{opacity:0,x:-60,filter:"blur(10px)"}},{{opacity:1,x:0,filter:"blur(0px)",duration:.5,ease:"expo.out"}},0.0);
     tl.fromTo("#vs-or",{{opacity:0,scale:.5}},{{opacity:1,scale:1,duration:.4,ease:"expo.out"}},0.45);
     tl.fromTo("#vs-r",{{opacity:0,x:60,filter:"blur(10px)"}},{{opacity:1,x:0,filter:"blur(0px)",duration:.5,ease:"expo.out"}},0.85);
     tl.fromTo("#vs-fill",{{clipPath:"inset(0 100% 0 0 round 38px)"}},{{clipPath:"inset(0 0% 0 0 round 38px)",duration:.45,ease:"power3.inOut"}},1.0);
-    tl.to("#vs-l",{{opacity:.45,duration:.3}},1.1);
+    tl.to("#vs-l",{{opacity:.72,duration:.3}},1.1);
     tl.fromTo("#vs-x",{{scaleX:0}},{{scaleX:1,duration:.3,ease:"power3.out"}},1.1);
     tl.to("#vs-r",{{scale:1.04,duration:.35,ease:"expo.out"}},1.2);
     tl.to("#vs-l, #vs-r, #vs-or",{{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in"}},{d-0.24:.3f});""",
 """.vs{width:446px;height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;}
-.vq{font:800 36px 'Inter';letter-spacing:.06em;color:rgba(255,255,255,.85);}
-.vh{font-family:'MontserratV';font-weight:900;font-size:86px;letter-spacing:-.03em;line-height:1;color:#fff;}
+.vq{font:800 36px 'Inter';letter-spacing:.06em;color:rgba(42,34,22,.75);}
+.vh{font-family:'MontserratV';font-weight:900;font-size:86px;letter-spacing:-.03em;line-height:1;color:#2A2216;}
 #vs-fill{position:absolute;inset:0;background:linear-gradient(160deg,#FFE27A,#F5B700 55%,#E09A00);}
-#vs-or{position:relative;width:84px;height:84px;margin:83px -34px 0;z-index:5;border-radius:50%;background:#fff;color:#0A1322;font:900 30px 'Inter';display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);}""")
+#vs-or{position:relative;width:84px;height:84px;margin:83px -34px 0;z-index:5;border-radius:50%;background:#2A2216;color:#F7F0E3;font:900 30px 'Inter';display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);}""")
 
 # 13 final
 d = add("final", 49.80, DUR)
-ig = '<svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#F5B700" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#F5B700" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#F5B700"/></svg>'
-wa = '<svg width="46" height="46" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#F5B700" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#F5B700"/></svg>'
-bub = '<svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="#0A1322"/></svg>'
+ig = '<svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#A97400" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#A97400" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#A97400"/></svg>'
+wa = '<svg width="46" height="46" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#A97400" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#A97400"/></svg>'
+bub = '<svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="#2A2216"/></svg>'
 fs1 = fit("EM QUE ETAPA", 820, 124)
-scene("final", f"""    <div id="fn-scrim" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,16,.55) 0%,rgba(4,8,16,.82) 45%,rgba(4,8,16,.9) 100%)"></div>
+scene("final", f"""    <div id="fn-scrim" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,12,6,.5) 0%,rgba(16,12,6,.78) 45%,rgba(16,12,6,.88) 100%)"></div>
     <div style="position:absolute;left:0;right:0;top:400px;display:flex;justify-content:center;">
-      <div class="glass" id="fn-card" style="width:940px;height:800px;display:flex;flex-direction:column;align-items:center;padding-top:56px;">
+      <div class="glass" id="fn-card" style="width:940px;height:700px;display:flex;flex-direction:column;align-items:center;padding-top:56px;">
         <span class="chip" id="fn-chip">{bub}ME RESPONDE AQUI NOS COMENTÁRIOS</span>
         <div class="hero" style="font-size:{fs1}px;margin-top:34px">{words_html("EM QUE ETAPA", "fn-h1", True)}</div>
         <div class="hero" style="font-size:{fs1}px;margin-top:0">{words_html("*VOCÊ* *ESTÁ?*", "fn-h2", True)}</div>
-        <div id="fn-div" style="width:640px;height:2px;margin-top:40px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent)"></div>
+        <div id="fn-div" style="width:640px;height:2px;margin-top:40px;background:linear-gradient(90deg,transparent,rgba(169,116,0,.55),transparent)"></div>
         <div class="ct" id="fn-ig">{ig}<span data-var-text="instagram">@viniciuscaesar_</span></div>
         <div class="ct" id="fn-wa">{wa}<span data-var-text="whatsapp">(82) 99129-4358</span></div>
-        <div id="fn-brand" style="margin-top:44px;font:800 30px 'Inter';letter-spacing:.3em;color:rgba(255,255,255,.7)">VISALTO PRECATÓRIOS</div>
       </div>
     </div>""",
 f"""    tl.fromTo("#fn-scrim",{{opacity:0}},{{opacity:1,duration:.6,ease:"power2.inOut"}},0.0);
@@ -233,8 +236,8 @@ f"""    tl.fromTo("#fn-scrim",{{opacity:0}},{{opacity:1,duration:.6,ease:"power2
 {enter(".fn-h1",0.5,"mask")}{enter(".fn-h2",0.75,"mask")}    tl.fromTo("#fn-div",{{scaleX:0}},{{scaleX:1,duration:.6,ease:"power2.inOut"}},1.4);
     tl.fromTo("#fn-ig",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.5,ease:"expo.out"}},2.1);
     tl.fromTo("#fn-wa",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.5,ease:"expo.out"}},2.35);
-    tl.fromTo("#fn-brand",{{opacity:0,scale:1.12}},{{opacity:1,scale:1,duration:.9,ease:"expo.out"}},2.7);""",
-""".ct{margin-top:30px;display:flex;align-items:center;gap:20px;font:800 50px 'Inter';letter-spacing:.01em;color:#fff;}
+""",
+""".ct{margin-top:30px;display:flex;align-items:center;gap:20px;font:800 50px 'Inter';letter-spacing:.01em;color:#2A2216;}
 #fn-ig{margin-top:40px;}""")
 
 # ---------- legendas ----------
@@ -292,13 +295,13 @@ for gi, g in enumerate(groups):
     cjs += f'    tl.fromTo("#cg{gi}",{{opacity:0,y:16,scale:.96}},{{opacity:1,y:0,scale:1,duration:.16,ease:"power3.out"}},{s0:.3f});\n'
     for k, w in enumerate(g):
         ck = norm(w["text"]) in KEY
-        cjs += f'    tl.fromTo("#cw{gi}_{k}",{{color:"rgba(255,255,255,0.5)"}},{{color:"{"#F5B700" if ck else "#FFFFFF"}",duration:.08,ease:"none"}},{w["start"]:.3f});\n'
+        cjs += f'    tl.fromTo("#cw{gi}_{k}",{{color:"rgba(42,34,22,0.35)",backgroundColor:"rgba(245,183,0,0)"}},{{color:"#2A2216",backgroundColor:"{"rgba(245,183,0,1)" if ck else "rgba(245,183,0,0)"}",duration:.1,ease:"none"}},{w["start"]:.3f});\n'
         if ck: cjs += f'    tl.fromTo("#cw{gi}_{k}",{{scale:1}},{{scale:1.1,duration:.12,ease:"power2.out",yoyo:true,repeat:1}},{w["start"]:.3f});\n'
     cjs += f'    tl.to("#cg{gi}",{{opacity:0,duration:.1,ease:"power2.in"}},{end-0.1:.3f});\n    tl.set("#cg{gi}",{{opacity:0,visibility:"hidden"}},{end:.3f});\n'
 scene("captions", "\n".join(cap_body), cjs, """
 .cg{position:absolute;left:0;right:0;top:1385px;display:flex;justify-content:center;opacity:0;}
-.cb{display:inline-block;padding:12px 14px 14px;border-radius:22px;background:rgba(8,12,20,.6);font:900 60px 'Inter';letter-spacing:-.005em;line-height:1.1;white-space:nowrap;}
-.cw{display:inline-block;margin:0 .13em;color:rgba(255,255,255,.5);text-shadow:0 3px 12px rgba(0,0,0,.45);}""")
+.cb{display:inline-block;padding:12px 14px 14px;border-radius:22px;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.96));border:2px solid rgba(214,163,30,.6);box-shadow:0 12px 30px rgba(0,0,0,.3);font:900 60px 'Inter';letter-spacing:-.005em;line-height:1.1;white-space:nowrap;}
+.cw{display:inline-block;margin:0 .06em;padding:0 .1em;border-radius:12px;color:rgba(42,34,22,.35);}""")
 json.dump(words, open(f"{P}/assets/words.json", "w"), ensure_ascii=False, indent=0)
 
 # ---------- punch-ins da camera (wrapper) ----------

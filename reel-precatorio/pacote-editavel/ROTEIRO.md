@@ -25,7 +25,7 @@ Fontes: Anton (títulos grandes) e Inter Display Black (textos de apoio e legend
 | 35,5 a 44,6 | Cede o precatório, recebe um valor agora, com deságio negociado antes, e quem compra assume a espera no lugar dele. | Lista marcada item a item: QUEM ANTECIPA |
 | 44,6 a 47,3 | Se o seu já virou precatório, a escolha é simples: | Título: A ESCOLHA É SIMPLES |
 | 47,3 a 49,8 | esperar anos ou resolver agora? | Comparativo: ESPERAR ANOS ou RESOLVER AGORA |
-| 49,8 a 53,9 | Me responde aqui em que etapa você está. | Cartão final com chamada e VISALTO PRECATÓRIOS |
+| 49,8 a 53,9 | Me responde aqui em que etapa você está. | Cartão final com chamada |
 
 ## Arquivos
 - legendas.srt: legenda por frase, para importar no CapCut ou no Premiere.

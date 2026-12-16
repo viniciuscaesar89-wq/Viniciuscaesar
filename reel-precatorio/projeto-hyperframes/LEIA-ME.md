@@ -1,6 +1,6 @@
-# Projeto editável da versão 2 (HyperFrames)
+# Projeto editável do reel (HyperFrames)
 
-Esta pasta contém o projeto que gerou `reel-precatorio-v2.mp4`.
+Esta pasta contém o projeto que gerou `reel-precatorio-v3.mp4`.
 
 - `index.html`: linha do tempo principal, com o vídeo, o áudio, as aproximações de câmera e as cenas.
 - `compositions/`: uma cena por arquivo (gancho, relógio, calendário, regra geral, lista, comparativo, cartão final) e as legendas.
