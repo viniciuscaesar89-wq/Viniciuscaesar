@@ -1,0 +1,48 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+</style>
+  <div id="root" data-composition-id="clock" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band" style="flex-direction:row;justify-content:center;gap:40px;top:296px;">
+      <svg id="ck" width="200" height="200" viewBox="0 0 200 200" style="overflow:visible">
+        <circle cx="100" cy="100" r="84" fill="rgba(10,15,26,.6)" stroke="rgba(255,255,255,.18)" stroke-width="10"/>
+        <circle id="ck-arc" cx="100" cy="100" r="84" fill="none" stroke="#F5B700" stroke-width="10" stroke-linecap="round" stroke-dasharray="527.8" stroke-dashoffset="527.8" transform="rotate(-90 100 100)"/>
+        <g id="ck-hand"><line x1="100" y1="100" x2="100" y2="38" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+        <circle cx="100" cy="100" r="10" fill="#fff"/>
+        <g id="ck-stop" opacity="0"><rect x="78" y="128" width="12" height="34" rx="4" fill="#FF5A4E"/><rect x="110" y="128" width="12" height="34" rx="4" fill="#FF5A4E"/></g>
+      </svg>
+      <div style="text-align:left;">
+        <div class="quiet" style="margin-top:0"><span class="w ck-q"><span class="wi">FIQUE</span></span> <span class="w ck-q"><span class="wi">SABENDO:</span></span> <span class="w ck-q"><span class="wi">NA</span></span> <span class="w ck-q"><span class="wi">SEXTA,</span></span></div>
+        <div class="hero" style="font-size:63px"><span class="m"><span class="w ck-h1"><span class="wi">ESSE</span></span></span> <span class="m"><span class="w ck-h1"><span class="wi">RELÓGIO</span></span></span></div>
+        <div class="hero" style="font-size:102px;margin-top:0"><span class="m"><span class="w ck-h2"><span class="wi acc">VAI</span></span></span> <span class="m"><span class="w ck-h2"><span class="wi acc">PARAR</span></span></span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ck",{opacity:0,scale:.7,rotation:-30,transformOrigin:"50% 50%"},{opacity:1,scale:1,rotation:0,duration:.6,ease:"expo.out"},0.02);
+    tl.fromTo("#ck-hand",{rotation:0,svgOrigin:"100 100"},{rotation:330,duration:2.15,ease:"none",svgOrigin:"100 100"},0.1);
+    tl.fromTo("#ck-arc",{strokeDashoffset:527.8},{strokeDashoffset:527.8*(1-330/360),duration:2.15,ease:"none"},0.1);
+    tl.to("#ck-hand",{rotation:322,duration:.35,ease:"expo.out",svgOrigin:"100 100"},2.25);
+    tl.to("#ck-arc",{stroke:"#FF5A4E",duration:.15},2.25);
+    tl.fromTo("#ck-stop",{opacity:0},{opacity:1,duration:.15},2.25);
+    tl.fromTo("#ck",{x:0},{x:10,duration:.05,yoyo:true,repeat:5,ease:"none"},2.25);
+    tl.fromTo(".ck-q",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.26,ease:"power3.out",stagger:.07},0.080);
+    tl.fromTo(".ck-h1",{yPercent:115},{yPercent:0,duration:.62,ease:"expo.out",stagger:.07},0.750);
+    tl.fromTo(".ck-h2",{opacity:0,scale:1.35,filter:"blur(16px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.42,ease:"expo.out",stagger:.06},1.900);
+    tl.to("#root .w, #ck",{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in",stagger:.02},3.060);
+
+    window.__timelines["clock"] = tl;
+  </script>
+</template>

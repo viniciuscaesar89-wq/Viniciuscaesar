@@ -1,0 +1,39 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+</style>
+  <div id="root" data-composition-id="regra" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band" style="top:278px;">
+      <div class="glass" id="rg-card" style="width:940px;height:360px;display:flex;flex-direction:column;align-items:center;padding-top:30px;">
+        <span class="chip" id="rg-chip">REGRA GERAL</span>
+        <div class="quiet" style="margin-top:20px;font-size:36px"><span class="w rg-q"><span class="wi">PRECATÓRIO</span></span> <span class="w rg-q"><span class="wi">APRESENTADO</span></span> <span class="w rg-q"><span class="wi">ATÉ</span></span></div>
+        <div class="hero" style="font-size:93px;margin-top:4px"><span class="m"><span class="w rg-h"><span class="wi acc">1º</span></span></span> <span class="m"><span class="w rg-h"><span class="wi acc">DE</span></span></span> <span class="m"><span class="w rg-h"><span class="wi acc">FEVEREIRO</span></span></span></div>
+        <div id="rg-row" style="margin-top:18px;display:flex;align-items:center;gap:16px;font:800 34px 'Inter';letter-spacing:.02em;">
+          <svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" stroke="#F5B700" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>SÓ ENTRA NO ORÇAMENTO DO <span class="gold">ANO SEGUINTE</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#rg-card",{opacity:0,y:-30,scale:.96},{opacity:1,y:0,scale:1,duration:.55,ease:"expo.out"},0.0);
+    tl.fromTo("#rg-chip",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"expo.out"},0.2);
+    tl.fromTo(".rg-q",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.26,ease:"power3.out",stagger:.07},0.850);
+    tl.fromTo(".rg-h",{yPercent:115},{yPercent:0,duration:.62,ease:"expo.out",stagger:.07},2.620);
+    tl.fromTo("#rg-row",{opacity:0,x:-40,filter:"blur(8px)"},{opacity:1,x:0,filter:"blur(0px)",duration:.5,ease:"expo.out"},3.75);
+    tl.to("#rg-card",{opacity:0,y:-20,filter:"blur(10px)",duration:.22,ease:"power2.in"},7.010);
+    window.__timelines["regra"] = tl;
+  </script>
+</template>

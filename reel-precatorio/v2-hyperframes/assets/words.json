@@ -1,0 +1,788 @@
+[
+{
+"text": "Você",
+"start": 0.19,
+"end": 0.508,
+"brk": false
+},
+{
+"text": "ganhou",
+"start": 0.508,
+"end": 0.826,
+"brk": false
+},
+{
+"text": "na",
+"start": 0.826,
+"end": 1.009,
+"brk": false
+},
+{
+"text": "justiça",
+"start": 1.009,
+"end": 1.462,
+"brk": false
+},
+{
+"text": "e",
+"start": 1.462,
+"end": 1.645,
+"brk": false
+},
+{
+"text": "ainda",
+"start": 1.645,
+"end": 1.963,
+"brk": false
+},
+{
+"text": "não",
+"start": 1.963,
+"end": 2.145,
+"brk": false
+},
+{
+"text": "recebeu",
+"start": 2.145,
+"end": 2.599,
+"brk": false
+},
+{
+"text": "seu",
+"start": 2.599,
+"end": 2.781,
+"brk": false
+},
+{
+"text": "precatório?",
+"start": 2.781,
+"end": 3.37,
+"brk": true
+},
+{
+"text": "Fique",
+"start": 3.74,
+"end": 4.062,
+"brk": false
+},
+{
+"text": "sabendo",
+"start": 4.062,
+"end": 4.522,
+"brk": false
+},
+{
+"text": "que",
+"start": 4.522,
+"end": 4.707,
+"brk": false
+},
+{
+"text": "sexta",
+"start": 4.707,
+"end": 5.03,
+"brk": false
+},
+{
+"text": "esse",
+"start": 5.03,
+"end": 5.352,
+"brk": false
+},
+{
+"text": "relógio",
+"start": 5.352,
+"end": 5.812,
+"brk": false
+},
+{
+"text": "vai",
+"start": 5.812,
+"end": 5.997,
+"brk": false
+},
+{
+"text": "parar.",
+"start": 5.997,
+"end": 6.32,
+"brk": true
+},
+{
+"text": "E",
+"start": 7.04,
+"end": 7.189,
+"brk": false
+},
+{
+"text": "sabe",
+"start": 7.189,
+"end": 7.45,
+"brk": false
+},
+{
+"text": "o",
+"start": 7.45,
+"end": 7.599,
+"brk": false
+},
+{
+"text": "que",
+"start": 7.599,
+"end": 7.748,
+"brk": false
+},
+{
+"text": "isso",
+"start": 7.748,
+"end": 8.009,
+"brk": false
+},
+{
+"text": "significa?",
+"start": 8.009,
+"end": 8.49,
+"brk": true
+},
+{
+"text": "Mais",
+"start": 8.8,
+"end": 9.061,
+"brk": false
+},
+{
+"text": "espera.",
+"start": 9.061,
+"end": 9.71,
+"brk": true
+},
+{
+"text": "De",
+"start": 10.01,
+"end": 10.228,
+"brk": false
+},
+{
+"text": "20",
+"start": 10.228,
+"end": 10.446,
+"brk": false
+},
+{
+"text": "de",
+"start": 10.446,
+"end": 10.664,
+"brk": false
+},
+{
+"text": "dezembro",
+"start": 10.664,
+"end": 11.205,
+"brk": false
+},
+{
+"text": "a",
+"start": 11.205,
+"end": 11.423,
+"brk": false
+},
+{
+"text": "20",
+"start": 11.423,
+"end": 11.641,
+"brk": false
+},
+{
+"text": "de",
+"start": 11.641,
+"end": 11.859,
+"brk": false
+},
+{
+"text": "janeiro",
+"start": 11.859,
+"end": 12.4,
+"brk": true
+},
+{
+"text": "os",
+"start": 12.54,
+"end": 12.743,
+"brk": false
+},
+{
+"text": "prazos",
+"start": 12.743,
+"end": 13.096,
+"brk": false
+},
+{
+"text": "ficam",
+"start": 13.096,
+"end": 13.45,
+"brk": false
+},
+{
+"text": "suspensos",
+"start": 13.45,
+"end": 13.953,
+"brk": false
+},
+{
+"text": "e",
+"start": 13.953,
+"end": 14.157,
+"brk": false
+},
+{
+"text": "o",
+"start": 14.157,
+"end": 14.36,
+"brk": false
+},
+{
+"text": "seu",
+"start": 14.36,
+"end": 14.563,
+"brk": false
+},
+{
+"text": "dinheiro",
+"start": 14.563,
+"end": 15.066,
+"brk": false
+},
+{
+"text": "continua",
+"start": 15.066,
+"end": 15.57,
+"brk": true
+},
+{
+"text": "preso",
+"start": 15.87,
+"end": 16.223,
+"brk": false
+},
+{
+"text": "na",
+"start": 16.223,
+"end": 16.427,
+"brk": false
+},
+{
+"text": "fila.",
+"start": 16.427,
+"end": 16.78,
+"brk": true
+},
+{
+"text": "Na",
+"start": 17.18,
+"end": 17.354,
+"brk": false
+},
+{
+"text": "regra",
+"start": 17.354,
+"end": 17.657,
+"brk": false
+},
+{
+"text": "geral,",
+"start": 17.657,
+"end": 17.961,
+"brk": true
+},
+{
+"text": "o",
+"start": 17.961,
+"end": 18.135,
+"brk": false
+},
+{
+"text": "precatório",
+"start": 18.135,
+"end": 18.696,
+"brk": false
+},
+{
+"text": "apresentado",
+"start": 18.696,
+"end": 19.387,
+"brk": false
+},
+{
+"text": "até",
+"start": 19.387,
+"end": 19.69,
+"brk": true
+},
+{
+"text": "1º",
+"start": 19.86,
+"end": 20.073,
+"brk": false
+},
+{
+"text": "de",
+"start": 20.073,
+"end": 20.287,
+"brk": false
+},
+{
+"text": "fevereiro",
+"start": 20.287,
+"end": 20.975,
+"brk": false
+},
+{
+"text": "só",
+"start": 20.975,
+"end": 21.188,
+"brk": false
+},
+{
+"text": "entra",
+"start": 21.188,
+"end": 21.559,
+"brk": false
+},
+{
+"text": "no",
+"start": 21.559,
+"end": 21.773,
+"brk": false
+},
+{
+"text": "orçamento",
+"start": 21.773,
+"end": 22.461,
+"brk": false
+},
+{
+"text": "do",
+"start": 22.461,
+"end": 22.674,
+"brk": false
+},
+{
+"text": "ano",
+"start": 22.674,
+"end": 23.045,
+"brk": false
+},
+{
+"text": "seguinte.",
+"start": 23.045,
+"end": 23.575,
+"brk": true
+},
+{
+"text": "Ou",
+"start": 23.575,
+"end": 23.788,
+"brk": false
+},
+{
+"text": "seja,",
+"start": 23.788,
+"end": 24.16,
+"brk": true
+},
+{
+"text": "você",
+"start": 24.44,
+"end": 24.854,
+"brk": false
+},
+{
+"text": "ganhou,",
+"start": 24.854,
+"end": 25.267,
+"brk": true
+},
+{
+"text": "mas",
+"start": 25.267,
+"end": 25.505,
+"brk": false
+},
+{
+"text": "pode",
+"start": 25.505,
+"end": 25.919,
+"brk": false
+},
+{
+"text": "passar",
+"start": 25.919,
+"end": 26.332,
+"brk": false
+},
+{
+"text": "mais",
+"start": 26.332,
+"end": 26.57,
+"brk": false
+},
+{
+"text": "um",
+"start": 26.57,
+"end": 26.808,
+"brk": false
+},
+{
+"text": "ano",
+"start": 26.808,
+"end": 27.221,
+"brk": false
+},
+{
+"text": "sem",
+"start": 27.221,
+"end": 27.459,
+"brk": false
+},
+{
+"text": "ver",
+"start": 27.459,
+"end": 27.697,
+"brk": false
+},
+{
+"text": "esse",
+"start": 27.697,
+"end": 28.11,
+"brk": false
+},
+{
+"text": "dinheiro.",
+"start": 28.11,
+"end": 28.7,
+"brk": true
+},
+{
+"text": "Você",
+"start": 29.13,
+"end": 29.471,
+"brk": false
+},
+{
+"text": "vai",
+"start": 29.471,
+"end": 29.666,
+"brk": false
+},
+{
+"text": "deixar",
+"start": 29.666,
+"end": 30.007,
+"brk": false
+},
+{
+"text": "a",
+"start": 30.007,
+"end": 30.203,
+"brk": false
+},
+{
+"text": "fila",
+"start": 30.203,
+"end": 30.544,
+"brk": false
+},
+{
+"text": "decidir",
+"start": 30.544,
+"end": 31.029,
+"brk": false
+},
+{
+"text": "quando",
+"start": 31.029,
+"end": 31.37,
+"brk": false
+},
+{
+"text": "você",
+"start": 31.37,
+"end": 31.711,
+"brk": false
+},
+{
+"text": "usa",
+"start": 31.711,
+"end": 32.051,
+"brk": false
+},
+{
+"text": "o",
+"start": 32.051,
+"end": 32.247,
+"brk": false
+},
+{
+"text": "que",
+"start": 32.247,
+"end": 32.443,
+"brk": false
+},
+{
+"text": "já",
+"start": 32.443,
+"end": 32.639,
+"brk": false
+},
+{
+"text": "é",
+"start": 32.639,
+"end": 32.834,
+"brk": false
+},
+{
+"text": "seu?",
+"start": 32.834,
+"end": 33.03,
+"brk": true
+},
+{
+"text": "Quem",
+"start": 33.29,
+"end": 33.52,
+"brk": false
+},
+{
+"text": "antecipa",
+"start": 33.52,
+"end": 34.26,
+"brk": false
+},
+{
+"text": "faz",
+"start": 34.26,
+"end": 34.49,
+"brk": false
+},
+{
+"text": "o",
+"start": 34.49,
+"end": 34.72,
+"brk": false
+},
+{
+"text": "contrário.",
+"start": 34.72,
+"end": 35.29,
+"brk": true
+},
+{
+"text": "Cede",
+"start": 35.53,
+"end": 35.915,
+"brk": false
+},
+{
+"text": "o",
+"start": 35.915,
+"end": 36.137,
+"brk": false
+},
+{
+"text": "precatório,",
+"start": 36.137,
+"end": 36.85,
+"brk": true
+},
+{
+"text": "recebe",
+"start": 37.03,
+"end": 37.605,
+"brk": false
+},
+{
+"text": "um",
+"start": 37.605,
+"end": 37.837,
+"brk": false
+},
+{
+"text": "valor",
+"start": 37.837,
+"end": 38.24,
+"brk": false
+},
+{
+"text": "agora,",
+"start": 38.24,
+"end": 38.816,
+"brk": true
+},
+{
+"text": "com",
+"start": 38.816,
+"end": 39.047,
+"brk": false
+},
+{
+"text": "deságio",
+"start": 39.047,
+"end": 39.623,
+"brk": false
+},
+{
+"text": "negociado",
+"start": 39.623,
+"end": 40.369,
+"brk": false
+},
+{
+"text": "antes,",
+"start": 40.369,
+"end": 40.773,
+"brk": true
+},
+{
+"text": "e",
+"start": 40.773,
+"end": 41.005,
+"brk": false
+},
+{
+"text": "quem",
+"start": 41.005,
+"end": 41.237,
+"brk": false
+},
+{
+"text": "compra",
+"start": 41.237,
+"end": 41.64,
+"brk": true
+},
+{
+"text": "assume",
+"start": 41.73,
+"end": 42.274,
+"brk": false
+},
+{
+"text": "a",
+"start": 42.274,
+"end": 42.493,
+"brk": false
+},
+{
+"text": "espera",
+"start": 42.493,
+"end": 43.037,
+"brk": false
+},
+{
+"text": "no",
+"start": 43.037,
+"end": 43.257,
+"brk": false
+},
+{
+"text": "lugar",
+"start": 43.257,
+"end": 43.638,
+"brk": false
+},
+{
+"text": "dele.",
+"start": 43.638,
+"end": 44.02,
+"brk": true
+},
+{
+"text": "Se",
+"start": 44.58,
+"end": 44.745,
+"brk": false
+},
+{
+"text": "o",
+"start": 44.745,
+"end": 44.911,
+"brk": false
+},
+{
+"text": "seu",
+"start": 44.911,
+"end": 45.076,
+"brk": false
+},
+{
+"text": "já",
+"start": 45.076,
+"end": 45.241,
+"brk": false
+},
+{
+"text": "virou",
+"start": 45.241,
+"end": 45.529,
+"brk": false
+},
+{
+"text": "precatório,",
+"start": 45.529,
+"end": 46.062,
+"brk": true
+},
+{
+"text": "a",
+"start": 46.062,
+"end": 46.227,
+"brk": false
+},
+{
+"text": "escolha",
+"start": 46.227,
+"end": 46.637,
+"brk": false
+},
+{
+"text": "é",
+"start": 46.637,
+"end": 46.802,
+"brk": false
+},
+{
+"text": "simples:",
+"start": 46.802,
+"end": 47.09,
+"brk": true
+},
+{
+"text": "esperar",
+"start": 47.3,
+"end": 47.812,
+"brk": false
+},
+{
+"text": "anos",
+"start": 47.812,
+"end": 48.171,
+"brk": false
+},
+{
+"text": "ou",
+"start": 48.171,
+"end": 48.377,
+"brk": false
+},
+{
+"text": "resolver",
+"start": 48.377,
+"end": 48.888,
+"brk": false
+},
+{
+"text": "agora?",
+"start": 48.888,
+"end": 49.4,
+"brk": true
+}
+]

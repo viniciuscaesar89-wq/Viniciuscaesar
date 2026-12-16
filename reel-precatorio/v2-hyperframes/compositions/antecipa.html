@@ -1,0 +1,30 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+</style>
+  <div id="root" data-composition-id="antecipa" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band">
+      <div class="chip antecipa-c">QUEM ANTECIPA</div>
+      <div class="hero" style="font-size:95px"><span class="w antecipa-h"><span class="wi">FAZ</span></span> <span class="w antecipa-h"><span class="wi">O</span></span> <span class="w antecipa-h"><span class="wi acc">CONTRÁRIO</span></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".antecipa-c",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"expo.out"},0.02);
+    tl.fromTo(".antecipa-h",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.26,ease:"power3.out",stagger:.07},0.620);
+    tl.to("#root .w, #root .chip",{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in",stagger:.02},2.000);
+
+    window.__timelines["antecipa"] = tl;
+  </script>
+</template>

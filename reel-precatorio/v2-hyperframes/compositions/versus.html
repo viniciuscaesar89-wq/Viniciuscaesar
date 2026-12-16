@@ -1,0 +1,39 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+.vs{width:446px;height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;}
+.vq{font:800 36px 'Inter';letter-spacing:.06em;color:rgba(255,255,255,.85);}
+.vh{font-family:'MontserratV';font-weight:900;font-size:86px;letter-spacing:-.03em;line-height:1;color:#fff;}
+#vs-fill{position:absolute;inset:0;background:linear-gradient(160deg,#FFE27A,#F5B700 55%,#E09A00);}
+#vs-or{position:relative;width:84px;height:84px;margin:83px -34px 0;z-index:5;border-radius:50%;background:#fff;color:#0A1322;font:900 30px 'Inter';display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);}</style>
+  <div id="root" data-composition-id="versus" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band" style="top:296px;flex-direction:row;justify-content:center;gap:0;">
+      <div class="glass vs" id="vs-l"><div class="vq">ESPERAR</div><div class="vh">ANOS</div><div id="vs-x" style="position:absolute;left:60px;right:60px;top:160px;height:8px;border-radius:4px;background:#FF5A4E;transform-origin:0 50%"></div></div>
+      <div id="vs-or">OU</div>
+      <div class="glass vs" id="vs-r" style="border-color:rgba(245,183,0,.6)"><div id="vs-fill"></div><div class="vq" style="position:relative;color:#0A1322">RESOLVER</div><div class="vh" style="position:relative;color:#0A1322">AGORA</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#vs-l",{opacity:0,x:-60,filter:"blur(10px)"},{opacity:1,x:0,filter:"blur(0px)",duration:.5,ease:"expo.out"},0.0);
+    tl.fromTo("#vs-or",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.4,ease:"expo.out"},0.45);
+    tl.fromTo("#vs-r",{opacity:0,x:60,filter:"blur(10px)"},{opacity:1,x:0,filter:"blur(0px)",duration:.5,ease:"expo.out"},0.85);
+    tl.fromTo("#vs-fill",{clipPath:"inset(0 100% 0 0 round 38px)"},{clipPath:"inset(0 0% 0 0 round 38px)",duration:.45,ease:"power3.inOut"},1.0);
+    tl.to("#vs-l",{opacity:.45,duration:.3},1.1);
+    tl.fromTo("#vs-x",{scaleX:0},{scaleX:1,duration:.3,ease:"power3.out"},1.1);
+    tl.to("#vs-r",{scale:1.04,duration:.35,ease:"expo.out"},1.2);
+    tl.to("#vs-l, #vs-r, #vs-or",{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in"},2.260);
+    window.__timelines["versus"] = tl;
+  </script>
+</template>

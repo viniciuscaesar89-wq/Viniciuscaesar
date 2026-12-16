@@ -1,0 +1,30 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+</style>
+  <div id="root" data-composition-id="fila" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band">
+      <div class="quiet"><span class="w fila-q"><span class="wi">SEU</span></span> <span class="w fila-q"><span class="wi">DINHEIRO</span></span> <span class="w fila-q"><span class="wi">CONTINUA</span></span></div>
+      <div class="hero" style="font-size:112px"><span class="m"><span class="w fila-h"><span class="wi">PRESO</span></span></span> <span class="m"><span class="w fila-h"><span class="wi">NA</span></span></span> <span class="m"><span class="w fila-h"><span class="wi acc">FILA.</span></span></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".fila-q",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.26,ease:"power3.out",stagger:.07},0.000);
+    tl.fromTo(".fila-h",{yPercent:115},{yPercent:0,duration:.62,ease:"expo.out",stagger:.07},0.080);
+    tl.to("#root .w, #root .chip",{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in",stagger:.02},1.070);
+
+    window.__timelines["fila"] = tl;
+  </script>
+</template>

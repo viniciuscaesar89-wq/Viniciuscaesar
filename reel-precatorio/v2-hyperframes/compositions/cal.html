@@ -1,0 +1,40 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.band{position:absolute;left:0;right:0;top:292px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.08em;}
+.quiet{font:700 40px 'Inter';letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 18px rgba(0,0,0,.6);margin-top:14px;}
+.hero{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1.02;margin-top:8px;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em;vertical-align:top;}
+.wi{display:inline-block;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55);}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(245,183,0,.38));}
+.glass{position:relative;background:rgba(10,15,26,.66);border:1.5px solid rgba(255,255,255,.14);border-radius:38px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);}
+.gold{color:#F5B700;}
+.tile{width:236px;height:168px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.4);}
+.mon{height:48px;background:#F5B700;color:#0A1322;font:900 28px 'Inter';letter-spacing:.12em;display:flex;align-items:center;justify-content:center;}
+.day{height:120px;display:flex;align-items:center;justify-content:center;color:#0A1322;font-family:'MontserratV';font-weight:900;font-size:90px;letter-spacing:-.03em;}</style>
+  <div id="root" data-composition-id="cal" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="band" style="top:282px;">
+      <div class="glass" id="cal-card" style="width:940px;height:300px;">
+        <div style="position:absolute;top:30px;left:0;right:0;text-align:center"><span class="chip" id="cal-chip"><svg width="26" height="26" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5" fill="#0A1322"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#0A1322" stroke-width="2.6" fill="none"/></svg>PRAZOS SUSPENSOS</span></div>
+        <div style="position:absolute;top:104px;left:70px;"><div class="tile cal-t1"><div class="mon">DEZ</div><div class="day">20</div></div></div>
+        <div style="position:absolute;top:104px;right:70px;"><div class="tile cal-t2"><div class="mon">JAN</div><div class="day">20</div></div></div>
+        <div id="cal-line" style="position:absolute;top:184px;left:330px;width:280px;height:8px;border-radius:4px;background:repeating-linear-gradient(90deg,#F5B700 0 22px,transparent 22px 36px);transform-origin:0 50%"></div>
+        <div id="cal-dot" style="position:absolute;top:174px;left:600px;width:28px;height:28px;border-radius:50%;background:#F5B700;box-shadow:0 0 24px rgba(245,183,0,.7)"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cal-card",{opacity:0,y:-30,scale:.96},{opacity:1,y:0,scale:1,duration:.55,ease:"expo.out"},0.0);
+    tl.fromTo(".cal-t1",{opacity:0,rotationX:-95,transformPerspective:700,transformOrigin:"50% 0%"},{opacity:1,rotationX:0,duration:.6,ease:"expo.out"},0.25);
+    tl.fromTo("#cal-line",{scaleX:0},{scaleX:1,duration:.75,ease:"power2.inOut"},0.95);
+    tl.fromTo("#cal-dot",{opacity:0,scale:0},{opacity:1,scale:1,duration:.3,ease:"expo.out"},1.6);
+    tl.fromTo(".cal-t2",{opacity:0,rotationX:-95,transformPerspective:700,transformOrigin:"50% 0%"},{opacity:1,rotationX:0,duration:.6,ease:"expo.out"},1.6);
+    tl.fromTo("#cal-chip",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.45,ease:"expo.out"},2.55);
+    tl.to("#cal-card",{opacity:0,y:-20,filter:"blur(10px)",duration:.22,ease:"power2.in"},5.610);
+    window.__timelines["cal"] = tl;
+  </script>
+</template>
