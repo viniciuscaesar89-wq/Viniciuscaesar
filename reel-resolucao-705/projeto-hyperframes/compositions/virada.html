@@ -1,0 +1,68 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F7F0E3;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.025em;line-height:.98;white-space:nowrap;}
+.q{font:700 40px 'Inter';letter-spacing:.06em;color:rgba(247,240,227,.86);}
+.g{background:linear-gradient(180deg,#FFE79A 0%,#F7BE12 50%,#C98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(245,183,0,.35));}
+.w{display:inline-block;}
+.m .g{filter:none;}
+.m{display:inline-block;overflow:hidden;padding:0 .05em .1em;margin:0 -.05em -.1em;vertical-align:top;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 26px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 30px 'Inter';letter-spacing:.1em;}
+.paper{background:linear-gradient(170deg,#FFFBF3,#F3E9D6);color:#2A2216;border-radius:28px;box-shadow:0 40px 90px rgba(0,0,0,.55), inset 0 1px 0 #fff;}
+</style>
+  <div id="root" data-composition-id="virada" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="v-1" style="position:absolute;inset:0;">
+      <div class="c" style="top:520px"><div class="q" style="font-size:52px"><span class="w v1q"><span class="">SEM</span></span> <span class="w v1q"><span class="">ESSES</span></span> <span class="w v1q"><span class="">REQUISITOS,</span></span></div><div class="H" style="font-size:168px;margin-top:10px"><span class="m"><span class="w v1h"><span class="">A</span></span></span> <span class="m"><span class="w v1h"><span class="">CESSÃO</span></span></span></div></div>
+      <div class="c" style="top:800px">
+        <div style="position:relative;display:inline-block">
+          <div id="v-r" class="H" style="position:absolute;inset:0;font-size:79px;color:#FF3B5C;mix-blend-mode:screen;opacity:0">NÃO PRODUZ EFEITOS</div>
+          <div id="v-b" class="H" style="position:absolute;inset:0;font-size:79px;color:#3BE0FF;mix-blend-mode:screen;opacity:0">NÃO PRODUZ EFEITOS</div>
+          <div id="v-m" class="H" style="position:relative;font-size:79px;color:#FF6A55">NÃO PRODUZ EFEITOS</div>
+        </div>
+        <div class="q" id="v-pt" style="margin-top:18px;font-size:44px">PERANTE O TRIBUNAL.</div>
+      </div>
+    </div>
+    <div id="v-2" style="position:absolute;inset:0;opacity:0">
+      <div class="c" style="top:470px"><div class="q" style="font-size:52px"><span class="w v2q"><span class="">POR</span></span> <span class="w v2q"><span class="">ISSO,</span></span></div></div>
+      <div class="c H" style="top:560px;font-size:177px"><span class="w v2a"><span class="g">ANTECIPE</span></span></div>
+      <div class="c H" style="top:740px;font-size:88px"><span class="m"><span class="w v2b"><span class="">COM</span></span></span> <span class="m"><span class="w v2b"><span class="">QUEM</span></span></span> <span class="m"><span class="w v2b"><span class="">DOMINA</span></span></span></div>
+      <div class="c H" style="top:832px;font-size:88px"><span class="m"><span class="w v2c"><span class="g">CADA</span></span></span> <span class="m"><span class="w v2c"><span class="g">ETAPA.</span></span></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".v1q",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.28,ease:"power3.out",stagger:0.07},0.15);
+    tl.fromTo(".v1h",{yPercent:115},{yPercent:0,duration:.6,ease:"expo.out",stagger:0.07},0.5);
+    tl.fromTo("#v-m",{opacity:0,scale:1.4,filter:"blur(14px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.35,ease:"expo.out"},1.5);
+    tl.set("#v-r",{x:14,opacity:0.8},1.550);tl.set("#v-b",{x:-14,opacity:0.8},1.550);
+    tl.set("#v-r",{x:-10,opacity:0.8},1.600);tl.set("#v-b",{x:10,opacity:0.8},1.600);
+    tl.set("#v-r",{x:6,opacity:0.6},1.660);tl.set("#v-b",{x:-6,opacity:0.6},1.660);
+    tl.set("#v-r",{x:0,opacity:0},1.720);tl.set("#v-b",{x:0,opacity:0},1.720);
+    tl.set("#v-r",{x:12,opacity:0.8},2.400);tl.set("#v-b",{x:-12,opacity:0.8},2.400);
+    tl.set("#v-r",{x:-8,opacity:0.7},2.450);tl.set("#v-b",{x:8,opacity:0.7},2.450);
+    tl.set("#v-r",{x:0,opacity:0},2.500);tl.set("#v-b",{x:0,opacity:0},2.500);
+    tl.to("#v-1",{x:11.5,y:-2.6,duration:.035,ease:"none"},1.520);
+    tl.to("#v-1",{x:-8.5,y:11.3,duration:.035,ease:"none"},1.555);
+    tl.to("#v-1",{x:7.2,y:3.0,duration:.035,ease:"none"},1.590);
+    tl.to("#v-1",{x:9.7,y:3.0,duration:.035,ease:"none"},1.625);
+    tl.to("#v-1",{x:-11.4,y:6.2,duration:.035,ease:"none"},1.660);
+    tl.to("#v-1",{x:0,y:0,duration:.06,ease:"none"},1.695);
+    tl.fromTo("#v-pt",{opacity:0},{opacity:1,duration:.4},2.0);
+    tl.set("#v-1",{opacity:0},3.55);
+    tl.set("#v-2",{opacity:1},3.55);
+    tl.fromTo(".v2q",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.28,ease:"power3.out",stagger:0.07},3.6);
+    tl.fromTo(".v2a",{opacity:0,scale:1.6,filter:"blur(18px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.38,ease:"expo.out",stagger:0.06},3.95);
+    tl.to("#v-2",{x:-6.2,y:-7.9,duration:.035,ease:"none"},4.000);
+    tl.to("#v-2",{x:10.0,y:2.1,duration:.035,ease:"none"},4.035);
+    tl.to("#v-2",{x:8.9,y:-1.3,duration:.035,ease:"none"},4.070);
+    tl.to("#v-2",{x:13.9,y:11.2,duration:.035,ease:"none"},4.105);
+    tl.to("#v-2",{x:1.5,y:14.2,duration:.035,ease:"none"},4.140);
+    tl.to("#v-2",{x:0,y:0,duration:.06,ease:"none"},4.175);
+    tl.fromTo(".v2b",{yPercent:115},{yPercent:0,duration:.6,ease:"expo.out",stagger:0.07},4.45);
+    tl.fromTo(".v2c",{yPercent:115},{yPercent:0,duration:.6,ease:"expo.out",stagger:0.07},4.85);
+    tl.to("#v-2",{scale:.25,opacity:0,filter:"blur(16px)",duration:.35,ease:"power3.in"},6.65);
+    window.__timelines["virada"] = tl;
+  </script>
+</template>

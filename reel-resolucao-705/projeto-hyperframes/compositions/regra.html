@@ -1,0 +1,45 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F7F0E3;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.025em;line-height:.98;white-space:nowrap;}
+.q{font:700 40px 'Inter';letter-spacing:.06em;color:rgba(247,240,227,.86);}
+.g{background:linear-gradient(180deg,#FFE79A 0%,#F7BE12 50%,#C98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(245,183,0,.35));}
+.w{display:inline-block;}
+.m .g{filter:none;}
+.m{display:inline-block;overflow:hidden;padding:0 .05em .1em;margin:0 -.05em -.1em;vertical-align:top;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 26px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 30px 'Inter';letter-spacing:.1em;}
+.paper{background:linear-gradient(170deg,#FFFBF3,#F3E9D6);color:#2A2216;border-radius:28px;box-shadow:0 40px 90px rgba(0,0,0,.55), inset 0 1px 0 #fff;}
+</style>
+  <div id="root" data-composition-id="regra" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="r-cam" style="position:absolute;inset:0;">
+      <div class="c" style="top:320px;"><div class="q" style="font-size:38px;letter-spacing:.03em"><span class="w rq1"><span class="">AGORA,</span></span> <span class="w rq1"><span class="">A</span></span> <span class="w rq1"><span class="">CESSÃO</span></span> <span class="w rq1"><span class="">SÓ</span></span> <span class="w rq1"><span class="">PRODUZ</span></span> <span class="w rq1"><span class="">EFEITOS</span></span></div><div class="q" style="margin-top:8px;font-size:38px;letter-spacing:.03em"><span class="w rq2"><span class="">PERANTE</span></span> <span class="w rq2"><span class="">O</span></span> <span class="w rq2"><span class="">TRIBUNAL</span></span> <span class="w rq2"><span class="">SE</span></span> <span class="w rq2"><span class="">CUMPRIR</span></span></div></div>
+      <div class="c" style="top:440px;height:470px;overflow:hidden;" data-layout-allow-overflow>
+        <div id="r-roll" class="H" style="font-size:430px;line-height:470px;">
+          <div><span class="g">0</span></div><div><span class="g">1</span></div><div><span class="g">2</span></div><div><span class="g">3</span></div><div><span class="g">4</span></div><div><span class="g">5</span></div><div><span class="g">6</span></div>
+        </div>
+      </div>
+      <div class="c H" style="top:920px;font-size:130px"><span class="m"><span class="w rr"><span class="">REQUISITOS</span></span></span></div>
+      <div class="c" style="top:1050px;"><span class="chip" id="r-chip">CUMULATIVOS</span></div>
+      <div class="c" id="r-ct" style="top:1150px;font:800 44px 'Inter';letter-spacing:.02em;">
+        <span id="r-cp" style="position:relative;display:inline-block;color:rgba(247,240,227,.75)">CONTRATO PARTICULAR<span id="r-x" style="position:absolute;left:-6px;right:-6px;top:50%;height:7px;margin-top:-3px;border-radius:4px;background:#FF5A4E"></span></span>
+        <span id="r-nb" class="g" style="display:inline-block;font-family:'MontserratV';font-weight:900;margin-left:10px">NÃO BASTA.</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-cam",{scale:.55,filter:"blur(16px)",opacity:0},{scale:1,filter:"blur(0px)",opacity:1,duration:.55,ease:"expo.out"},0);
+    tl.fromTo(".rq1",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.28,ease:"power3.out",stagger:0.07},0.15);
+    tl.fromTo(".rq2",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.28,ease:"power3.out",stagger:0.07},0.55);
+    tl.fromTo("#r-roll",{y:0},{y:-470*6,duration:1.1,ease:"expo.out"},1.05);
+    tl.fromTo(".rr",{yPercent:115},{yPercent:0,duration:.6,ease:"expo.out",stagger:0.07},1.6);
+    tl.fromTo("#r-chip",{opacity:0,scale:.7},{opacity:1,scale:1,duration:.4,ease:"expo.out"},2.0);
+    tl.fromTo("#r-cp",{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:"expo.out"},3.0);
+    tl.fromTo("#r-x",{scaleX:0,transformOrigin:"0 50%"},{scaleX:1,duration:.25,ease:"power3.out"},3.5);
+    tl.fromTo("#r-nb",{opacity:0,scale:1.6,filter:"blur(12px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.35,ease:"expo.out"},3.7);
+    tl.to("#r-cam",{x:-1100,filter:"blur(22px)",duration:.26,ease:"power3.in"},4.74);
+    window.__timelines["regra"] = tl;
+  </script>
+</template>

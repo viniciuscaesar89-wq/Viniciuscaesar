@@ -1,0 +1,56 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F7F0E3;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.025em;line-height:.98;white-space:nowrap;}
+.q{font:700 40px 'Inter';letter-spacing:.06em;color:rgba(247,240,227,.86);}
+.g{background:linear-gradient(180deg,#FFE79A 0%,#F7BE12 50%,#C98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(245,183,0,.35));}
+.w{display:inline-block;}
+.m .g{filter:none;}
+.m{display:inline-block;overflow:hidden;padding:0 .05em .1em;margin:0 -.05em -.1em;vertical-align:top;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 26px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 30px 'Inter';letter-spacing:.1em;}
+.paper{background:linear-gradient(170deg,#FFFBF3,#F3E9D6);color:#2A2216;border-radius:28px;box-shadow:0 40px 90px rgba(0,0,0,.55), inset 0 1px 0 #fff;}
+.er{position:absolute;left:60px;right:60px;height:84px;display:flex;align-items:center;gap:16px;font:800 34px 'Inter';white-space:nowrap;}
+.lbl,.tag,.dots{position:relative;z-index:1;}
+.dots{flex:1;height:3px;margin-top:14px;background:repeating-linear-gradient(90deg,rgba(42,34,22,.3) 0 6px,transparent 6px 14px);}
+.tag{font:900 28px 'Inter';letter-spacing:.12em;color:#2A2216;background:#F5B700;padding:8px 14px;border-radius:10px;}
+.hl{position:absolute;left:-14px;right:-14px;top:0;bottom:0;border-radius:14px;background:rgba(245,183,0,.16);transform-origin:0 50%;z-index:0;}</style>
+  <div id="root" data-composition-id="escritura" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="e-cam" style="position:absolute;inset:0;">
+      <div class="c" style="top:330px;"><div class="q"><span class="w eq"><span class="">E</span></span> <span class="w eq"><span class="">A</span></span> <span class="w eq"><span class="">ESCRITURA</span></span> <span class="w eq"><span class="">PRECISA</span></span></div><div class="H" style="font-size:104px;margin-top:6px"><span class="m"><span class="w eh"><span class="g">MOSTRAR</span></span></span> <span class="m"><span class="w eh"><span class="g">TUDO</span></span></span></div></div>
+      <div id="e-doc" class="paper" style="position:absolute;left:90px;top:540px;width:900px;height:690px;">
+        <div style="position:absolute;top:56px;left:0;right:0;text-align:center;font-family:'Playfair Display';font-weight:700;font-size:50px;letter-spacing:.02em">Escritura Pública de Cessão</div>
+        <div style="position:absolute;top:140px;left:220px;right:220px;height:2px;background:#A97400;opacity:.5"></div>
+        <div style="position:absolute;top:175px;left:0;right:0;text-align:center;font:700 28px 'Inter';letter-spacing:.18em;color:rgba(42,34,22,.6)">QUADRO RESUMO</div>
+        <div class="er" id="e-r0" style="top:236px"><div class="hl" id="e-h0"></div><span class="lbl">Preço</span><span class="dots"></span><span class="tag" id="e-t0">INFORMADO</span></div>
+        <div class="er" id="e-r1" style="top:340px"><div class="hl" id="e-h1"></div><span class="lbl">Deságio</span><span class="dots"></span><span class="tag" id="e-t1">INFORMADO</span></div>
+        <div class="er" id="e-r2" style="top:444px"><div class="hl" id="e-h2"></div><span class="lbl">Valor líquido que você recebe</span><span class="dots"></span><span class="tag" id="e-t2">INFORMADO</span></div>
+        <div id="e-stamp" style="position:absolute;left:150px;right:150px;top:560px;height:96px;border:5px solid #A97400;border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font:900 28px 'Inter';letter-spacing:.06em;color:#A97400;line-height:1.15">PAGAMENTO NA CONTA<br>DO PRÓPRIO CEDENTE</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-doc",{opacity:0,y:420,rotationX:55,transformPerspective:1400,transformOrigin:"50% 100%"},{opacity:1,y:0,rotationX:0,duration:.9,ease:"expo.out"},0.4);
+    tl.fromTo(".eq",{opacity:0,filter:"blur(12px)"},{opacity:1,filter:"blur(0px)",duration:.28,ease:"power3.out",stagger:0.07},0.35);
+    tl.fromTo(".eh",{yPercent:115},{yPercent:0,duration:.6,ease:"expo.out",stagger:0.07},0.6);
+    tl.fromTo("#e-r0",{opacity:0,y:20},{opacity:1,y:0,duration:.45,ease:"expo.out"},1.25);
+    tl.fromTo("#e-h0",{scaleX:0},{scaleX:1,duration:.45,ease:"power2.inOut"},1.40);
+    tl.fromTo("#e-t0",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.3,ease:"expo.out"},1.70);
+    tl.fromTo("#e-r1",{opacity:0,y:20},{opacity:1,y:0,duration:.45,ease:"expo.out"},2.05);
+    tl.fromTo("#e-h1",{scaleX:0},{scaleX:1,duration:.45,ease:"power2.inOut"},2.20);
+    tl.fromTo("#e-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.3,ease:"expo.out"},2.50);
+    tl.fromTo("#e-r2",{opacity:0,y:20},{opacity:1,y:0,duration:.45,ease:"expo.out"},2.85);
+    tl.fromTo("#e-h2",{scaleX:0},{scaleX:1,duration:.45,ease:"power2.inOut"},3.00);
+    tl.fromTo("#e-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.3,ease:"expo.out"},3.30);
+    tl.fromTo("#e-stamp",{opacity:0,scale:2.2,rotation:-12},{opacity:1,scale:1,rotation:-3,duration:.28,ease:"power4.in"},4.1);
+    tl.to("#e-doc",{x:-5.3,y:1.4,duration:.035,ease:"none"},4.380);
+    tl.to("#e-doc",{x:6.6,y:4.3,duration:.035,ease:"none"},4.415);
+    tl.to("#e-doc",{x:-3.9,y:1.7,duration:.035,ease:"none"},4.450);
+    tl.to("#e-doc",{x:-8.1,y:-8.9,duration:.035,ease:"none"},4.485);
+    tl.to("#e-doc",{x:0,y:0,duration:.06,ease:"none"},4.520);
+    tl.to("#e-cam",{scale:1.05,duration:2.2,ease:"none"},4.5);
+    window.__timelines["escritura"] = tl;
+  </script>
+</template>

@@ -1,0 +1,55 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F7F0E3;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.025em;line-height:.98;white-space:nowrap;}
+.q{font:700 40px 'Inter';letter-spacing:.06em;color:rgba(247,240,227,.86);}
+.g{background:linear-gradient(180deg,#FFE79A 0%,#F7BE12 50%,#C98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(245,183,0,.35));}
+.w{display:inline-block;}
+.m .g{filter:none;}
+.m{display:inline-block;overflow:hidden;padding:0 .05em .1em;margin:0 -.05em -.1em;vertical-align:top;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 26px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 30px 'Inter';letter-spacing:.1em;}
+.paper{background:linear-gradient(170deg,#FFFBF3,#F3E9D6);color:#2A2216;border-radius:28px;box-shadow:0 40px 90px rgba(0,0,0,.55), inset 0 1px 0 #fff;}
+</style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="g-cam" style="position:absolute;inset:0;transform-origin:50% 46%;">
+      <div id="g-a" class="c" style="top:640px;">
+        <div class="q" style="font-size:54px;letter-spacing:.04em;color:#F7F0E3">VAI VENDER SEU</div>
+        <div class="H g" style="font-size:126px;margin-top:10px">PRECATÓRIO?</div>
+      </div>
+      <div id="g-b" class="c" style="top:470px;opacity:0">
+        <div class="H" style="font-size:260px"><span class="w gb1"><span class="">O</span></span> <span class="w gb1"><span class="">CNJ</span></span></div>
+        <div class="H" style="font-size:88px;margin-top:6px"><span class="w gb2"><span class="g">MUDOU</span></span> <span class="w gb2"><span class="g">AS</span></span> <span class="w gb2"><span class="g">REGRAS.</span></span></div>
+      </div>
+      <div id="g-doc" class="paper" style="position:absolute;left:110px;top:910px;width:860px;height:250px;display:flex;align-items:center;gap:30px;padding:0 44px;opacity:0">
+        <svg width="130" height="130" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#A97400" stroke-width="5"/><circle cx="50" cy="50" r="34" fill="none" stroke="#A97400" stroke-width="2" stroke-dasharray="4 4"/><text x="50" y="58" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#A97400">CNJ</text></svg>
+        <div style="text-align:left"><div style="font:800 28px 'Inter';letter-spacing:.14em;color:rgba(42,34,22,.6)">RESOLUÇÃO CNJ</div><div style="font-family:'MontserratV';font-weight:900;font-size:80px;letter-spacing:-.03em;line-height:1;white-space:nowrap">Nº 705/2026</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-a",{scale:1.04},{scale:1,duration:.9,ease:"power2.out"},0);
+    tl.set("#g-a",{opacity:0},0.95);
+    tl.set("#g-b",{opacity:1},0.95);
+    tl.fromTo(".gb1",{opacity:0,scale:1.6,filter:"blur(18px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.38,ease:"expo.out",stagger:0.05},0.95);
+    tl.fromTo(".gb2",{opacity:0,scale:1.6,filter:"blur(18px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.38,ease:"expo.out",stagger:0.07},1.25);
+    tl.to("#g-cam",{x:-9.9,y:-1.3,duration:.035,ease:"none"},1.000);
+    tl.to("#g-cam",{x:7.6,y:5.8,duration:.035,ease:"none"},1.035);
+    tl.to("#g-cam",{x:6.5,y:-1.9,duration:.035,ease:"none"},1.070);
+    tl.to("#g-cam",{x:8.4,y:0.9,duration:.035,ease:"none"},1.105);
+    tl.to("#g-cam",{x:-11.8,y:-1.2,duration:.035,ease:"none"},1.140);
+    tl.to("#g-cam",{x:-12.7,y:12.1,duration:.035,ease:"none"},1.175);
+    tl.to("#g-cam",{x:0,y:0,duration:.06,ease:"none"},1.210);
+    tl.fromTo("#g-doc",{opacity:0,scale:2.4,rotation:-14},{opacity:1,scale:1,rotation:-4,duration:.3,ease:"power4.in"},1.5);
+    tl.to("#g-cam",{x:-12.8,y:6.3,duration:.035,ease:"none"},1.800);
+    tl.to("#g-cam",{x:4.3,y:-13.6,duration:.035,ease:"none"},1.835);
+    tl.to("#g-cam",{x:0.2,y:-9.1,duration:.035,ease:"none"},1.870);
+    tl.to("#g-cam",{x:-16.7,y:-13.7,duration:.035,ease:"none"},1.905);
+    tl.to("#g-cam",{x:5.4,y:-13.2,duration:.035,ease:"none"},1.940);
+    tl.to("#g-cam",{x:0,y:0,duration:.06,ease:"none"},1.975);
+    tl.to("#g-cam",{scale:7,filter:"blur(14px)",opacity:0,duration:.33,ease:"power3.in"},2.67);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>
