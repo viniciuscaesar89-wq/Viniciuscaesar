@@ -1,7 +1,7 @@
 # Folha de Estilo de Vídeo: Vinicius Caesar
 
 **Situação:** APROVADA por Vinicius Caesar em 11/12/2026.
-**Versão:** 1.6, de 12/12/2026. Acrescentado o estudo do carrossel 10 (20 efeitos em quatro grupos) e a seção 2.7.3 com 13 efeitos novos e a regra de montagem por grupos. Versão anterior: 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9, a seção 2.7.2 com novos efeitos e regras de uso, e o ajuste de velocidade dos movimentos (mais lentos e suaves). Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
+**Versão:** 1.7, de 17/12/2026. Acrescentado o estudo do vídeo 11 (versão de anúncio do vídeo 8, gravada nos Stories), com o trecho de 27 a 38 segundos que faltava descrever, a medição do formato de anúncio o estudo quadro a quadro das passagens e a seção 2.7.4 com 8 efeitos novos. Versão anterior: 1.6, de 12/12/2026. Acrescentado o estudo do carrossel 10 (20 efeitos em quatro grupos) e a seção 2.7.3 com 13 efeitos novos e a regra de montagem por grupos. Versão anterior: 1.5, de 11/12/2026. Acrescentado o estudo dos vídeos de referência 8 e 9, a seção 2.7.2 com novos efeitos e regras de uso, e o ajuste de velocidade dos movimentos (mais lentos e suaves). Versão anterior: 1.4, de 11/12/2026. Acrescentado o estudo de dois novos vídeos de referência (6 e 7) e o catálogo de efeitos "fora da caixinha". Versão anterior a ela: 1.3, de 11/12/2026. Incluídos, a pedido de Vinicius Caesar: entrega sempre em 4K, alternância de layouts (tela cheia, tela dividida e círculo), zoom no rosto e mapas animados por esfera (município, estado, Brasil).
 **Uso:** depois de aprovada, esta folha é seguida em toda edição de vídeo feita para Vinicius Caesar. Nenhum vídeo leva o nome da Visalto; todos saem em nome próprio.
 
 ---
@@ -168,6 +168,63 @@ Medições: FFmpeg (resolução, quadros por segundo, cortes, volume) e Whisper 
 * **Cada efeito tem um nome curto e fixo.** Isso facilita pedir e revisar edições: Vinicius pode indicar "carimbo aos 12 segundos" em vez de descrever o efeito.
 * **Onze efeitos são novos** em relação ao que esta folha já tinha e dois completam efeitos existentes (ver seção 2.7.3). Os outros sete confirmam escolhas que já estão no estilo.
 
+### Estudo complementar: vídeo 11 (enviado em 17/12/2026)
+
+**Origem e método.** Gravação de tela dos Stories do Instagram, com 90,2 s, 720 x 1560 e 60 qps. É um anúncio (marcado "Patrocinado", com botão "Saiba mais") do perfil @fillrocha, em parceria com @cecilia_kraemer. Medições: FFmpeg (formato, cortes, volume), comparação do áudio com o vídeo 8 e quadros extraídos a cada 2 segundos, além de ampliações a cada 0,6 segundo no trecho novo.
+
+**O que a comparação mostrou.** O áudio coincide com o do vídeo 8 em dois pontos: a partir de 1,9 s (exibição interrompida por volta de 34 s) e a partir de 41,9 s, quando o anúncio passa inteiro até o fim. Portanto, **não é uma edição nova**: é o mesmo vídeo 8 rodando como anúncio. O que ele acrescenta ao portfólio é (1) o trecho de 27 a 38 segundos do vídeo 8, que o estudo anterior não detalhou, e (2) a medição de como um Reels aparece quando é impulsionado nos Stories.
+
+**Efeitos observados no trecho novo (tempos do vídeo 8):**
+1. **Mascote do efeito sonoro (27 s):** fecha o bloco do som visível com um robô em pixels laranja, notas musicais e a pílula "SFX · CLAUDE" ao lado do apresentador.
+2. **Aproximação em etapas (28 a 32 s):** plano aberto num escritório com janela panorâmica da cidade ao entardecer. A câmera avança em quatro etapas, do plano geral (mesa, cadeira e prédios) até o plano médio fechado no rosto, sem corte de assunto. Primeiro mostra o lugar, depois aproxima a pessoa.
+3. **Demonstração do produto na tela (32,7 a 37 s):** a imagem vira a interface escura do próprio produto, e o apresentador fica num círculo com anel laranja no canto inferior esquerdo, falando por cima. Na sequência:
+   * cartões com o logotipo caem na tela;
+   * a grade "Meus cursos" se completa;
+   * os demais itens escurecem e o cursor escolhe um deles;
+   * abre a página do curso, com o botão "Continuar assistindo";
+   * a lista de aulas se marca, com contador de 0/4 a 2/4 e 4/4 e a barra do vídeo avançando.
+4. **Painel na mão, em detalhe (37,7 a 38,4 s):** o painel de vidro é a linha do tempo de uma edição (faixas de vídeo e de áudio, clipes nomeados e uma miniatura no canto), e ele o empurra para fora do quadro com o braço.
+
+**Estudo dos motions (prioridade deste estudo).** Feito no arquivo original do vídeo 8 (1080 x 1920, 30 qps), que tem a melhor qualidade. Para cada uma das 18 trocas de cena detectadas pelo FFmpeg, foram extraídas tiras com um quadro a cada 0,067 s; nas quatro passagens principais, foram analisados todos os quadros (30 por segundo). As durações abaixo foram contadas em quadros.
+
+| Tempo | Passagem | Como é feita | Duração medida |
+|---|---|---|---|
+| 0 a 0,9 s | Palavras atrás | Uma faixa contínua de palavras laranja enormes ("COMO É QUE ESSAS PALAVRAS") corre da direita para a esquerda atrás do corpo, como um letreiro, e passa cerca de uma palavra a cada 0,25 s. As palavras pequenas em fonte monoespaçada ficam paradas no cenário | Contínua |
+| 2,2 s | Zoom com desfoque | Corte para um quadro muito ampliado e desfocado do rosto, que se afasta e volta ao plano médio, já nítido | 0,2 s |
+| 3,8 s | Anel de virada | Um anel laranja se abre a partir do rosto, a imagem fica clara por um instante e a cor volta (do preto e branco para a cor), com a explosão de adesivos entrando logo depois | 0,13 s |
+| 5,2 s | Corte no movimento | Os adesivos estão em pleno movimento e o rosto tremido quando entra a cena nova, um corte seco que aproveita o embalo | 1 quadro |
+| 6,8 s | Clarão para preto e branco | Clarão branco curto; a imagem passa a preto e branco e o título anterior se desfaz com desfoque | 0,2 s |
+| 8,2 s | Piscada de estilo | A imagem alterna entre preto e branco, cor e fundo creme da colagem a cada 1 ou 2 quadros, enquanto a palavra "COMPLETAMENTE" se monta letra a letra, cada letra recortada de um tipo diferente (cerca de uma letra por quadro) | 0,35 s |
+| 10,5 s | Faixa que entra | A faixa diagonal vermelha aparece de uma vez sobre o fundo recortado, e "ALGO MAIS ESPORTIVO" se escreve dentro dela palavra a palavra | 0,2 s |
+| 16,7 s | Visor que fecha | Os cantos do visor deslizam até enquadrar o rosto e o rótulo "RASTREAMENTO FACIAL" se digita | 0,3 s |
+| 24,8 s | Onda que se desenha | Corte seco; a pílula "WHOOSH" surge e a onda branca se desenha do ponto de origem para fora | 0,2 s |
+| 32,45 s | Vídeo que vira círculo | O quadro cheio ganha cantos arredondados, encolhe e vira um círculo com anel laranja no canto inferior esquerdo, revelando a tela do produto atrás. Em seguida, os cartões com o logotipo caem um a um, com cerca de 0,07 s entre eles | 0,2 s (6 quadros) |
+| 36,2 s | Aulas aceleradas | O vídeo da aula troca de imagem quase a cada quadro, como se avançasse rápido, enquanto a lista de aulas se marca | 0,5 s |
+| 37,55 s | Círculo que vira vídeo | O caminho inverso: o círculo cresce como cartão arredondado e volta a ocupar a tela inteira, logo depois de um selo "Módulo concluído" | 0,2 s |
+| 37,8 s | Varredura que cria o painel | Uma linha azul luminosa varre a imagem na horizontal e o painel de vidro se materializa a partir dela | 0,2 s |
+| 42,3 s | Escrita em neon | Corte seco; "CLICA em" se escreve em neon, como se fosse traçado à mão | 0,15 s |
+| 44,1 s | Clarão que muda a cor | Clarão branco de dois quadros; a imagem fica em preto e branco e o neon passa de laranja para verde no mesmo instante | 0,07 s |
+
+**O que os motions ensinam:**
+* **A maior parte das trocas é corte seco** (11 das 18). O movimento não está na transição, e sim no que acontece dentro da cena logo depois do corte: algo se desenha, se escreve ou se encaixa nos primeiros 0,2 a 0,3 s.
+* **As passagens animadas são poucas e marcam mudança de estilo** (cor para preto e branco, foto para colagem, vídeo para tela do produto). Cada uma tem uma razão narrativa.
+* **Clarão, anel e piscada** são os três recursos de virada, sempre com 2 a 10 quadros.
+* **Tudo que é texto se constrói** (letra a letra, palavra a palavra ou traçado em neon), em vez de surgir pronto.
+* **Ida e volta com a mesma forma:** o vídeo vira círculo para mostrar a tela e volta pelo mesmo caminho, o que deixa claro para o espectador que saiu e voltou ao apresentador.
+* **Velocidade:** as passagens do modelo duram de 0,07 a 0,35 s, mais rápidas do que o ritmo aprovado nesta folha (seção 2.7). Na adaptação, as passagens de forma (clarão, círculo, piscada) podem ficar curtas, porque não exigem leitura. Já os textos que se constroem seguem as durações da folha, de 0,4 a 0,9 s, para que nada passe rápido demais.
+
+**Medição do formato de anúncio nos Stories:**
+* O vídeo ocupa a tela em 9:16 (720 x 1277 dentro da gravação), sem corte nas laterais.
+* No alto, a barra de progresso e o cabeçalho com foto, nome e parceria cobrem os primeiros 9% da altura do vídeo.
+* O botão "Saiba mais" fica fixo entre **83% e 90% da altura**, e a linha "Seguido(a) por..." fica perto de 96%.
+* A chamada final em neon ("CLICA em SAIBA MAIS") manda tocar no botão verdadeiro do anúncio. Assim, a chamada falada, a escrita e o botão real apontam para o mesmo lugar.
+* Volume medido na gravação: -14,5 LUFS, dentro do padrão de -14 desta folha.
+
+**O que o vídeo 11 acrescenta ao que já foi aprendido:**
+* **O mesmo vídeo serve como Reels e como anúncio** quando o conteúdo respeita a área segura. A faixa de 12% a 72% desta folha já deixa livres o cabeçalho e o botão do anúncio.
+* **Mostrar o método por dentro** (a tela do produto com o apresentador em círculo) é uma prova mais forte do que descrever o método.
+* **Abrir o plano e depois aproximar** dá respiro e valor de produção entre blocos de efeitos densos.
+
 ---
 
 ## Parte 2. A sua folha de estilo
@@ -331,6 +388,30 @@ Mesmas regras dos catálogos anteriores: dourado, branco creme e azul escuro, ve
 
 **Regra nova de montagem:** cada vídeo usa efeitos dos quatro grupos (atrás de você, movimento, na tela, visual) e nunca repete o mesmo grupo duas vezes seguidas. Os nomes da coluna "Efeito" passam a ser os nomes oficiais para pedir e revisar edições.
 
+### 2.7.4 Novos efeitos do catálogo (versão própria, a partir do vídeo 11)
+
+Mesmas regras dos catálogos anteriores: dourado, branco creme e azul escuro, vermelho só para alerta, nenhum texto, nome ou marca dos modelos, e todo número com fonte comprovada.
+
+| Efeito | Grupo | Como fica nos seus vídeos | Quando usar | Viabilidade aqui |
+|---|---|---|---|---|
+| **Aproximação em etapas** | Movimento | Plano aberto do ambiente (escritório, mesa, cidade), e a câmera avança em três ou quatro etapas até o rosto | Abertura de bloco ou respiro entre efeitos densos | Exige gravar um plano aberto em 4K; com a gravação atual, só por zoom digital, com perda de nitidez |
+| **Método na tela com você em círculo** | Na tela | Painel azul escuro com as etapas reais da sua análise de um precatório, você em círculo dourado no canto, cursor que escolhe uma etapa e lista que se marca (0/4 até 4/4) | Explicar como você analisa o caso, de forma visual | Pronto para usar, com as etapas reais informadas por você; sem processo, nome ou dado real de cliente, e marcado como ilustrativo quando for simulação |
+| **Chamada que aponta para o botão** | Na tela | Seta dourada e "TOQUE EM SAIBA MAIS" apontando para a faixa de 83% a 90% da altura, onde fica o botão do anúncio | Somente na versão do vídeo que for impulsionada como anúncio | Pronto para usar; na versão orgânica continua valendo o botão do WhatsApp (seção 2.12) |
+| **Vídeo que vira círculo** | Movimento | Você em tela cheia ganha cantos arredondados e encolhe até um círculo dourado no canto, revelando atrás um painel, um documento ou um mapa; ao final, volta pelo mesmo caminho | Passar do apresentador para uma explicação na tela e voltar | Pronto para usar (0,4 a 0,6 s, curva suave) |
+| **Piscada de estilo** | Visual | A imagem alterna por cerca de 0,35 s entre a cor natural, preto e branco com dourado e o fundo creme, antes de assentar no novo visual | Virada de bloco, combinada com a transição assinatura | Pronto para usar; no máximo uma vez por vídeo, por causa do efeito de piscar |
+| **Varredura que cria o painel** | Na tela | Uma linha dourada luminosa atravessa a tela e o cartão ou painel se materializa a partir dela | Entrada de um cartão de prova ou de um painel de vidro | Pronto para usar |
+| **Escrita em neon** | Visual | Palavra traçada à mão em neon dourado (por exemplo, "CHAMA NO WHATSAPP"), com um clarão que muda a cor do neon no momento da ênfase | Chamada final, junto com a chamada em neon do catálogo 2.7.2 | Pronto para usar |
+| **Linha do tempo na mão** | Na tela | Painel de vidro com a linha do processo do precatório (expedição, inscrição no orçamento, pagamento), que você empurra para fora do quadro | Bastidores do método | Exige gravação com o gesto combinado antes, como o painel na mão do catálogo 2.7.2 |
+
+**Não adotado:** o mascote do efeito sonoro (robô em pixels com notas musicais), porque o tom é brincalhão e a seção 2.11 veda efeitos cômicos.
+
+**Regras novas de motion (a partir do estudo quadro a quadro):**
+* **Corte seco com construção imediata:** dentro de um mesmo bloco, as trocas de cena podem ser cortes secos, desde que algo se desenhe, se escreva ou se encaixe logo depois do corte. A transição assinatura (pontos dourados) continua marcando as trocas de bloco.
+* **Passagem animada só com motivo:** clarão, piscada e vídeo que vira círculo entram apenas quando muda o estilo ou o tipo de conteúdo (apresentador para tela, cor para preto e branco).
+* **Texto sempre se constrói:** letra a letra, palavra a palavra ou traçado, respeitando as durações da seção 2.7.
+
+**Regra nova para anúncios:** quando um vídeo for impulsionado, nada de texto ou de rosto entre 83% e 90% da altura (botão "Saiba mais") e nos primeiros 9% (cabeçalho do anúncio). A área segura de 12% a 72% desta folha já cumpre as duas exigências.
+
 ### 2.8 Cortes
 
 * Retirar toda pausa acima de 0,35 segundo, gaguejos e repetições.
@@ -390,3 +471,4 @@ Mesmas regras dos catálogos anteriores: dourado, branco creme e azul escuro, ve
 9. Nenhuma menção à Visalto.
 10. Arquivo final em 4K vertical (2160 x 3840).
 11. Elementos que imitam aplicativos, jornais ou notificações marcados como ilustrativos, sem nomes ou dados reais de terceiros.
+12. Se o vídeo for impulsionado como anúncio: nada importante entre 83% e 90% da altura nem nos 9% de cima, e a chamada final aponta para o botão "Saiba mais".
