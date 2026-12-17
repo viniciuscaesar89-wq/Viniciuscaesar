@@ -206,7 +206,7 @@ low = lambda x, y: y > 1250
 trR = track(10.9, 18.4, "R", 8, keep=low)
 trAny = track(14.9, 15.5, None, 8)  # mão levantada no "deságio"
 t_tem, t_bem, t_val, t_des, t_cus, t_liq = wt("tem"), wt("bem"), wt("valor"), wt("deságio"), wt("custos"), wt("recebe")
-rows = [("VALOR DO CRÉDITO", t_val), ("DESÁGIO", t_des), ("CUSTOS", t_cus), ("VOCÊ RECEBE LÍQUIDO", wt("quanto"))]
+rows = [("VALOR DO CRÉDITO", t_val), ("DESÁGIO", t_des), ("CUSTOS", t_cus), ("VOCÊ RECEBE LÍQUIDO", wt("recebe"))]
 rowy = [438, 498, 558, 622]
 rhtml = ""
 for i, (lab, _) in enumerate(rows):
@@ -216,32 +216,19 @@ for i, (lab, _) in enumerate(rows):
       <span style="font:900 {34 if last else 31}px 'Inter';letter-spacing:.03em;color:{INK};white-space:nowrap">{lab}</span></div>
       <div style="width:{150 if not last else 190}px;height:14px;border-radius:7px;background:{'rgba(42,34,22,.85)' if last else 'rgba(42,34,22,.18)'}"></div></div>'''
 fly = "".join(f'<div class="fly ab" id="qf{i}"><span class="chip" style="font-size:30px;padding:10px 22px">{lab}</span></div>' for i, (lab, _) in enumerate(rows))
-scene("quadro", f"""    <div id="q-ret" class="ab"><svg width="120" height="120" viewBox="0 0 120 120" style="position:absolute;left:-60px;top:-60px;overflow:visible">
-      <circle cx="60" cy="60" r="34" fill="none" stroke="{GOLD}" stroke-width="4"/><circle cx="60" cy="60" r="6" fill="{GOLD}"/>
-      <path d="M60 8v18M60 94v18M8 60h18M94 60h18" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/></svg>
-      <div class="mono" style="position:absolute;left:52px;top:-74px">● MÃO · RASTREADA</div></div>
-    <div class="glass" id="q-card" style="left:70px;top:282px;width:940px;height:428px;">
+scene("quadro", f"""    <div class="glass" id="q-card" style="left:70px;top:282px;width:940px;height:428px;">
       <div style="position:absolute;left:44px;top:34px;font-family:'MontserratV';font-weight:900;font-size:50px;letter-spacing:-.01em;color:{INK};white-space:nowrap">QUADRO ECONÔMICO</div>
       <div id="q-bem" style="position:absolute;right:34px;top:36px"><span class="chip" style="font-size:28px;padding:8px 18px;background:{INK};color:{GOLD}">BEM CLARO</span></div>
       <div style="position:absolute;left:44px;right:44px;top:122px;height:2px;background:linear-gradient(90deg,{GOLD},transparent)"></div>
     </div>
-    <div id="q-rows" class="ab" style="left:0;top:0">{rhtml}</div>
-    {fly}""",
- js_track("#q-ret", trR, a, clampy=(1240, 1820)) +
- f"""    tl.set("#q-ret",{{opacity:0}},0);
-    tl.fromTo("#q-ret",{{opacity:0,scale:2}},{{opacity:1,scale:1,duration:.35,ease:"expo.out"}},0.15);
-    tl.to("#q-ret",{{opacity:0,duration:.3}},{L(t_val)-0.2:.3f});
-    tl.fromTo("#q-card",{{opacity:0,rotationX:-80,transformOrigin:"50% 0%",transformPerspective:1200}},{{opacity:1,rotationX:0,duration:.8,ease:"expo.out"}},{L(t_tem)-0.1:.3f});
+    <div id="q-rows" class="ab" style="left:0;top:0">{rhtml}</div>""",
+ f"""    tl.fromTo("#q-card",{{opacity:0,rotationX:-80,transformOrigin:"50% 0%",transformPerspective:1200}},{{opacity:1,rotationX:0,duration:.8,ease:"expo.out"}},{L(t_tem)-0.1:.3f});
 {pop('#q-bem', L(t_bem))}    tl.set(".row",{{opacity:0}},0);
 """ + "".join(
- (lambda i, lab, t: (lambda sx, sy: f"""    tl.set("#qf{i}",{{xPercent:-50,yPercent:-50,x:{sx:.0f},y:{sy:.0f},opacity:0,scale:.4}},0);
-    tl.to("#qf{i}",{{opacity:1,scale:1,duration:.22,ease:"back.out(2)"}},{L(t)-0.05:.3f});
-    tl.to("#qf{i}",{{x:540,y:{rowy[i]+30},scale:.8,duration:.45,ease:"expo.inOut"}},{L(t)+0.15:.3f});
-    tl.to("#qf{i}",{{opacity:0,duration:.1}},{L(t)+0.58:.3f});
-    tl.fromTo("#qr{i}",{{opacity:0,x:-30}},{{opacity:1,x:0,duration:.3,ease:"expo.out"}},{L(t)+0.55:.3f});
-""")(*( (at(trAny, t)[1], max(1050, at(trAny, t)[2]-60)) if (i == 1 and trAny) else (max(200, min(880, at(trR, t)[1])), max(1250, min(1520, at(trR, t)[2]-60))) )))(i, lab, t)
+ (lambda i, lab, t: f"""    tl.fromTo("#qr{i}",{{opacity:0,x:-50,scale:.96}},{{opacity:1,x:0,scale:1,duration:.4,ease:"expo.out"}},{L(t)-0.05:.3f});
+""")(i, lab, t)
  for i, (lab, t) in enumerate(rows)) +
- f"""    tl.fromTo("#qr3",{{boxShadow:"0 0 0 rgba(245,183,0,0)"}},{{boxShadow:"0 0 46px rgba(245,183,0,.85)",duration:.25,yoyo:true,repeat:3}},{L(wt("quanto"))+0.7:.3f});
+ f"""    tl.fromTo("#qr3",{{boxShadow:"0 0 0 rgba(245,183,0,0)"}},{{boxShadow:"0 0 46px rgba(245,183,0,.85)",duration:.25,yoyo:true,repeat:3}},{L(wt("recebe"))+0.3:.3f});
     tl.to("#q-card,#q-rows",{{y:-60,opacity:0,filter:"blur(10px)",duration:.28,ease:"power3.in"}},{d-0.3:.3f});""")
 
 # ================= 4 ANTES DE ASSINAR =================
@@ -281,31 +268,13 @@ scene("check", f"""    <div class="glass" id="c-card" style="left:70px;top:282px
       <div style="position:absolute;left:44px;top:30px;display:flex;align-items:center;gap:16px"><span class="chip" style="font-size:28px;padding:8px 18px">705/2026</span><span style="font:900 40px 'Inter';letter-spacing:.04em;color:{INK}">TAMBÉM TEM</span></div>
     </div>
     <div class="ab">{ih}</div>
-    <div id="c-scan" class="ab" style="left:0;top:0;width:1080px;height:1920px">
-      <svg width="1080" height="1920" style="position:absolute;left:0;top:0;overflow:visible"><line id="c-line" x1="0" y1="0" x2="0" y2="0" stroke="{GOLD}" stroke-width="5" stroke-linecap="round" style="filter:drop-shadow(0 0 10px rgba(245,183,0,.95))"/></svg>
-      <div id="c-dL" class="ab" style="width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:{GOLD};box-shadow:0 0 24px {GOLD}"></div>
-      <div id="c-dR" class="ab" style="width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:{GOLD};box-shadow:0 0 24px {GOLD}"></div>
-      <div id="c-lab" class="ab mono" style="font-size:28px;color:{CREAM};text-shadow:0 2px 10px #000">VERIFICANDO <span id="c-pct">ACORDO DIRETO</span></div>
-    </div>
-    <div id="c-coin" class="ab"><div style="position:absolute;left:-66px;top:-66px;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF1B8,#F5B700 45%,#B57C00);box-shadow:0 0 40px rgba(245,183,0,.7),inset 0 -6px 0 rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;font:900 50px 'Inter';color:{INK}">R$</div>
-      <div style="position:absolute;left:80px;top:-28px"><span class="chip" style="font-size:28px;padding:8px 18px;background:{CREAM}">NA CONTA DO TITULAR</span></div></div>""",
+""",
  f"""    tl.fromTo("#c-card",{{opacity:0,scaleY:0,transformOrigin:"50% 0%"}},{{opacity:1,scaleY:1,duration:.55,ease:"expo.out"}},0.05);
     tl.set(".it,.ck",{{opacity:0}},0);
 """ + "".join(f"""    tl.fromTo("#ci{i}",{{opacity:0,x:-40}},{{opacity:1,x:0,duration:.4,ease:"expo.out"}},{max(0.3, L(s)-0.05):.3f});
     tl.fromTo("#ck{i}",{{opacity:0,scale:2.2,transformOrigin:"50% 50%"}},{{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)"}},{L(e):.3f});
 """ for i, (_, s, e) in enumerate(items)) +
- # scanner entre as mãos
- "".join((lambda l, r: f'    tl.set("#c-line",{{attr:{{x1:{l[1]:.0f},y1:{l[2]-40:.0f},x2:{r[1]:.0f},y2:{r[2]-40:.0f}}}}},{l[0]-a:.3f});\n    tl.set("#c-dL",{{x:{l[1]:.0f},y:{l[2]-40:.0f}}},{l[0]-a:.3f});\n    tl.set("#c-dR",{{x:{r[1]:.0f},y:{r[2]-40:.0f}}},{l[0]-a:.3f});\n    tl.set("#c-lab",{{x:{max(330,min(750,(l[1]+r[1])/2)):.0f},y:{min(l[2],r[2])-120:.0f}}},{l[0]-a:.3f});\n' )((l[0], max(50, min(1030, l[1])), l[2]), (r[0], max(50, min(1030, r[1])), r[2])) for l, r in zip(trL, trR2)) +
- f"""    tl.set("#c-scan",{{opacity:0}},0);
-    tl.set("#c-lab",{{xPercent:-50}},0);
-    tl.fromTo("#c-scan",{{opacity:0}},{{opacity:1,duration:.15}},{trL[0][0]-a:.3f});
-    tl.fromTo("#c-lab",{{opacity:.35}},{{opacity:1,duration:.12,yoyo:true,repeat:9,ease:"none"}},{trL[0][0]-a:.3f});
-    tl.to("#c-scan",{{opacity:0,duration:.2}},{trL[-1][0]-a:.3f});
-""" + js_track("#c-coin", trC, a, dy=-190, clampy=(1290, 1480), clampx=(140, 600)) +
- f"""    tl.set("#c-coin",{{opacity:0}},0);
-    tl.fromTo("#c-coin",{{opacity:0,scale:.3,rotationY:180}},{{opacity:1,scale:1,rotationY:0,duration:.5,ease:"back.out(1.8)"}},{max(trC[0][0]-a, L(t_pag)):.3f});
-    tl.to("#c-coin",{{x:{150},y:{iy[2]+30},scale:.3,opacity:0,duration:.5,ease:"expo.in"}},{trC[-1][0]-a+0.02:.3f});
-    tl.to("#c-card,.it",{{opacity:0,y:-40,filter:"blur(8px)",duration:.3,ease:"power3.in"}},{d-0.32:.3f});""")
+ f"""    tl.to("#c-card,.it",{{opacity:0,y:-40,filter:"blur(8px)",duration:.3,ease:"power3.in"}},{d-0.32:.3f});""")
 CAP_ON.append((t_con, 27.63))
 
 # ================= 6 FILA (P&B, calmo) =================
@@ -341,14 +310,10 @@ for l, r in zip(cL, cR):
     if l[0] < a: continue
     cjs += f'    tl.set("#k-w",{{x:{cx:.0f},y:{cy:.0f},scaleX:{sx:.3f}}},{l[0]-a:.3f});\n'
 fsK = fit("MAIS CONFIANÇA", 960, 120)
-scene("conf", f"""    <div id="k-w" class="ab"><div class="H acc" style="position:absolute;left:{-natw/2:.0f}px;top:-60px;font-size:120px;filter:drop-shadow(0 6px 22px rgba(245,183,0,.5))">CONFIANÇA</div></div>
-    <div class="c H" id="k-h" style="top:292px;font-size:{fsK}px">{W("MAIS *CONFIANÇA*", "kh", True)}</div>
+scene("conf", f"""    <div class="c H" id="k-h" style="top:292px;font-size:{fsK}px">{W("MAIS *CONFIANÇA*", "kh", True)}</div>
     <div class="c q" style="top:{292+fsK+20}px">{W("PARA AVALIAR A ANTECIPAÇÃO", "kq")}</div>
     <div class="c" id="k-cal" style="top:{292+fsK+82}px;font:italic 700 96px 'PlayfairV';color:{GOLD};text-shadow:0 6px 26px rgba(0,0,0,.6)">com calma</div>""",
- cjs + f"""    tl.set("#k-w",{{opacity:0}},0);
-    tl.fromTo("#k-w",{{opacity:0}},{{opacity:1,duration:.25}},0.1);
-    tl.to("#k-w",{{y:{292+60},x:540,scaleX:1,opacity:0,duration:.45,ease:"expo.in"}},{cL[-1][0]-a+0.03:.3f});
-{rise('.kh', cL[-1][0]-a+0.35)}    tl.set(".kq",{{opacity:0}},0);
+ f"""{rise('.kh', L(t_conf)-0.25)}    tl.set(".kq",{{opacity:0}},0);
 {words_in('kq', 4, [L(t_par2), L(t_par2)+0.25, L(t_ant2)-0.08, L(t_ant2)+0.05])}    tl.fromTo("#k-cal",{{opacity:0,scale:.8,filter:"blur(10px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.7,ease:"expo.out"}},{L(t_cal)-0.25:.3f});
 {out_('#root .w, #k-cal', d-0.3)}""")
 
@@ -395,14 +360,13 @@ a, d = add("resp", 43.0, 45.6)
 L = lambda t: t - a
 t_resp, t_exp = wt("Responde"), wt("explico")
 trB = track(43.05, 44.45, "R", 8, maxjump=320)
-scene("resp", f"""    <div id="r-b" class="ab"><div style="position:absolute;left:-210px;top:-150px;width:420px;height:120px;border-radius:30px 30px 30px 8px;background:{CREAM};box-shadow:0 18px 50px rgba(0,0,0,.5);display:flex;align-items:center;gap:16px;padding:0 28px;">
+scene("resp", f"""    <div id="r-b" class="ab" style="left:330px;top:1150px"><div style="position:relative;width:420px;height:120px;border-radius:30px 30px 30px 8px;background:{CREAM};box-shadow:0 18px 50px rgba(0,0,0,.5);display:flex;align-items:center;gap:16px;padding:0 28px;">
       <svg width="50" height="50" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/><circle class="dt" cx="8.5" cy="10.5" r="1.4" fill="{GOLD}"/><circle class="dt" cx="12" cy="10.5" r="1.4" fill="{GOLD}"/><circle class="dt" cx="15.5" cy="10.5" r="1.4" fill="{GOLD}"/></svg>
       <span style="font:900 40px 'Inter';letter-spacing:.03em;color:{INK};white-space:nowrap">RESPONDE AQUI</span></div></div>
     <div class="c q" style="top:300px">{W("EU TE EXPLICO", "r1")}</div>
     <div class="c H" style="top:366px;font-size:{fit('O PRÓXIMO PASSO', 940, 110)}px">{W("O *PRÓXIMO* *PASSO*", "r2", True)}</div>""",
- js_track("#r-b", trB, a, dy=-20, clampy=(1180, 1600), clampx=(260, 820)) +
  f"""    tl.set("#r-b",{{opacity:0}},0);
-    tl.fromTo("#r-b",{{opacity:0,scale:.3,transformOrigin:"0% 100%"}},{{opacity:1,scale:1,duration:.45,ease:"back.out(2)"}},{max(0.05, L(t_resp)):.3f});
+    tl.fromTo("#r-b",{{opacity:0,scale:.3,transformOrigin:"50% 100%"}},{{opacity:1,scale:1,duration:.45,ease:"back.out(2)"}},{max(0.05, L(t_resp)):.3f});
     tl.fromTo(".dt",{{opacity:.2}},{{opacity:1,duration:.2,stagger:.1,yoyo:true,repeat:7,ease:"none"}},{max(0.05, L(t_resp))+0.4:.3f});
     tl.set(".r1",{{opacity:0}},0);
 {words_in('r1', 3, [L(t_exp)-0.35, L(t_exp)-0.2, L(t_exp)])}{rise('.r2', L(t_exp)+0.25)}{out_('#root .w, #r-b', d-0.25)}""")

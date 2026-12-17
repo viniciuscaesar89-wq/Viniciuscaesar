@@ -1,0 +1,50 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
+.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
+.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="quadro" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="glass" id="q-card" style="left:70px;top:282px;width:940px;height:428px;">
+      <div style="position:absolute;left:44px;top:34px;font-family:'MontserratV';font-weight:900;font-size:50px;letter-spacing:-.01em;color:#2A2216;white-space:nowrap">QUADRO ECONÔMICO</div>
+      <div id="q-bem" style="position:absolute;right:34px;top:36px"><span class="chip" style="font-size:28px;padding:8px 18px;background:#2A2216;color:#F5B700">BEM CLARO</span></div>
+      <div style="position:absolute;left:44px;right:44px;top:122px;height:2px;background:linear-gradient(90deg,#F5B700,transparent)"></div>
+    </div>
+    <div id="q-rows" class="ab" style="left:0;top:0"><div class="row ab" id="qr0" style="left:110px;top:438px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">VALOR DO CRÉDITO</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr1" style="left:110px;top:498px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">DESÁGIO</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr2" style="left:110px;top:558px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">CUSTOS</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr3" style="left:96px;top:622px;width:888px;height:66px;border-radius:14px;background:linear-gradient(90deg,#F5B700,#FFD45A);display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2A2216"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 34px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">VOCÊ RECEBE LÍQUIDO</span></div>
+      <div style="width:190px;height:14px;border-radius:7px;background:rgba(42,34,22,.85)"></div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-card",{opacity:0,rotationX:-80,transformOrigin:"50% 0%",transformPerspective:1200},{opacity:1,rotationX:0,duration:.8,ease:"expo.out"},0.850);
+    tl.fromTo("#q-bem",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},1.983);
+    gsap.set(".row",{opacity:0});
+    tl.fromTo("#qr0",{opacity:0,x:-50,scale:.96},{opacity:1,x:0,scale:1,duration:.4,ease:"expo.out"},3.090);
+    tl.fromTo("#qr1",{opacity:0,x:-50,scale:.96},{opacity:1,x:0,scale:1,duration:.4,ease:"expo.out"},4.460);
+    tl.fromTo("#qr2",{opacity:0,x:-50,scale:.96},{opacity:1,x:0,scale:1,duration:.4,ease:"expo.out"},5.450);
+    tl.fromTo("#qr3",{opacity:0,x:-50,scale:.96},{opacity:1,x:0,scale:1,duration:.4,ease:"expo.out"},6.579);
+    tl.fromTo("#qr3",{boxShadow:"0 0 0 rgba(245,183,0,0)"},{boxShadow:"0 0 46px rgba(245,183,0,.85)",duration:.25,yoyo:true,repeat:3},6.929);
+    tl.to("#q-card,#q-rows",{y:-60,opacity:0,filter:"blur(10px)",duration:.28,ease:"power3.in"},7.400);
+    window.__timelines["quadro"] = tl;
+  </script>
+</template>
