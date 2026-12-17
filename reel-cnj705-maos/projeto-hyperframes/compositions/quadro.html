@@ -1,0 +1,75 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
+.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
+.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="quadro" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="q-ret" class="ab"><svg width="120" height="120" viewBox="0 0 120 120" style="position:absolute;left:-60px;top:-60px;overflow:visible">
+      <circle cx="60" cy="60" r="34" fill="none" stroke="#F5B700" stroke-width="4"/><circle cx="60" cy="60" r="6" fill="#F5B700"/>
+      <path d="M60 8v18M60 94v18M8 60h18M94 60h18" stroke="#F5B700" stroke-width="4" stroke-linecap="round"/></svg>
+      <div class="mono" style="position:absolute;left:52px;top:-74px">● MÃO · RASTREADA</div></div>
+    <div class="glass" id="q-card" style="left:70px;top:282px;width:940px;height:428px;">
+      <div style="position:absolute;left:44px;top:34px;font-family:'MontserratV';font-weight:900;font-size:50px;letter-spacing:-.01em;color:#2A2216;white-space:nowrap">QUADRO ECONÔMICO</div>
+      <div id="q-bem" style="position:absolute;right:34px;top:36px"><span class="chip" style="font-size:28px;padding:8px 18px;background:#2A2216;color:#F5B700">BEM CLARO</span></div>
+      <div style="position:absolute;left:44px;right:44px;top:122px;height:2px;background:linear-gradient(90deg,#F5B700,transparent)"></div>
+    </div>
+    <div id="q-rows" class="ab" style="left:0;top:0"><div class="row ab" id="qr0" style="left:110px;top:438px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">VALOR DO CRÉDITO</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr1" style="left:110px;top:498px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">DESÁGIO</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr2" style="left:110px;top:558px;width:860px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#C88F00"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 31px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">CUSTOS</span></div>
+      <div style="width:150px;height:14px;border-radius:7px;background:rgba(42,34,22,.18)"></div></div><div class="row ab" id="qr3" style="left:96px;top:622px;width:888px;height:66px;border-radius:14px;background:linear-gradient(90deg,#F5B700,#FFD45A);display:flex;align-items:center;justify-content:space-between;padding:0 22px;">
+      <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2A2216"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font:900 34px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">VOCÊ RECEBE LÍQUIDO</span></div>
+      <div style="width:190px;height:14px;border-radius:7px;background:rgba(42,34,22,.85)"></div></div></div>
+    <div class="fly ab" id="qf0"><span class="chip" style="font-size:30px;padding:10px 22px">VALOR DO CRÉDITO</span></div><div class="fly ab" id="qf1"><span class="chip" style="font-size:30px;padding:10px 22px">DESÁGIO</span></div><div class="fly ab" id="qf2"><span class="chip" style="font-size:30px;padding:10px 22px">CUSTOS</span></div><div class="fly ab" id="qf3"><span class="chip" style="font-size:30px;padding:10px 22px">VOCÊ RECEBE LÍQUIDO</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    [[0.100,170,1672],[0.133,173,1668],[0.167,178,1660],[0.200,188,1646],[0.233,206,1620],[0.267,226,1588],[0.300,255,1563],[0.333,285,1541],[0.367,309,1520],[0.400,331,1503],[0.433,350,1489],[0.467,366,1478],[0.500,378,1470],[0.533,388,1466],[0.567,394,1465],[0.600,397,1469],[0.633,400,1481],[0.667,402,1502],[0.700,403,1530],[0.733,402,1567],[0.767,400,1610],[0.800,399,1657],[0.833,398,1702],[0.867,398,1738],[0.900,400,1766],[0.933,401,1786],[0.967,399,1801],[1.000,398,1810],[1.033,396,1816],[1.067,396,1820],[1.100,396,1820],[1.133,397,1820],[1.167,393,1820],[1.200,394,1817],[1.233,416,1789],[1.267,427,1756],[1.300,435,1725],[1.333,442,1691],[1.367,449,1660],[1.400,454,1629],[1.433,460,1600],[1.467,465,1575],[1.500,470,1554],[1.533,474,1534],[1.567,478,1517],[1.600,482,1502],[1.633,486,1490],[1.667,489,1482],[1.700,493,1476],[1.733,495,1472],[1.767,498,1470],[1.800,502,1467],[1.833,504,1464],[1.867,508,1458],[1.900,513,1453],[1.933,521,1447],[1.967,530,1442],[2.000,541,1438],[2.033,553,1435],[2.067,565,1434],[2.100,578,1437],[2.133,591,1444],[2.167,606,1456],[2.200,622,1476],[2.233,638,1506],[2.267,656,1546],[2.300,674,1595],[2.333,688,1648],[2.367,698,1695],[2.400,704,1734],[2.433,704,1761],[2.467,698,1778],[2.500,685,1788],[2.533,669,1794],[2.567,648,1796],[2.600,627,1797],[2.633,606,1798],[2.667,591,1799],[2.700,585,1804],[2.733,567,1808],[2.767,541,1810],[2.800,511,1809],[2.833,474,1806],[2.867,432,1801],[2.900,386,1797],[2.933,336,1796],[2.967,285,1793],[3.000,230,1794],[3.033,199,1794],[3.067,182,1794],[3.100,173,1794],[3.133,168,1794],[3.167,165,1794],[3.200,164,1794],[3.233,163,1794],[3.267,163,1794],[3.300,162,1794],[3.333,162,1794],[3.367,162,1794],[3.400,162,1794],[3.433,162,1794],[3.467,162,1794],[3.500,162,1794],[3.533,162,1794],[3.567,162,1794],[3.600,162,1794],[3.633,162,1794],[3.667,162,1794],[3.700,162,1794],[3.733,162,1794],[3.767,162,1794],[3.800,162,1794],[3.833,162,1794],[3.867,162,1794],[3.900,162,1794],[3.933,162,1794],[3.967,162,1794],[4.000,162,1794],[4.033,162,1794],[4.067,162,1794],[4.100,162,1794],[4.133,162,1794],[4.167,162,1794],[4.200,162,1794],[4.233,162,1794],[4.267,162,1794],[4.300,162,1794],[4.333,162,1794],[4.367,162,1794],[4.400,162,1794],[4.433,162,1794],[4.467,162,1794],[4.500,162,1794],[4.533,162,1794],[4.567,162,1794],[4.600,162,1794],[4.633,162,1794],[4.667,162,1794],[4.700,162,1794],[4.733,162,1794],[4.767,162,1794],[4.800,162,1794],[4.833,162,1794],[4.867,162,1794],[4.900,162,1794],[4.933,162,1794],[4.967,162,1794],[5.000,162,1794],[5.033,162,1794],[5.067,162,1794],[5.100,162,1794],[5.133,162,1794],[5.167,162,1794],[5.200,162,1793],[5.233,162,1793],[5.267,162,1792],[5.300,162,1790],[5.333,162,1788],[5.367,162,1783],[5.400,162,1774],[5.433,161,1757],[5.467,161,1727],[5.500,160,1672],[5.533,160,1656],[5.567,165,1650],[5.600,170,1645],[5.633,178,1636],[5.667,189,1620],[5.700,205,1599],[5.733,226,1573],[5.767,254,1544],[5.800,286,1516],[5.833,322,1490],[5.867,360,1466],[5.900,397,1447],[5.933,434,1436],[5.967,470,1438],[6.000,500,1456],[6.033,527,1491],[6.067,550,1533],[6.100,569,1571],[6.133,588,1596],[6.167,607,1608],[6.200,629,1608],[6.233,652,1598],[6.267,677,1584],[6.300,705,1570],[6.333,737,1565],[6.367,771,1574],[6.400,801,1594],[6.433,825,1616],[6.467,842,1633],[6.500,846,1643],[6.533,839,1651],[6.567,822,1659],[6.600,800,1671],[6.633,775,1681],[6.667,752,1690],[6.700,730,1696],[6.733,710,1698],[6.767,693,1689],[6.800,676,1666],[6.833,664,1638],[6.867,655,1612],[6.900,650,1599],[6.933,649,1602],[6.967,650,1626],[7.000,650,1648],[7.033,643,1660],[7.067,632,1663],[7.100,619,1661],[7.133,607,1660],[7.167,600,1668],[7.200,598,1685],[7.233,599,1710],[7.267,597,1736],[7.300,594,1763],[7.333,590,1784],[7.367,586,1799],[7.400,579,1803],[7.433,571,1796],[7.467,560,1780],[7.500,546,1758],[7.533,530,1735],[7.567,519,1714],[7.600,511,1701]].forEach(p=>tl.set("#q-ret",{x:p[1],y:p[2]},p[0]));
+    gsap.set("#q-ret",{opacity:0});
+    tl.fromTo("#q-ret",{opacity:0,scale:2},{opacity:1,scale:1,duration:.35,ease:"expo.out"},0.15);
+    tl.to("#q-ret",{opacity:0,duration:.3},2.940);
+    tl.fromTo("#q-card",{opacity:0,rotationX:-80,transformOrigin:"50% 0%",transformPerspective:1200},{opacity:1,rotationX:0,duration:.8,ease:"expo.out"},0.850);
+    tl.fromTo("#q-bem",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},1.983);
+    gsap.set(".row",{opacity:0});
+    gsap.set("#qf0",{xPercent:-50,yPercent:-50,x:200,y:1520,opacity:0,scale:.4});
+    tl.to("#qf0",{opacity:1,scale:1,duration:.22,ease:"back.out(2)"},3.090);
+    tl.to("#qf0",{x:540,y:468,scale:.8,duration:.45,ease:"expo.inOut"},3.290);
+    tl.to("#qf0",{opacity:0,duration:.1},3.720);
+    tl.fromTo("#qr0",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,ease:"expo.out"},3.690);
+    gsap.set("#qf1",{xPercent:-50,yPercent:-50,x:925,y:1282,opacity:0,scale:.4});
+    tl.to("#qf1",{opacity:1,scale:1,duration:.22,ease:"back.out(2)"},4.460);
+    tl.to("#qf1",{x:540,y:528,scale:.8,duration:.45,ease:"expo.inOut"},4.660);
+    tl.to("#qf1",{opacity:0,duration:.1},5.090);
+    tl.fromTo("#qr1",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,ease:"expo.out"},5.060);
+    gsap.set("#qf2",{xPercent:-50,yPercent:-50,x:200,y:1520,opacity:0,scale:.4});
+    tl.to("#qf2",{opacity:1,scale:1,duration:.22,ease:"back.out(2)"},5.450);
+    tl.to("#qf2",{x:540,y:588,scale:.8,duration:.45,ease:"expo.inOut"},5.650);
+    tl.to("#qf2",{opacity:0,duration:.1},6.080);
+    tl.fromTo("#qr2",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,ease:"expo.out"},6.050);
+    gsap.set("#qf3",{xPercent:-50,yPercent:-50,x:500,y:1396,opacity:0,scale:.4});
+    tl.to("#qf3",{opacity:1,scale:1,duration:.22,ease:"back.out(2)"},5.947);
+    tl.to("#qf3",{x:540,y:652,scale:.8,duration:.45,ease:"expo.inOut"},6.147);
+    tl.to("#qf3",{opacity:0,duration:.1},6.577);
+    tl.fromTo("#qr3",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,ease:"expo.out"},6.547);
+    tl.fromTo("#qr3",{boxShadow:"0 0 0 rgba(245,183,0,0)"},{boxShadow:"0 0 46px rgba(245,183,0,.85)",duration:.25,yoyo:true,repeat:3},6.697);
+    tl.to("#q-card,#q-rows",{y:-60,opacity:0,filter:"blur(10px)",duration:.28,ease:"power3.in"},7.400);
+    window.__timelines["quadro"] = tl;
+  </script>
+</template>

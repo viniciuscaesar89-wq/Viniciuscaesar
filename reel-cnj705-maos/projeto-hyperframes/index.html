@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait" data-composition-variables='[{"id":"instagram","type":"string","label":"Instagram","default":"@viniciuscaesar_"},{"id":"whatsapp","type":"string","label":"WhatsApp","default":"(82) 99129-4358"}]'>
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      *{margin:0;padding:0;box-sizing:border-box;}
+      html,body{width:1080px;height:1920px;overflow:hidden;background:#000;}
+      #root{position:relative;width:100%;height:100%;overflow:hidden;}
+      #footage{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;}
+      #flash{position:absolute;inset:0;background:#FFF6E2;opacity:0;}
+      #leak{position:absolute;left:-900px;top:-200px;width:900px;height:2400px;background:linear-gradient(90deg,transparent,rgba(255,196,60,.55),rgba(255,240,200,.7),rgba(255,196,60,.55),transparent);transform-origin:50% 50%;}
+      #dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 34%,rgba(0,0,0,0) 72%,rgba(0,0,0,.35) 100%);}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50.5" data-width="1080" data-height="1920">
+      <video id="footage" class="clip" src="assets/base.mp4" data-start="0" data-duration="50.5" data-track-index="0" muted playsinline></video>
+      <div id="dim" data-layout-ignore style="z-index:1"></div>
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="3.95" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="vigor" data-composition-id="vigor" data-composition-src="compositions/vigor.html" data-start="3.95" data-duration="6.85" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="quadro" data-composition-id="quadro" data-composition-src="compositions/quadro.html" data-start="10.8" data-duration="7.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="assinar" data-composition-id="assinar" data-composition-src="compositions/assinar.html" data-start="18.5" data-duration="1.8" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="check" data-composition-id="check" data-composition-src="compositions/check.html" data-start="20.3" data-duration="7.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="fila" data-composition-id="fila" data-composition-src="compositions/fila.html" data-start="28.0" data-duration="4.25" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="conf" data-composition-id="conf" data-composition-src="compositions/conf.html" data-start="32.25" data-duration="4.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="comp" data-composition-id="comp" data-composition-src="compositions/comp.html" data-start="36.45" data-duration="3.55" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="perg" data-composition-id="perg" data-composition-src="compositions/perg.html" data-start="40.0" data-duration="3.0" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="resp" data-composition-id="resp" data-composition-src="compositions/resp.html" data-start="43.0" data-duration="2.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="final" data-composition-id="final" data-composition-src="compositions/final.html" data-start="45.6" data-duration="4.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="45.6" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:4"></div>
+      <div id="leak" data-layout-ignore style="z-index:8"></div>
+      <div id="flash" data-layout-ignore style="z-index:9"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#flash",{opacity:.85},3.920);
+      tl.to("#flash",{opacity:0,duration:.22,ease:"power2.out"},3.940);
+      tl.set("#flash",{opacity:.85},18.420);
+      tl.to("#flash",{opacity:0,duration:.22,ease:"power2.out"},18.440);
+      tl.set("#flash",{opacity:.85},39.900);
+      tl.to("#flash",{opacity:0,duration:.22,ease:"power2.out"},39.920);
+      tl.set("#leak",{x:0,rotation:14},0);
+      tl.fromTo("#leak",{x:0},{x:2900,duration:.7,ease:"power2.inOut",immediateRender:false},10.62);
+      tl.fromTo("#leak",{x:0},{x:2900,duration:.75,ease:"power2.inOut",immediateRender:false},31.95);
+      tl.fromTo("#leak",{x:0},{x:2900,duration:.7,ease:"power2.inOut",immediateRender:false},36.22);
+      tl.set("#dim",{opacity:1},0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

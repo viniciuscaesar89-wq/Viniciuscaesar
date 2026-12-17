@@ -1,0 +1,66 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
+.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
+.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="conf" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="k-w" class="ab"><div class="H acc" style="position:absolute;left:-380px;top:-60px;font-size:120px;filter:drop-shadow(0 6px 22px rgba(245,183,0,.5))">CONFIANÇA</div></div>
+    <div class="c H" id="k-h" style="top:292px;font-size:103px"><span class="m"><span class="w kh kh-0"><span class="">MAIS</span></span></span> <span class="m"><span class="w kh kh-1"><span class="acc">CONFIANÇA</span></span></span></div>
+    <div class="c q" style="top:415px"><span class="w kq kq-0"><span class="">PARA</span></span> <span class="w kq kq-1"><span class="">AVALIAR</span></span> <span class="w kq kq-2"><span class="">A</span></span> <span class="w kq kq-3"><span class="">ANTECIPAÇÃO</span></span></div>
+    <div class="c" id="k-cal" style="top:477px;font:italic 700 96px 'PlayfairV';color:#F5B700;text-shadow:0 6px 26px rgba(0,0,0,.6)">com calma</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#k-w",{x:440,y:1286,scaleX:0.919},0.017);
+    tl.set("#k-w",{x:445,y:1277,scaleX:0.902},0.050);
+    tl.set("#k-w",{x:448,y:1276,scaleX:0.892},0.083);
+    tl.set("#k-w",{x:451,y:1282,scaleX:0.884},0.117);
+    tl.set("#k-w",{x:455,y:1295,scaleX:0.879},0.150);
+    tl.set("#k-w",{x:457,y:1315,scaleX:0.876},0.183);
+    tl.set("#k-w",{x:460,y:1343,scaleX:0.875},0.217);
+    tl.set("#k-w",{x:461,y:1378,scaleX:0.877},0.250);
+    tl.set("#k-w",{x:463,y:1418,scaleX:0.882},0.283);
+    tl.set("#k-w",{x:466,y:1456,scaleX:0.892},0.317);
+    tl.set("#k-w",{x:468,y:1480,scaleX:0.901},0.350);
+    tl.set("#k-w",{x:470,y:1491,scaleX:0.906},0.383);
+    tl.set("#k-w",{x:470,y:1488,scaleX:0.904},0.417);
+    tl.set("#k-w",{x:470,y:1478,scaleX:0.902},0.450);
+    tl.set("#k-w",{x:467,y:1465,scaleX:0.893},0.483);
+    tl.set("#k-w",{x:464,y:1453,scaleX:0.884},0.517);
+    tl.set("#k-w",{x:460,y:1445,scaleX:0.875},0.550);
+    tl.set("#k-w",{x:456,y:1443,scaleX:0.867},0.583);
+    tl.set("#k-w",{x:453,y:1450,scaleX:0.862},0.617);
+    tl.set("#k-w",{x:451,y:1464,scaleX:0.860},0.650);
+    tl.set("#k-w",{x:450,y:1484,scaleX:0.860},0.683);
+    tl.set("#k-w",{x:449,y:1505,scaleX:0.861},0.717);
+    tl.set("#k-w",{x:450,y:1523,scaleX:0.862},0.750);
+    tl.set("#k-w",{x:451,y:1535,scaleX:0.859},0.783);
+    tl.set("#k-w",{x:451,y:1542,scaleX:0.855},0.817);
+    tl.set("#k-w",{x:451,y:1546,scaleX:0.851},0.850);
+    tl.set("#k-w",{x:452,y:1548,scaleX:0.846},0.883);
+    gsap.set("#k-w",{opacity:0});
+    tl.fromTo("#k-w",{opacity:0},{opacity:1,duration:.25},0.1);
+    tl.to("#k-w",{y:352,x:540,scaleX:1,opacity:0,duration:.45,ease:"expo.in"},0.913);
+    tl.fromTo(".kh",{yPercent:112},{yPercent:0,duration:0.6,ease:"expo.out",stagger:0.06},1.233);
+    gsap.set(".kq",{opacity:0});
+    tl.fromTo(".kq-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.450);
+    tl.fromTo(".kq-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.700);
+    tl.fromTo(".kq-2",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},2.649);
+    tl.fromTo(".kq-3",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},2.779);
+    tl.fromTo("#k-cal",{opacity:0,scale:.8,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.7,ease:"expo.out"},3.516);
+    tl.to("#root .w, #k-cal",{opacity:0,filter:"blur(10px)",duration:0.25,ease:"power2.in"},3.900);
+
+    window.__timelines["conf"] = tl;
+  </script>
+</template>

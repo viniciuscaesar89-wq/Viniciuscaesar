@@ -1,0 +1,40 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
+.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
+.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="c q" style="top:286px;font-size:50px"><span class="w h1 h1-0"><span class="">ANTECIPAR</span></span> <span class="w h1 h1-1"><span class="">PRECATÓRIO</span></span></div>
+    <div class="c q" style="top:352px;font-size:50px"><span class="w h2 h2-0"><span class="">FICOU</span></span> <span class="w h2 h2-1"><span class="">MAIS</span></span></div>
+    <div class="c H" style="top:518px;font-size:212px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.55))"><span class="m"><span class="w hb hb-0"><span class="acc">SEGURO</span></span></span></div>
+    <div class="c H" id="hgl" style="top:518px;font-size:212px;color:transparent;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.85) 50%,transparent 60%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;">SEGURO</div>
+    <div class="c" style="top:1150px"><span class="chip" id="hchip">A PARTIR DE HOJE</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set(".h1,.h2",{opacity:0});
+    tl.fromTo(".h1-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},0.170);
+    tl.fromTo(".h1-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},0.862);
+    tl.fromTo(".h2-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.454);
+    tl.fromTo(".h2-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.774);
+    tl.fromTo(".hb",{yPercent:112},{yPercent:0,duration:.75,ease:"expo.out"},0.0);
+    tl.fromTo(".hb",{scale:1},{scale:1.06,duration:.18,yoyo:true,repeat:1,ease:"power2.out"},1.957);
+    tl.fromTo("#hgl",{backgroundPosition:"100% 0"},{backgroundPosition:"0% 0",duration:.9,ease:"power2.inOut"},1.857);
+    tl.fromTo("#hchip",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},2.447);
+    tl.to(".hb",{yPercent:112,duration:.4,ease:"power3.in"},3.500);
+    tl.to(".h1,.h2,#hchip,#hgl",{opacity:0,filter:"blur(10px)",duration:0.25,ease:"power2.in"},3.650);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

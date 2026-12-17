@@ -1,0 +1,37 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
+.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
+.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
+.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
+.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="fila" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="bT" class="ab" style="left:0;top:0;width:1080px;height:150px;background:#000"></div>
+    <div id="bB" class="ab" style="left:0;top:1770px;width:1080px;height:150px;background:#000"></div>
+    <div class="c" id="f1" style="top:300px;font:italic 400 52px 'PlayfairV';color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7)">Para quem ganhou na Justiça</div>
+    <div class="c" id="f2" style="top:370px;font:italic 400 52px 'PlayfairV';color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7)">e está cansado de esperar</div>
+    <div class="c" id="f3" style="top:440px;font:italic 700 118px 'PlayfairV';color:#FFFFFF;text-shadow:0 6px 28px rgba(0,0,0,.75)">anos na fila.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#bT",{y:-150},{y:0,duration:.6,ease:"expo.out"},0);
+    tl.fromTo("#bB",{y:150},{y:0,duration:.6,ease:"expo.out"},0);
+    tl.fromTo("#f1",{opacity:0,scale:1.08,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:1.0,ease:"power2.out"},0.170);
+    tl.fromTo("#f2",{opacity:0,scale:1.08,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:1.0,ease:"power2.out"},2.009);
+    tl.fromTo("#f3",{opacity:0,y:30,filter:"blur(14px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.1,ease:"power2.out"},2.951);
+    tl.to("#bT",{y:-150,duration:.35,ease:"power3.in"},3.900);
+    tl.to("#bB",{y:150,duration:.35,ease:"power3.in"},3.900);
+    tl.to("#f1,#f2,#f3",{opacity:0,filter:"blur(10px)",duration:0.22,ease:"power2.in"},4.000);
+
+    window.__timelines["fila"] = tl;
+  </script>
+</template>
