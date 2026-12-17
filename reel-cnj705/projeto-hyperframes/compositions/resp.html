@@ -2,36 +2,35 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="resp" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="r-b" class="ab" style="left:330px;top:1150px"><div style="position:relative;width:420px;height:120px;border-radius:30px 30px 30px 8px;background:#F7F0E3;box-shadow:0 18px 50px rgba(0,0,0,.5);display:flex;align-items:center;gap:16px;padding:0 28px;">
-      <svg width="50" height="50" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="#2A2216" stroke-width="2.4" stroke-linejoin="round"/><circle class="dt" cx="8.5" cy="10.5" r="1.4" fill="#F5B700"/><circle class="dt" cx="12" cy="10.5" r="1.4" fill="#F5B700"/><circle class="dt" cx="15.5" cy="10.5" r="1.4" fill="#F5B700"/></svg>
-      <span style="font:900 40px 'Inter';letter-spacing:.03em;color:#2A2216;white-space:nowrap">RESPONDE AQUI</span></div></div>
-    <div class="c q" style="top:300px"><span class="w r1 r1-0"><span class="">EU</span></span> <span class="w r1 r1-1"><span class="">TE</span></span> <span class="w r1 r1-2"><span class="">EXPLICO</span></span></div>
-    <div class="c H" style="top:366px;font-size:93px"><span class="m"><span class="w r2 r2-0"><span class="">O</span></span></span> <span class="m"><span class="w r2 r2-1"><span class="acc">PRÓXIMO</span></span></span> <span class="m"><span class="w r2 r2-2"><span class="acc">PASSO</span></span></span></div>
+    <div class="c lab" style="top:300px"><span class="w r1 r1-0"><span class="">EU</span></span> <span class="w r1 r1-1"><span class="">TE</span></span> <span class="w r1 r1-2"><span class="">EXPLICO</span></span></div>
+    <div class="c H" style="top:356px;font-size:90px"><span class="m"><span class="w r2 r2-0"><span class="">O</span></span></span> <span class="m"><span class="w r2 r2-1"><span class="acc">PRÓXIMO</span></span></span> <span class="m"><span class="w r2 r2-2"><span class="acc">PASSO</span></span></span></div>
+    <div class="c" style="top:1285px"><span class="pill" id="r-b"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="#E9B949" stroke-width="1.8" stroke-linejoin="round"/></svg>RESPONDE AQUI</span></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     gsap.set("#r-b",{opacity:0});
-    tl.fromTo("#r-b",{opacity:0,scale:.3,transformOrigin:"50% 100%"},{opacity:1,scale:1,duration:.45,ease:"back.out(2)"},0.050);
-    tl.fromTo(".dt",{opacity:.2},{opacity:1,duration:.2,stagger:.1,yoyo:true,repeat:7,ease:"none"},0.450);
+    tl.fromTo("#r-b",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.7,ease:"power3.out"},0.050);
     gsap.set(".r1",{opacity:0});
-    tl.fromTo(".r1-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},0.885);
-    tl.fromTo(".r1-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.035);
-    tl.fromTo(".r1-2",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.235);
-    tl.fromTo(".r2",{yPercent:112},{yPercent:0,duration:0.6,ease:"expo.out",stagger:0.06},1.485);
-    tl.to("#root .w, #r-b",{opacity:0,filter:"blur(10px)",duration:0.25,ease:"power2.in"},2.350);
+    tl.fromTo(".r1-0",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.885);
+    tl.fromTo(".r1-1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.035);
+    tl.fromTo(".r1-2",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.235);
+    tl.fromTo(".r2",{yPercent:105},{yPercent:0,duration:0.8,ease:"expo.out",stagger:0.06},1.435);
+    tl.to("#root .w, #r-b",{opacity:0,y:-10,duration:0.25,ease:"power2.in"},2.300);
 
     window.__timelines["resp"] = tl;
   </script>

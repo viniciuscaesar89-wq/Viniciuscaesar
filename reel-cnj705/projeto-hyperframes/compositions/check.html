@@ -2,45 +2,43 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="check" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div class="glass" id="c-card" style="left:70px;top:282px;width:940px;height:368px;">
-      <div style="position:absolute;left:44px;top:30px;display:flex;align-items:center;gap:16px"><span class="chip" style="font-size:28px;padding:8px 18px">705/2026</span><span style="font:900 40px 'Inter';letter-spacing:.04em;color:#2A2216">TAMBÉM TEM</span></div>
+    <div class="panel" id="c-card" style="left:70px;top:282px;width:940px;height:380px;">
+      <div class="lab" style="position:absolute;left:46px;top:42px;font-size:30px;color:#E9B949">TAMBÉM TEM</div>
+      <div class="lab" style="position:absolute;right:46px;top:42px;font-size:28px;color:rgba(244,237,224,.6)">RES. 705/2026</div>
+      <div class="hair ab" id="c-hair" style="left:46px;top:100px;width:848px"></div>
+      <div class="itm ab" id="ci0" style="left:46px;top:124px;width:848px;height:76px;display:flex;align-items:center;gap:22px;border-bottom:1px solid rgba(244,237,224,.12)">
+      <svg width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.6" fill="none" stroke="#E9B949" stroke-width="1.4" opacity=".55"/><path class="ckp" id="ckp10" d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#E9B949" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"/></svg><span style="font:500 35px 'Inter';letter-spacing:.005em;color:#F4EDE0;white-space:nowrap">Conferência do tabelião</span></div><div class="itm ab" id="ci1" style="left:46px;top:200px;width:848px;height:76px;display:flex;align-items:center;gap:22px;border-bottom:1px solid rgba(244,237,224,.12)">
+      <svg width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.6" fill="none" stroke="#E9B949" stroke-width="1.4" opacity=".55"/><path class="ckp" id="ckp11" d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#E9B949" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"/></svg><span style="font:500 35px 'Inter';letter-spacing:.005em;color:#F4EDE0;white-space:nowrap">Verificação de acordo direto vigente</span></div><div class="itm ab" id="ci2" style="left:46px;top:276px;width:848px;height:76px;display:flex;align-items:center;gap:22px;border-bottom:none">
+      <svg width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.6" fill="none" stroke="#E9B949" stroke-width="1.4" opacity=".55"/><path class="ckp" id="ckp12" d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#E9B949" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"/></svg><span style="font:500 35px 'Inter';letter-spacing:.005em;color:#F4EDE0;white-space:nowrap">Pagamento na conta do titular</span></div>
     </div>
-    <div class="ab"><div class="it ab" id="ci0" style="left:112px;top:400px;width:856px;height:62px;display:flex;align-items:center;gap:18px">
-      <div style="position:relative;width:46px;height:46px;flex:none"><div style="position:absolute;inset:0;border-radius:12px;border:3px solid #C88F00"></div>
-      <svg class="ck" id="ck0" width="46" height="46" viewBox="0 0 24 24" style="position:absolute;inset:0"><rect x="1" y="1" width="22" height="22" rx="6" fill="#C88F00"/><path d="M6 12.5l4 4 8-8.5" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <span style="font:900 32px 'Inter';letter-spacing:.02em;color:#2A2216;white-space:nowrap">CONFERÊNCIA DO TABELIÃO</span></div><div class="it ab" id="ci1" style="left:112px;top:478px;width:856px;height:62px;display:flex;align-items:center;gap:18px">
-      <div style="position:relative;width:46px;height:46px;flex:none"><div style="position:absolute;inset:0;border-radius:12px;border:3px solid #C88F00"></div>
-      <svg class="ck" id="ck1" width="46" height="46" viewBox="0 0 24 24" style="position:absolute;inset:0"><rect x="1" y="1" width="22" height="22" rx="6" fill="#C88F00"/><path d="M6 12.5l4 4 8-8.5" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <span style="font:900 29px 'Inter';letter-spacing:.02em;color:#2A2216;white-space:nowrap">VERIFICAÇÃO DE ACORDO DIRETO VIGENTE</span></div><div class="it ab" id="ci2" style="left:112px;top:556px;width:856px;height:62px;display:flex;align-items:center;gap:18px">
-      <div style="position:relative;width:46px;height:46px;flex:none"><div style="position:absolute;inset:0;border-radius:12px;border:3px solid #C88F00"></div>
-      <svg class="ck" id="ck2" width="46" height="46" viewBox="0 0 24 24" style="position:absolute;inset:0"><rect x="1" y="1" width="22" height="22" rx="6" fill="#C88F00"/><path d="M6 12.5l4 4 8-8.5" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <span style="font:900 32px 'Inter';letter-spacing:.02em;color:#2A2216;white-space:nowrap">PAGAMENTO NA CONTA DO TITULAR</span></div></div>
-
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#c-card",{opacity:0,scaleY:0,transformOrigin:"50% 0%"},{opacity:1,scaleY:1,duration:.55,ease:"expo.out"},0.05);
-    gsap.set(".it,.ck",{opacity:0});
-    tl.fromTo("#ci0",{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:"expo.out"},0.597);
-    tl.fromTo("#ck0",{opacity:0,scale:2.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)"},1.792);
-    tl.fromTo("#ci1",{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:"expo.out"},2.130);
-    tl.fromTo("#ck1",{opacity:0,scale:2.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)"},4.813);
-    tl.fromTo("#ci2",{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:"expo.out"},5.269);
-    tl.fromTo("#ck2",{opacity:0,scale:2.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)"},7.361);
-    tl.to("#c-card,.it",{opacity:0,y:-40,filter:"blur(8px)",duration:.3,ease:"power3.in"},7.380);
+    tl.fromTo("#c-card",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.05);
+    tl.fromTo("#c-hair",{scaleX:0},{scaleX:1,duration:0.8,ease:"power3.inOut"},0.300);
+    gsap.set(".itm",{opacity:0});
+    tl.fromTo("#ci0",{opacity:0,y:14},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},0.567);
+    tl.fromTo("#ckp10",{strokeDashoffset:16},{strokeDashoffset:0,duration:0.5,ease:"power2.out"},1.742);
+    tl.fromTo("#ci1",{opacity:0,y:14},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},2.100);
+    tl.fromTo("#ckp11",{strokeDashoffset:16},{strokeDashoffset:0,duration:0.5,ease:"power2.out"},4.763);
+    tl.fromTo("#ci2",{opacity:0,y:14},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},5.239);
+    tl.fromTo("#ckp12",{strokeDashoffset:16},{strokeDashoffset:0,duration:0.5,ease:"power2.out"},7.311);
+    tl.to("#c-card",{opacity:0,y:-24,duration:.35,ease:"power2.in"},7.320);
     window.__timelines["check"] = tl;
   </script>
 </template>

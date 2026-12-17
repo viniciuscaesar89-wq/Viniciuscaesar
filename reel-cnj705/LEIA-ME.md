@@ -4,14 +4,16 @@ Arquivo final: `reel-cnj705.mp4` (1080x1920, 30 qps, 50,5 s, áudio em -14 LUFS)
 
 ## O que há neste vídeo
 * **Texto atrás de você** ("SEGURO", "705" e "PRECATÓRIO?"): a pessoa foi recortada quadro a quadro com o MediaPipe, e o texto passa por trás da cabeça.
-* Carimbo "EM VIGOR", números rolando até 705 e anéis de alcance nacional.
+* Visual sóbrio: painéis escuros translúcidos com filete dourado, rótulos espaçados, títulos em peso 800 e detalhes em serifa itálica; entradas suaves, sem tremores nem clarões brancos.
+* "ENTROU EM VIGOR", que recolhe para um selo discreto, números rolando até 705 e anéis finos de alcance nacional.
 * Quadro econômico com os itens entrando no tempo da fala.
 * Assinatura desenhada na tela.
 * Checklist do que a resolução traz.
 * Trecho em preto e branco com faixas de cinema e letra serifada.
 * "MAIS CONFIANÇA" e comparação de propostas (ilustrativa, sem valores).
 * Selo "RESPONDE AQUI" e transição circular para o cartão final, sem foto.
-* Som: voz tratada, efeitos sincronizados e trilha original sintetizada, baixa sob a voz.
+* Legendas mais baixas e mais estreitas, na altura do peito, afastadas do rosto.
+* Som: voz tratada, trilha original sintetizada baixa sob a voz e efeitos sonoros quase imperceptíveis (10% do volume anterior).
 
 ## Arquivos
 * `legendas.srt`: legenda da fala com os tempos do vídeo final.

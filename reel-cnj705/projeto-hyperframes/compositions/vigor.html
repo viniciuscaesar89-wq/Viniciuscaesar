@@ -2,46 +2,50 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="vigor" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div class="c q" id="v-ent" style="top:262px;font-size:38px;letter-spacing:.3em">ENTROU</div>
-    <div class="c" style="top:322px"><div id="v-st" style="display:inline-block;padding:14px 40px;border:6px solid #F5B700;border-radius:18px;color:#F5B700;font-family:'MontserratV';font-weight:900;font-size:110px;letter-spacing:.02em;line-height:1;box-shadow:inset 0 0 0 4px rgba(0,0,0,.25),0 0 40px rgba(245,183,0,.35);text-shadow:0 0 30px rgba(245,183,0,.4)">EM VIGOR</div></div>
-    <div class="c q" id="v-res" style="top:330px;font-size:44px"><span class="w vr vr-0"><span class="">RESOLUÇÃO</span></span> <span class="w vr vr-1"><span class="">CNJ</span></span> <span class="w vr vr-2"><span class="">Nº</span></span></div>
-    <div id="v-band" class="ab" style="left:0;top:250px;width:1080px;height:760px;overflow:hidden"><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:4px solid rgba(245,183,0,.85);border-radius:50%;"></div><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:4px solid rgba(245,183,0,.85);border-radius:50%;"></div><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:4px solid rgba(245,183,0,.85);border-radius:50%;"></div><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:4px solid rgba(245,183,0,.85);border-radius:50%;"></div></div>
-    <div class="c H" style="top:368px;font-size:400px;filter:drop-shadow(0 12px 34px rgba(0,0,0,.6))"><span class="m" style="height:400px;line-height:1"><span class="w r0" style="display:block"><div class=acc style=height:400px>0</div><div class=acc style=height:400px>1</div><div class=acc style=height:400px>2</div><div class=acc style=height:400px>3</div><div class=acc style=height:400px>4</div><div class=acc style=height:400px>5</div><div class=acc style=height:400px>6</div><div class=acc style=height:400px>7</div><div class=acc style=height:400px>8</div><div class=acc style=height:400px>9</div><div class=acc style=height:400px>7</div></span></span><span class="m" style="height:400px;line-height:1"><span class="w r1" style="display:block"><div class=acc style=height:400px>0</div><div class=acc style=height:400px>1</div><div class=acc style=height:400px>2</div><div class=acc style=height:400px>3</div><div class=acc style=height:400px>4</div><div class=acc style=height:400px>5</div><div class=acc style=height:400px>6</div><div class=acc style=height:400px>7</div><div class=acc style=height:400px>8</div><div class=acc style=height:400px>9</div><div class=acc style=height:400px>0</div></span></span><span class="m" style="height:400px;line-height:1"><span class="w r2" style="display:block"><div class=acc style=height:400px>0</div><div class=acc style=height:400px>1</div><div class=acc style=height:400px>2</div><div class=acc style=height:400px>3</div><div class=acc style=height:400px>4</div><div class=acc style=height:400px>5</div><div class=acc style=height:400px>6</div><div class=acc style=height:400px>7</div><div class=acc style=height:400px>8</div><div class=acc style=height:400px>9</div><div class=acc style=height:400px>5</div></span></span></div>
+    <div id="v-g1">
+      <div class="c lab" style="top:300px"><span class="w v1 v1-0"><span class="">ENTROU</span></span> <span class="w v1 v1-1"><span class="">EM</span></span></div>
+      <div class="c H" style="top:356px;font-size:170px"><span class="m"><span class="w v2 v2-0"><span class="acc">VIGOR</span></span></span></div>
+    </div>
+    <div class="c" style="top:258px"><span class="pill" id="v-pill" style="font-size:28px;padding:10px 24px"><span class="dot"></span>EM VIGOR</span></div>
+    <div class="c lab" id="v-res" style="top:341px"><span class="w vr vr-0"><span class="">RESOLUÇÃO</span></span> <span class="w vr vr-1"><span class="">CNJ</span></span> <span class="w vr vr-2"><span class="">Nº</span></span></div>
+    <div id="v-band" class="ab" style="left:0;top:250px;width:1080px;height:760px;overflow:hidden"><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:1.5px solid rgba(233,185,73,.7);border-radius:50%;"></div><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:1.5px solid rgba(233,185,73,.7);border-radius:50%;"></div><div class="ring ab" style="left:540px;top:540px;width:20px;height:20px;border:1.5px solid rgba(233,185,73,.7);border-radius:50%;"></div></div>
+    <div class="c H" style="top:403px;font-size:360px;filter:drop-shadow(0 12px 34px rgba(0,0,0,.55))"><span class="m" style="height:360px;line-height:1;padding:0;margin:0"><span class="w r0" style="display:block"><div class="acc" data-layout-ignore style="height:360px">0</div><div class="acc" data-layout-ignore style="height:360px">1</div><div class="acc" data-layout-ignore style="height:360px">2</div><div class="acc" data-layout-ignore style="height:360px">3</div><div class="acc" data-layout-ignore style="height:360px">4</div><div class="acc" data-layout-ignore style="height:360px">5</div><div class="acc" data-layout-ignore style="height:360px">6</div><div class="acc" data-layout-ignore style="height:360px">7</div><div class="acc" data-layout-ignore style="height:360px">8</div><div class="acc" data-layout-ignore style="height:360px">9</div><div class="acc" style="height:360px">7</div></span></span><span class="m" style="height:360px;line-height:1;padding:0;margin:0"><span class="w r1" style="display:block"><div class="acc" data-layout-ignore style="height:360px">0</div><div class="acc" data-layout-ignore style="height:360px">1</div><div class="acc" data-layout-ignore style="height:360px">2</div><div class="acc" data-layout-ignore style="height:360px">3</div><div class="acc" data-layout-ignore style="height:360px">4</div><div class="acc" data-layout-ignore style="height:360px">5</div><div class="acc" data-layout-ignore style="height:360px">6</div><div class="acc" data-layout-ignore style="height:360px">7</div><div class="acc" data-layout-ignore style="height:360px">8</div><div class="acc" data-layout-ignore style="height:360px">9</div><div class="acc" style="height:360px">0</div></span></span><span class="m" style="height:360px;line-height:1;padding:0;margin:0"><span class="w r2" style="display:block"><div class="acc" data-layout-ignore style="height:360px">0</div><div class="acc" data-layout-ignore style="height:360px">1</div><div class="acc" data-layout-ignore style="height:360px">2</div><div class="acc" data-layout-ignore style="height:360px">3</div><div class="acc" data-layout-ignore style="height:360px">4</div><div class="acc" data-layout-ignore style="height:360px">5</div><div class="acc" data-layout-ignore style="height:360px">6</div><div class="acc" data-layout-ignore style="height:360px">7</div><div class="acc" data-layout-ignore style="height:360px">8</div><div class="acc" data-layout-ignore style="height:360px">9</div><div class="acc" style="height:360px">5</div></span></span></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    gsap.set("#v-res,.vr",{opacity:0});
-    tl.fromTo("#v-ent",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.5,ease:"expo.out"},0.050);
-    tl.fromTo("#v-st",{opacity:0,scale:2.4,rotation:-14},{opacity:1,scale:1,rotation:-5,duration:.2,ease:"power4.in"},0.350);
-    tl.fromTo("#v-st",{x:0},{x:12,duration:.04,yoyo:true,repeat:5,ease:"none"},0.550);
-    tl.to("#v-st",{scale:.4,x:0,y:-88,rotation:0,duration:.55,ease:"expo.inOut"},0.809);
-    tl.to("#v-ent",{opacity:0,duration:.2},0.809);
-    tl.set("#v-res",{opacity:1},1.059);
-    tl.fromTo(".vr-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.109);
-    tl.fromTo(".vr-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.331);
-    tl.fromTo(".vr-2",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},1.531);
-    tl.fromTo(".r0",{y:0},{y:-4000,duration:0.90,ease:"power3.out"},1.431);
-    tl.fromTo(".r1",{y:0},{y:-4000,duration:1.08,ease:"power3.out"},1.431);
-    tl.fromTo(".r2",{y:0},{y:-4000,duration:1.26,ease:"power3.out"},1.431);
-    tl.fromTo(".r0,.r1,.r2",{opacity:0},{opacity:1,duration:.15},1.431);
+    gsap.set(".v1,.vr,#v-pill",{opacity:0});
+    tl.fromTo(".v1-0",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.050);
+    tl.fromTo(".v1-1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.300);
+    tl.fromTo(".v2",{yPercent:105},{yPercent:0,duration:0.9,ease:"expo.out",stagger:0.06},0.479);
+    tl.to("#v-g1",{opacity:0,y:-30,duration:.4,ease:"power2.in"},0.709);
+    tl.fromTo("#v-pill",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.6,ease:"power3.out"},1.059);
+    tl.fromTo(".vr-0",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.159);
+    tl.fromTo(".vr-1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.331);
+    tl.fromTo(".vr-2",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.481);
+    tl.fromTo(".r0",{y:0},{y:-3600,duration:1.10,ease:"expo.out"},1.431);
+    tl.fromTo(".r1",{y:0},{y:-3600,duration:1.30,ease:"expo.out"},1.431);
+    tl.fromTo(".r2",{y:0},{y:-3600,duration:1.50,ease:"expo.out"},1.431);
     gsap.set(".r0,.r1,.r2",{opacity:0});
+    tl.fromTo(".r0,.r1,.r2",{opacity:0},{opacity:1,duration:.25},1.431);
     gsap.set(".ring",{xPercent:-50,yPercent:-50,opacity:0});
-    tl.fromTo(".ring",{width:20,height:20,opacity:.9},{width:1500,height:1500,opacity:0,duration:1.8,ease:"power2.out",stagger:.32},5.619);
-    tl.to(".r0,.r1,.r2",{yPercent:30,opacity:0,duration:.4,ease:"power3.in"},6.400);
-    tl.to("#v-res,#v-st",{opacity:0,filter:"blur(10px)",duration:0.25,ease:"power2.in"},6.500);
+    tl.fromTo(".ring",{width:20,height:20,opacity:.7},{width:1400,height:1400,opacity:0,duration:2.2,ease:"power2.out",stagger:.45},5.619);
+    tl.to(".r0,.r1,.r2",{yPercent:25,opacity:0,duration:.45,ease:"power3.in"},6.350);
+    tl.to("#v-res,#v-pill",{opacity:0,y:-10,duration:0.35,ease:"power2.in"},6.450);
 
     window.__timelines["vigor"] = tl;
   </script>

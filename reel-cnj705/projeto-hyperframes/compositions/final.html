@@ -2,61 +2,64 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="final" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="f-bg" class="ab" style="left:0;top:0;width:1080px;height:1920px;background:radial-gradient(120% 80% at 50% 38%,#2A2012 0%,#140F08 55%,#070503 100%);"></div>
+    <div id="f-bg" class="ab" style="left:0;top:0;width:1080px;height:1920px;background:radial-gradient(110% 75% at 50% 36%,#241B10 0%,#110D08 55%,#060403 100%);"></div>
     <div id="f-cam" class="ab" style="left:0;top:0;width:1080px;height:1920px">
-      <div class="c" style="top:330px;height:340px">
-        <div style="position:relative;width:320px;height:320px;margin:0 auto">
-          <svg id="f-ring" width="320" height="320" viewBox="0 0 320 320" style="position:absolute;inset:0;overflow:visible"><circle cx="160" cy="160" r="154" fill="none" stroke="#F5B700" stroke-width="8" stroke-linecap="round" stroke-dasharray="967.6" stroke-dashoffset="967.6" transform="rotate(-90 160 160)"/></svg>
-          <div id="f-pic" style="position:absolute;left:22px;top:22px;width:276px;height:276px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#2E2414,#120D07);display:flex;align-items:center;justify-content:center;"><svg width="150" height="150" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#F5B700" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#F5B700" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="#F5B700"/></svg></div>
+      <div class="c" style="top:360px;height:240px">
+        <div style="position:relative;width:240px;height:240px;margin:0 auto">
+          <svg id="f-ring" width="240" height="240" viewBox="0 0 240 240" style="position:absolute;inset:0;overflow:visible"><circle cx="120" cy="120" r="116" fill="none" stroke="#E9B949" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="728.8" stroke-dashoffset="728.8" transform="rotate(-90 120 120)"/></svg>
+          <div id="f-pic" style="position:absolute;left:18px;top:18px;width:204px;height:204px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#2A2115,#100C07);display:flex;align-items:center;justify-content:center;"><svg width="104" height="104" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#E9B949" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#E9B949" stroke-width="1.5"/><circle cx="17.4" cy="6.6" r="1.1" fill="#E9B949"/></svg></div>
         </div>
       </div>
-      <div class="c H" style="top:690px;font-size:86px;color:#F7F0E3"><span class="m"><span class="w fh fh-0"><span class="">@viniciuscaesar_</span></span></span></div>
-      <div class="c" id="f-sub" style="top:790px;font:700 40px 'Inter';letter-spacing:.04em;color:rgba(247,240,227,.82)">COMPRA E VENDA DE PRECATÓRIOS</div>
-      <div class="c" style="top:880px"><div id="f-div" style="width:560px;height:2px;margin:0 auto;background:linear-gradient(90deg,transparent,#F5B700,transparent)"></div></div>
-      <div class="c" style="top:905px">
-        <div id="f-btn" style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:760px;height:116px;border-radius:999px;background:linear-gradient(180deg,#FFE08A,#F5B700 60%,#E0A000);box-shadow:0 18px 50px rgba(245,183,0,.35);">
-          <div id="f-b1" style="position:absolute;display:flex;align-items:center;gap:16px;white-space:nowrap;font:900 40px 'Inter';letter-spacing:.04em;color:#2A2216"><svg width="54" height="54" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#2A2216" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#2A2216" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#2A2216"/></svg>SEGUIR NO INSTAGRAM</div>
-          <div id="f-b2" style="position:absolute;display:flex;align-items:center;gap:16px;white-space:nowrap;font:900 44px 'Inter';letter-spacing:.06em;color:#2A2216;opacity:0"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#2A2216" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>SEGUINDO</div>
+      <div class="c H" style="top:650px;font-size:84px;color:#F4EDE0"><span class="m"><span class="w fh fh-0"><span class="">@viniciuscaesar_</span></span></span></div>
+      <div class="c lab" id="f-sub" style="top:756px;font-size:28px;color:rgba(244,237,224,.75)">COMPRA E VENDA DE PRECATÓRIOS</div>
+      <div class="c" style="top:822px"><div id="f-div" style="width:480px;height:1.5px;margin:0 auto;background:linear-gradient(90deg,transparent,#E9B949,transparent)"></div></div>
+      <div class="c" style="top:862px">
+        <div id="f-btn" style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:700px;height:108px;border-radius:999px;background:linear-gradient(180deg,#F3D27E,#E9B949 60%,#D29E2E);box-shadow:0 16px 40px rgba(0,0,0,.4);">
+          <div id="f-b1" style="position:absolute;display:flex;align-items:center;gap:16px;white-space:nowrap;font:700 36px 'Inter';letter-spacing:.12em;color:#1A140C"><svg width="46" height="46" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#1A140C" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#1A140C" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#1A140C"/></svg>SEGUIR NO INSTAGRAM</div>
+          <div id="f-b2" style="position:absolute;display:flex;align-items:center;gap:16px;white-space:nowrap;font:700 38px 'Inter';letter-spacing:.16em;color:#1A140C;opacity:0"><svg width="40" height="40" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#1A140C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>SEGUINDO</div>
         </div>
       </div>
-      <div class="c" style="top:1045px">
-        <div id="f-wa" style="display:inline-flex;align-items:center;gap:22px;padding:22px 40px;border-radius:30px;border:2px solid rgba(245,183,0,.6);background:rgba(247,240,227,.06)">
-          <svg width="58" height="58" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#F5B700" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#F5B700"/></svg><div style="text-align:left"><div style="font:700 28px 'Inter';letter-spacing:.12em;color:rgba(247,240,227,.72)">FALE COMIGO NO WHATSAPP</div><div style="font:900 52px 'Inter';letter-spacing:.01em;color:#F7F0E3">(82) 99129-4358</div></div>
+      <div class="c" style="top:1010px">
+        <div id="f-wa" style="display:inline-flex;align-items:center;gap:22px;padding:22px 40px;border-radius:26px;border:1.5px solid rgba(233,185,73,.5);background:rgba(244,237,224,.04)">
+          <svg width="52" height="52" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#E9B949" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" fill="#E9B949"/></svg><div style="text-align:left"><div style="font:600 28px 'Inter';letter-spacing:.18em;color:rgba(244,237,224,.7)">FALE COMIGO NO WHATSAPP</div><div style="font:700 50px 'Inter';letter-spacing:.02em;color:#F4EDE0">(82) 99129-4358</div></div>
         </div>
       </div>
-      <div class="c" id="f-end" style="top:1208px;font:800 28px 'Inter';letter-spacing:.1em;color:rgba(247,240,227,.75)">SIGA PARA ACOMPANHAR AS NOVIDADES</div>
+      <div class="c lab" id="f-end" style="top:1180px;font-size:28px;color:rgba(244,237,224,.7)">SIGA PARA ACOMPANHAR AS NOVIDADES</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#f-bg",{clipPath:"circle(0% at 50% 62%)"},{clipPath:"circle(150% at 50% 62%)",duration:.75,ease:"power3.inOut"},0);
-    tl.fromTo("#f-cam",{scale:1.2,filter:"blur(14px)",opacity:0},{scale:1,filter:"blur(0px)",opacity:1,duration:.8,ease:"expo.out"},0.3);
-    tl.fromTo("#f-pic",{scale:.6,opacity:0},{scale:1,opacity:1,duration:.7,ease:"expo.out"},0.4);
-    tl.fromTo("#f-ring circle",{strokeDashoffset:967.6},{strokeDashoffset:0,duration:1.1,ease:"power2.inOut"},0.5);
-    tl.fromTo(".fh",{yPercent:112},{yPercent:0,duration:0.6,ease:"expo.out",stagger:0.06},0.850);
-    tl.fromTo("#f-sub",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.4,ease:"power3.out"},1.1);
-    tl.fromTo("#f-div",{scaleX:0},{scaleX:1,duration:.6,ease:"power2.inOut"},1.3);
-    tl.fromTo("#f-btn",{opacity:0,y:40,scale:.9},{opacity:1,y:0,scale:1,duration:.6,ease:"expo.out"},1.5);
-    tl.fromTo("#f-wa",{opacity:0,y:40,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.6,ease:"expo.out"},1.9);
-    tl.to("#f-btn",{scale:.93,duration:.1,ease:"power2.in"},2.3);
-    tl.to("#f-btn",{scale:1,duration:.4,ease:"back.out(2)"},2.4);
-    tl.to("#f-b1",{opacity:0,y:-20,duration:.15},2.4);
-    tl.fromTo("#f-b2",{opacity:0,y:20},{opacity:1,y:0,duration:.3,ease:"expo.out"},2.48);
-    tl.to("#f-btn",{background:"linear-gradient(180deg,#FBF5EA,#F1E6CF 60%,#E6D6B6)",duration:.25},2.4);
-    tl.fromTo("#f-end",{opacity:0,y:16},{opacity:1,y:0,duration:.6,ease:"expo.out"},2.6);
+    tl.fromTo("#f-bg",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(150% at 50% 50%)",duration:.9,ease:"power3.inOut"},0);
+    tl.fromTo("#f-cam",{opacity:0,y:20},{opacity:1,y:0,duration:.9,ease:"expo.out"},0.35);
+    tl.fromTo("#f-pic",{opacity:0,scale:.9},{opacity:1,scale:1,duration:.8,ease:"expo.out"},0.45);
+    tl.fromTo("#f-ring circle",{strokeDashoffset:728.8},{strokeDashoffset:0,duration:1.3,ease:"power2.inOut"},0.5);
+    tl.fromTo(".fh",{yPercent:105},{yPercent:0,duration:0.9,ease:"expo.out",stagger:0.06},0.800);
+    tl.fromTo("#f-sub",{opacity:0,y:8},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},1.050);
+    tl.fromTo("#f-div",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.inOut"},1.2);
+    tl.fromTo("#f-btn",{opacity:0,y:20},{opacity:1,y:0,duration:0.7,ease:"power3.out",stagger:0},1.400);
+    tl.fromTo("#f-wa",{opacity:0,y:20},{opacity:1,y:0,duration:0.7,ease:"power3.out",stagger:0},1.750);
+    tl.to("#f-btn",{scale:.97,duration:.12,ease:"power2.in"},2.35);
+    tl.to("#f-btn",{scale:1,duration:.4,ease:"power3.out"},2.47);
+    tl.to("#f-b1",{opacity:0,y:-14,duration:.2},2.45);
+    tl.fromTo("#f-b2",{opacity:0,y:14},{opacity:1,y:0,duration:.4,ease:"expo.out"},2.52);
+    tl.to("#f-btn",{background:"linear-gradient(180deg,#F7F1E5,#EDE3CF 60%,#E2D4B8)",duration:.3},2.45);
+    tl.fromTo("#f-end",{opacity:0,y:10},{opacity:1,y:0,duration:0.7,ease:"power3.out",stagger:0},2.600);
+
     window.__timelines["final"] = tl;
   </script>
 </template>

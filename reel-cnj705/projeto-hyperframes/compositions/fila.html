@@ -2,36 +2,37 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="fila" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="bT" class="ab" style="left:0;top:0;width:1080px;height:150px;background:#000"></div>
-    <div id="bB" class="ab" style="left:0;top:1770px;width:1080px;height:150px;background:#000"></div>
-    <div class="c" id="f1" style="top:300px;font:italic 400 52px 'PlayfairV';color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7)">Para quem ganhou na Justiça</div>
-    <div class="c" id="f2" style="top:370px;font:italic 400 52px 'PlayfairV';color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7)">e está cansado de esperar</div>
-    <div class="c" id="f3" style="top:440px;font:italic 700 118px 'PlayfairV';color:#FFFFFF;text-shadow:0 6px 28px rgba(0,0,0,.75)">anos na fila.</div>
+    <div id="bT" class="ab" style="left:0;top:0;width:1080px;height:130px;background:#000"></div>
+    <div id="bB" class="ab" style="left:0;top:1790px;width:1080px;height:130px;background:#000"></div>
+    <div class="c it" id="f1" style="top:300px;font-size:50px;color:#F4EDE0;text-shadow:0 4px 18px rgba(0,0,0,.7)">Para quem ganhou na Justiça</div>
+    <div class="c it" id="f2" style="top:366px;font-size:50px;color:#F4EDE0;text-shadow:0 4px 18px rgba(0,0,0,.7)">e está cansado de esperar</div>
+    <div class="c it" id="f3" style="top:440px;font-size:112px;font-weight:700;color:#FFFFFF;text-shadow:0 6px 28px rgba(0,0,0,.75)">anos na fila.</div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#bT",{y:-150},{y:0,duration:.6,ease:"expo.out"},0);
-    tl.fromTo("#bB",{y:150},{y:0,duration:.6,ease:"expo.out"},0);
-    tl.fromTo("#f1",{opacity:0,scale:1.08,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:1.0,ease:"power2.out"},0.170);
-    tl.fromTo("#f2",{opacity:0,scale:1.08,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:1.0,ease:"power2.out"},2.009);
-    tl.fromTo("#f3",{opacity:0,y:30,filter:"blur(14px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.1,ease:"power2.out"},2.951);
-    tl.to("#bT",{y:-150,duration:.35,ease:"power3.in"},3.900);
-    tl.to("#bB",{y:150,duration:.35,ease:"power3.in"},3.900);
-    tl.to("#f1,#f2,#f3",{opacity:0,filter:"blur(10px)",duration:0.22,ease:"power2.in"},4.000);
-
+    tl.fromTo("#bT",{y:-130},{y:0,duration:.8,ease:"expo.out"},0);
+    tl.fromTo("#bB",{y:130},{y:0,duration:.8,ease:"expo.out"},0);
+    tl.fromTo("#f1",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.0,ease:"power2.out"},0.170);
+    tl.fromTo("#f2",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.0,ease:"power2.out"},2.009);
+    tl.fromTo("#f3",{opacity:0,y:20,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.1,ease:"power2.out"},2.801);
+    tl.to("#bT",{y:-130,duration:.4,ease:"power3.in"},3.850);
+    tl.to("#bB",{y:130,duration:.4,ease:"power3.in"},3.850);
+    tl.to("#f1,#f2,#f3",{opacity:0,duration:.25,ease:"power2.in"},3.980);
     window.__timelines["fila"] = tl;
   </script>
 </template>

@@ -2,35 +2,38 @@
   <style>
 @font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
-#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#fff;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
 .c{position:absolute;left:0;right:0;text-align:center;}
-.q{font:800 46px 'Inter';letter-spacing:.05em;color:#F7F0E3;text-shadow:0 4px 18px rgba(0,0,0,.7);white-space:nowrap;}
-.H{font-family:'MontserratV';font-weight:900;letter-spacing:-.02em;line-height:1;white-space:nowrap;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
 .w{display:inline-block;}
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em;margin:0 -.04em -.06em;}
-.acc{background:linear-gradient(180deg,#FFE58A 0%,#F7BE12 52%,#D98A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 28px;border-radius:999px;background:#F5B700;color:#2A2216;font:900 34px 'Inter';letter-spacing:.08em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.45);}
-.glass{position:absolute;color:#2A2216;background:linear-gradient(165deg,rgba(252,248,240,.97),rgba(243,233,214,.95));border:2px solid rgba(214,163,30,.75);border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.9);}
-.mono{font:700 28px 'Courier New',monospace;letter-spacing:.14em;color:#F5B700;white-space:nowrap;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
 .ab{position:absolute;left:0;top:0;}
 </style>
   <div id="root" data-composition-id="assinar" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div class="c q" style="top:282px"><span class="w a1 a1-0"><span class="">ANTES</span></span> <span class="w a1 a1-1"><span class="">DE</span></span></div>
-    <div class="c H" style="top:346px;font-size:170px"><span class="m"><span class="w a2 a2-0"><span class="acc">ASSINAR</span></span></span></div>
-    <div class="ab" id="a-sig" style="left:290px;top:1250px;width:520px;height:200px">
-      <svg width="520" height="200" viewBox="0 0 520 200" style="overflow:visible"><path id="a-path" d="M40 120 C 70 40, 110 40, 120 100 S 150 160, 180 90 C 200 40, 230 60, 225 110 C 222 150, 260 140, 290 80 C 305 50, 330 60, 335 100 C 340 130, 380 120, 420 70 L 470 60" fill="none" stroke="#F5B700" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="1400"/>
-      <line x1="20" y1="168" x2="500" y2="168" stroke="rgba(247,240,227,.7)" stroke-width="3" stroke-dasharray="10 10"/></svg>
-      <div class="mono" style="position:absolute;left:20px;top:180px;color:#F7F0E3;font-size:30px">ASSINATURA</div></div>
+    <div class="c lab" style="top:290px"><span class="w a1 a1-0"><span class="">ANTES</span></span> <span class="w a1 a1-1"><span class="">DE</span></span></div>
+    <div class="c H" style="top:344px;font-size:170px"><span class="m"><span class="w a2 a2-0"><span class="acc">ASSINAR</span></span></span></div>
+    <div class="c it" id="a-qq" style="top:528px;font-size:64px;color:#F4EDE0;text-shadow:0 4px 20px rgba(0,0,0,.6)">qualquer coisa.</div>
+    <div class="ab" id="a-sig" style="left:300px;top:1275px;width:480px;height:190px">
+      <svg width="480" height="190" viewBox="0 0 520 200" style="overflow:visible"><path id="a-path" d="M40 120 C 70 40, 110 40, 120 100 S 150 160, 180 90 C 200 40, 230 60, 225 110 C 222 150, 260 140, 290 80 C 305 50, 330 60, 335 100 C 340 130, 380 120, 420 70 L 470 60" fill="none" stroke="#E9B949" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="1400"/>
+      <line x1="20" y1="168" x2="500" y2="168" stroke="rgba(244,237,224,.45)" stroke-width="1.5"/></svg></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    gsap.set(".a1",{opacity:0});
-    tl.fromTo(".a1-0",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},0.060);
-    tl.fromTo(".a1-1",{opacity:0,filter:"blur(12px)",y:14},{opacity:1,filter:"blur(0px)",y:0,duration:0.32,ease:"power3.out"},0.180);
-    tl.fromTo(".a2",{yPercent:112},{yPercent:0,duration:0.6,ease:"expo.out",stagger:0.06},0.279);
-    tl.fromTo("#a-sig",{opacity:0},{opacity:1,duration:.2},0.2);
-    tl.fromTo("#a-path",{strokeDashoffset:1400},{strokeDashoffset:0,duration:1.1,ease:"power1.inOut"},0.3);
-    tl.to("#root .w, #a-sig",{opacity:0,filter:"blur(10px)",duration:0.25,ease:"power2.in"},1.550);
+    gsap.set(".a1,#a-qq",{opacity:0});
+    tl.fromTo(".a1-0",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.050);
+    tl.fromTo(".a1-1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.150);
+    tl.fromTo(".a2",{yPercent:105},{yPercent:0,duration:0.8,ease:"expo.out",stagger:0.06},0.229);
+    tl.fromTo("#a-qq",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},0.804);
+    tl.fromTo("#a-sig",{opacity:0},{opacity:1,duration:.3},0.25);
+    tl.fromTo("#a-path",{strokeDashoffset:1400},{strokeDashoffset:0,duration:1.2,ease:"power1.inOut"},0.3);
+    tl.to("#root .w, #a-qq, #a-sig",{opacity:0,y:-10,duration:0.3,ease:"power2.in"},1.480);
 
     window.__timelines["assinar"] = tl;
   </script>

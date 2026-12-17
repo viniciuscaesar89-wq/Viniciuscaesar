@@ -5,9 +5,11 @@ def rd(p):
     return a.reshape(-1,w.getnchannels())
 out=np.zeros((N,2),np.float32)
 v=rd(f"{W}/voice.wav"); out[:min(N,len(v))]+=v[:N]
+SFXG=0.10  # efeitos sonoros quase imperceptiveis
+sfx=np.zeros((N,2),np.float32)
 def put(sig,t,g):
     i=int(t*SR); j=min(N,i+len(sig))
-    if i<N: out[i:j]+=sig[:j-i]*g
+    if i<N: sfx[i:j]+=sig[:j-i]*g
 S={k:rd(f"{SX}/{k}.wav") for k in ["click","impact","thud","tick","whoosh"]}
 tt=lambda d: np.arange(int(d*SR))/SR
 def st(x): return np.stack([x,x],1).astype(np.float32)
@@ -39,5 +41,6 @@ g=np.where(t<45.6,0.22,0.22+np.minimum(1,(t-45.6)/0.8)*0.5)
 g=g*np.minimum(1,(DUR-t)/1.2)
 g[(t>28.0)&(t<32.25)]*=0.6
 out+=st(bed*g)
+out+=sfx*SFXG
 out=np.clip(out,-1,1)
 w=wave.open(f"{W}/mix_raw.wav","w"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*32767).astype(np.int16).tobytes()); w.close()
