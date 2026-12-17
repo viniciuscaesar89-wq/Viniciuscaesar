@@ -1,6 +1,6 @@
 import sys, os, json, html, random, re
 from PIL import ImageFont
-P, HANDS = sys.argv[1], sys.argv[2]
+P = sys.argv[1]
 os.makedirs(f"{P}/compositions", exist_ok=True)
 MONT = f"{P}/assets/fonts/Montserrat.ttf"
 OFF = 1.45
@@ -55,7 +55,7 @@ def wt(word, after=0.0):
     raise KeyError(word)
 
 # ---------------- mãos ----------------
-HF = json.load(open(HANDS))["frames"]
+HF = []  # rastreamento de mãos removido desta versão
 def track(a, b, side, pt=8, maxjump=260, keep=None):
     """trajetória suavizada (px) de um dedo/palma entre a e b (tempo de saída)."""
     raw = []
@@ -202,9 +202,7 @@ CAP_ON.append((t_ent, 10.56))
 # ================= 3 QUADRO ECONÔMICO (mão) =================
 a, d = add("quadro", 10.8, 18.5)
 L = lambda t: t - a
-low = lambda x, y: y > 1250
-trR = track(10.9, 18.4, "R", 8, keep=low)
-trAny = track(14.9, 15.5, None, 8)  # mão levantada no "deságio"
+low = lambda x, y: y > 1250  # mão levantada no "deságio"
 t_tem, t_bem, t_val, t_des, t_cus, t_liq = wt("tem"), wt("bem"), wt("valor"), wt("deságio"), wt("custos"), wt("recebe")
 rows = [("VALOR DO CRÉDITO", t_val), ("DESÁGIO", t_des), ("CUSTOS", t_cus), ("VOCÊ RECEBE LÍQUIDO", wt("recebe"))]
 rowy = [438, 498, 558, 622]
@@ -215,7 +213,6 @@ for i, (lab, _) in enumerate(rows):
       <div style="display:flex;align-items:center;gap:14px"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="{INK if last else '#C88F00'}"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span style="font:900 {34 if last else 31}px 'Inter';letter-spacing:.03em;color:{INK};white-space:nowrap">{lab}</span></div>
       <div style="width:{150 if not last else 190}px;height:14px;border-radius:7px;background:{'rgba(42,34,22,.85)' if last else 'rgba(42,34,22,.18)'}"></div></div>'''
-fly = "".join(f'<div class="fly ab" id="qf{i}"><span class="chip" style="font-size:30px;padding:10px 22px">{lab}</span></div>' for i, (lab, _) in enumerate(rows))
 scene("quadro", f"""    <div class="glass" id="q-card" style="left:70px;top:282px;width:940px;height:428px;">
       <div style="position:absolute;left:44px;top:34px;font-family:'MontserratV';font-weight:900;font-size:50px;letter-spacing:-.01em;color:{INK};white-space:nowrap">QUADRO ECONÔMICO</div>
       <div id="q-bem" style="position:absolute;right:34px;top:36px"><span class="chip" style="font-size:28px;padding:8px 18px;background:{INK};color:{GOLD}">BEM CLARO</span></div>
@@ -253,9 +250,6 @@ CAP_ON.append((t_qq - 0.02, 20.0))
 a, d = add("check", 20.3, 28.0)
 L = lambda t: t - a
 t_con, t_tab, t_ver, t_vig, t_pag, t_tit = wt("conferência"), wt("tabelião"), wt("verificação"), wt("vigente"), wt("pagamento"), wt("titular")
-trL = track(22.5, 24.15, "L", 9, maxjump=300)
-trR2 = track(22.5, 24.15, "R", 9, maxjump=300)
-trC = track(25.4, 27.65, "R", 8, keep=lambda x, y: y > 1300)
 items = [("CONFERÊNCIA DO TABELIÃO", t_con, t_tab + 0.35), ("VERIFICAÇÃO DE ACORDO DIRETO VIGENTE", t_ver, t_vig + 0.45), ("PAGAMENTO NA CONTA DO TITULAR", t_pag, t_tit + 0.45)]
 iy = [400, 478, 556]
 ih = ""
@@ -299,16 +293,6 @@ scene("fila", f"""    <div id="bT" class="ab" style="left:0;top:0;width:1080px;h
 a, d = add("conf", 32.25, 36.45)
 L = lambda t: t - a
 t_conf, t_par2, t_ant2, t_cal = wt("confiança"), wt("para", after=33), wt("antecipação"), wt("calma")
-cL = track(32.1, 33.15, "L", 9, maxjump=300)
-cR = track(32.1, 33.15, "R", 9, maxjump=300)
-natw = textw("CONFIANÇA", 120)
-cjs = ""
-for l, r in zip(cL, cR):
-    span = abs(l[1] - r[1]) - 60
-    sx = max(.45, min(1.6, span / natw))
-    cx, cy = (l[1] + r[1]) / 2, (l[2] + r[2]) / 2 - 210
-    if l[0] < a: continue
-    cjs += f'    tl.set("#k-w",{{x:{cx:.0f},y:{cy:.0f},scaleX:{sx:.3f}}},{l[0]-a:.3f});\n'
 fsK = fit("MAIS CONFIANÇA", 960, 120)
 scene("conf", f"""    <div class="c H" id="k-h" style="top:292px;font-size:{fsK}px">{W("MAIS *CONFIANÇA*", "kh", True)}</div>
     <div class="c q" style="top:{292+fsK+20}px">{W("PARA AVALIAR A ANTECIPAÇÃO", "kq")}</div>
@@ -359,7 +343,6 @@ scene("perg", f"""    <div class="c q" style="top:{topP-70}px;font-size:50px">{W
 a, d = add("resp", 43.0, 45.6)
 L = lambda t: t - a
 t_resp, t_exp = wt("Responde"), wt("explico")
-trB = track(43.05, 44.45, "R", 8, maxjump=320)
 scene("resp", f"""    <div id="r-b" class="ab" style="left:330px;top:1150px"><div style="position:relative;width:420px;height:120px;border-radius:30px 30px 30px 8px;background:{CREAM};box-shadow:0 18px 50px rgba(0,0,0,.5);display:flex;align-items:center;gap:16px;padding:0 28px;">
       <svg width="50" height="50" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/><circle class="dt" cx="8.5" cy="10.5" r="1.4" fill="{GOLD}"/><circle class="dt" cx="12" cy="10.5" r="1.4" fill="{GOLD}"/><circle class="dt" cx="15.5" cy="10.5" r="1.4" fill="{GOLD}"/></svg>
       <span style="font:900 40px 'Inter';letter-spacing:.03em;color:{INK};white-space:nowrap">RESPONDE AQUI</span></div></div>
