@@ -1,0 +1,47 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="inc" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="ic" style="left:70px;top:285px;width:940px;height:340px;overflow:hidden">
+      <div class="lab ab" id="i0" style="left:46px;top:40px;font-size:30px;color:rgba(244,237,224,.7)">MESMO DEPOIS DE TUDO ISSO</div>
+      <div class="ab" id="i1" style="left:46px;top:92px;font:500 40px 'Inter';color:#F4EDE0;white-space:nowrap">O governo pode pedir uma revisão</div>
+      <div class="hair ab" id="i2" style="left:46px;top:164px;width:848px"></div>
+      <div class="H ab" style="left:46px;top:186px;font-size:58px"><span class="m"><span class="w i3 i3-0"><span class="acc">Incidente</span></span></span> <span class="m"><span class="w i3 i3-1"><span class="acc">de</span></span></span></div>
+      <div class="H ab" style="left:46px;top:248px;font-size:58px"><span class="m"><span class="w i4 i4-0"><span class="acc">conformidade</span></span></span></div>
+      <div class="ab" id="i5" style="left:700px;top:178px"><svg width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#E9B949" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.500h4"/></svg></div>
+      <div class="ab" id="i6" style="left:690px;top:180px;width:150px;height:3px;background:#E9B949;box-shadow:0 0 18px #E9B949"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ic",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set("#i0,#i1,#i5,#i6",{opacity:0});
+    tl.fromTo("#i0",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.120);
+    tl.fromTo("#i1",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},1.370);
+    tl.fromTo("#i2",{scaleX:0},{scaleX:1,duration:0.8,ease:"power3.inOut"},3.070);
+    tl.fromTo("#i5",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},3.170);
+    tl.fromTo(".i3",{yPercent:135},{yPercent:0,duration:0.7,ease:"expo.out",stagger:0.06},4.320);
+    tl.fromTo(".i4",{yPercent:135},{yPercent:0,duration:0.7,ease:"expo.out",stagger:0.06},5.520);
+    tl.to("#i6",{opacity:1,duration:.2},3.470);
+    tl.fromTo("#i6",{y:0},{y:122,duration:.8,ease:"sine.inOut",repeat:2,yoyo:true},3.470);
+    tl.to("#i6",{opacity:0,duration:.2},5.770);
+    tl.to("#ic",{opacity:0,y:-24,duration:.32,ease:"power2.in"},6.300);
+
+    window.__timelines["inc"] = tl;
+  </script>
+</template>

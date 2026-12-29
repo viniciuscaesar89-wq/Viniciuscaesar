@@ -1,0 +1,43 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="ger" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="bT" class="ab" style="width:1080px;height:120px;background:#000"></div><div id="bB" class="ab" style="top:1800px;width:1080px;height:120px;background:#000"></div>
+    <div class="ab gl" id="gl0" style="left:270px;top:429px;width:180px;height:2px;background:rgba(255,255,255,.7);transform-origin:0 50%"></div><div class="ab gl" id="gl1" style="left:630px;top:429px;width:180px;height:2px;background:rgba(255,255,255,.7);transform-origin:0 50%"></div>
+    <div class="gn ab" id="gn0" style="left:30px;top:365px;width:300px;text-align:center"><svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.300"><circle cx="12" cy="7.500" r="3.600"/><path d="M4.800 20c.6-4.400 3.300-6.600 7.200-6.600s6.600 2.200 7.200 6.600"/></svg><div class="it" style="font-size:52px;font-weight:600;color:#fff;margin-top:14px;text-shadow:0 4px 18px rgba(0,0,0,.8)">você</div></div><div class="gn ab" id="gn1" style="left:390px;top:365px;width:300px;text-align:center"><svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.300"><circle cx="12" cy="7.500" r="3.600"/><path d="M4.800 20c.6-4.400 3.300-6.600 7.200-6.600s6.600 2.200 7.200 6.600"/></svg><div class="it" style="font-size:52px;font-weight:600;color:#fff;margin-top:14px;text-shadow:0 4px 18px rgba(0,0,0,.8)">filhos</div></div><div class="gn ab" id="gn2" style="left:750px;top:365px;width:300px;text-align:center"><svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.300"><circle cx="12" cy="7.500" r="3.600"/><path d="M4.800 20c.6-4.400 3.300-6.600 7.200-6.600s6.600 2.200 7.200 6.600"/></svg><div class="it" style="font-size:52px;font-weight:600;color:#fff;margin-top:14px;text-shadow:0 4px 18px rgba(0,0,0,.8)">netos</div></div>
+    <div class="ab" id="coin" style="left:158px;top:330px;width:44px;height:44px;border-radius:50%;background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);box-shadow:0 0 26px rgba(233,185,73,.7);font:800 24px 'Inter';color:#1A140C;display:flex;align-items:center;justify-content:center;opacity:0" data-layout-ignore>R$</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set(".gn",{opacity:0});
+    tl.fromTo("#bT",{y:-120},{y:0,duration:.7,ease:"expo.out"},0);
+    tl.fromTo("#bB",{y:120},{y:0,duration:.7,ease:"expo.out"},0);
+    tl.fromTo("#gn0",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},0.150);
+    tl.to("#coin",{opacity:1,duration:.4},1.400);
+    tl.fromTo("#gl0",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.inOut"},1.840);
+    tl.fromTo("#gn1",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},2.220);
+    tl.to("#coin",{x:360,duration:.8,ease:"power2.inOut"},1.840);
+    tl.fromTo("#gl1",{scaleX:0},{scaleX:1,duration:0.7,ease:"power3.inOut"},3.220);
+    tl.fromTo("#gn2",{opacity:0,y:12},{opacity:1,y:0,duration:0.45,ease:"power3.out",stagger:0},3.820);
+    tl.to("#coin",{x:720,duration:.8,ease:"power2.inOut"},3.270);
+    tl.to(".gn,.gl,#coin",{opacity:0,duration:.22},4.430);
+    tl.to("#bT",{y:-120,duration:.3,ease:"power3.in"},4.370);
+    tl.to("#bB",{y:120,duration:.3,ease:"power3.in"},4.370);
+    window.__timelines["ger"] = tl;
+  </script>
+</template>

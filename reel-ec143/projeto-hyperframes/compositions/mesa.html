@@ -1,0 +1,38 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="mesa" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="ms" style="left:70px;top:290px;width:940px;height:330px">
+      <div class="nd" id="nd0" style="position:absolute;left:60px;top:48px;width:300px;text-align:center"><div style="width:132px;height:132px;margin:0 auto 22px;border-radius:50%;border:1.5px solid rgba(233,185,73,.6);display:flex;align-items:center;justify-content:center;background:rgba(233,185,73,.06)"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E9B949" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5z"/><path d="M5.5 10v7M10 10v7M14 10v7M18.500 10v7M3.500 17.500h17M2.500 20.300h19"/></svg></div><div class="lab" style="font-size:30px;letter-spacing:.14em">QUEM DEVE</div></div><div class="nd" id="nd1" style="position:absolute;left:580px;top:48px;width:300px;text-align:center"><div style="width:132px;height:132px;margin:0 auto 22px;border-radius:50%;border:1.5px solid rgba(233,185,73,.6);display:flex;align-items:center;justify-content:center;background:rgba(233,185,73,.06)"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E9B949" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2"/><circle cx="12" cy="5.500" r="2"/><circle cx="18" cy="7" r="2"/><path d="M3 13h18M5.500 13v6M18.500 13v6"/></svg></div><div class="lab" style="font-size:30px;letter-spacing:.14em">QUEM DECIDE</div></div>
+      <div class="ab" id="ml" style="left:300px;top:112px;width:340px;height:3px;background:#E9B949;transform-origin:0 50%"></div>
+      <div class="c it" id="mt" style="top:246px;font-size:46px;color:#F4EDE0">mesma mesa</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ms",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set(".nd,#mt",{opacity:0});
+    tl.fromTo("#nd0",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.120);
+    tl.fromTo("#nd1",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.010);
+    tl.fromTo("#ml",{scaleX:0},{scaleX:1,duration:0.7,ease:"power3.inOut"},1.570);
+    tl.fromTo("#mt",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.6,ease:"power3.out"},1.750);
+    tl.to("#ms",{opacity:0,y:-24,duration:.32,ease:"power2.in"},2.920);
+
+    window.__timelines["mesa"] = tl;
+  </script>
+</template>

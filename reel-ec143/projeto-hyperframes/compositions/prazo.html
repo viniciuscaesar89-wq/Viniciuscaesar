@@ -1,0 +1,42 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="prazo" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="pz" style="left:70px;top:290px;width:940px;height:330px">
+      <div class="lab ab" style="left:46px;top:40px;color:#E9B949">PRAZO DA SUSPENSÃO</div>
+      <div class="hair ab" id="z0" style="left:46px;top:100px;width:848px"></div>
+      <div class="ab" style="left:46px;top:130px;display:flex;gap:18px"><div class="bx" style="width:92px;height:112px;border-radius:14px;border:1.500px dashed rgba(233,185,73,.55)"></div><div class="bx" style="width:92px;height:112px;border-radius:14px;border:1.500px dashed rgba(233,185,73,.55)"></div><div class="bx" style="width:92px;height:112px;border-radius:14px;border:1.500px dashed rgba(233,185,73,.55)"></div></div>
+      <div class="ab" id="cu" style="left:90px;top:156px;width:4px;height:60px;background:#E9B949"></div>
+      <div class="ab it" id="z1" style="left:410px;top:150px;font-size:62px;color:#F4EDE0">a emenda não diz</div>
+      <div class="lab ab" id="z2" style="left:46px;top:270px;font-size:28px;letter-spacing:.12em;color:rgba(244,237,224,.7)">QUANTO TEMPO PODE DURAR</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pz",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set(".bx,#z1,#z2,#cu",{opacity:0});
+    tl.fromTo("#z0",{scaleX:0},{scaleX:1,duration:0.8,ease:"power3.inOut"},0.300);
+    tl.fromTo(".bx",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0.1},0.500);
+    tl.fromTo("#cu",{opacity:0},{opacity:1,duration:.05,repeat:9,yoyo:true,repeatDelay:.38},.9);
+    tl.fromTo("#z1",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.6,ease:"power3.out"},1.570);
+    tl.fromTo("#z2",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power3.out",stagger:0},2.170);
+    tl.to("#pz",{opacity:0,y:-24,duration:.32,ease:"power2.in"},4.630);
+
+    window.__timelines["prazo"] = tl;
+  </script>
+</template>

@@ -1,0 +1,38 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="quanto" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="c lab" style="top:300px"><span class="w q1 q1-0"><span class="">QUANTO</span></span> <span class="w q1 q1-1"><span class="">VALERIA</span></span> <span class="w q1 q1-2"><span class="">RECEBER</span></span></div>
+    <div class="c H" style="top:362px;font-size:114px;filter:drop-shadow(0 10px 28px rgba(0,0,0,.5))"><span class="m"><span class="w q2 q2-0"><span class="acc">ANTES,</span></span></span> <span class="m"><span class="w q2 q2-1"><span class="acc">AGORA</span></span></span></div>
+    <div class="c" style="top:510px"><span class="pill" id="q3" style="letter-spacing:.06em;font-size:34px"><svg width="38" height="38" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.6" fill="none" stroke="#E9B949" stroke-width="1.4" opacity=".55"/><path class="ckp" id="ckp40" d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#E9B949" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"/></svg>Desconto claro na proposta</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set(".q1,#q3",{opacity:0});
+    tl.fromTo(".q1-0",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.500);
+    tl.fromTo(".q1-1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.900);
+    tl.fromTo(".q1-2",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},2.350);
+    tl.fromTo(".q2-0",{yPercent:135},{yPercent:0,duration:.7,ease:"expo.out"},2.950);
+    tl.fromTo(".q2-1",{yPercent:135},{yPercent:0,duration:.7,ease:"expo.out"},3.500);
+    tl.fromTo("#q3",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.5,ease:"power3.out"},4.450);
+    tl.fromTo("#ckp40",{strokeDashoffset:16},{strokeDashoffset:0,duration:0.45,ease:"power2.out"},5.100);
+    tl.to(".q1,.q2,#q3",{opacity:0,y:-10,duration:0.3,ease:"power2.in"},5.920);
+
+    window.__timelines["quanto"] = tl;
+  </script>
+</template>

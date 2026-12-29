@@ -1,0 +1,59 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="datas" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="dp" style="left:70px;top:255px;width:940px;height:392px;overflow:hidden">
+      <div class="lab ab" style="left:46px;top:30px;color:#E9B949"><span class="m"><span class="w d0 d0-0"><span class="">GUARDE</span></span></span> <span class="m"><span class="w d0 d0-1"><span class="">ESTAS</span></span></span> <span class="m"><span class="w d0 d0-2"><span class="">3</span></span></span> <span class="m"><span class="w d0 d0-3"><span class="">DATAS</span></span></span></div>
+      <div class="hair ab" id="dh" style="left:46px;top:84px;width:848px"></div><div class="dr ab" id="dr0" style="left:0;top:92px;width:940px;height:98px">
+  <div class="ab db" id="db0" style="left:0;top:10px;width:5px;height:78px;border-radius:3px;background:#E9B949;transform-origin:50% 0"></div>
+  <div class="ab H acc" style="left:46px;top:27px;font-size:42px;padding-bottom:6px">Até 31/12</div>
+  <div class="ab dt" id="dt0" style="left:392px;top:10px;font:500 34px/39px 'Inter';color:#F4EDE0;white-space:nowrap">O pedido impede a entrada<br>na fila</div></div><div class="dr ab" id="dr1" style="left:0;top:190px;width:940px;height:98px">
+  <div class="ab db" id="db1" style="left:0;top:10px;width:5px;height:78px;border-radius:3px;background:#E9B949;transform-origin:50% 0"></div>
+  <div class="ab H acc" style="left:46px;top:27px;font-size:42px;padding-bottom:6px">31/12 a 1º/2</div>
+  <div class="ab dt" id="dt1" style="left:392px;top:10px;font:500 34px/39px 'Inter';color:#F4EDE0;white-space:nowrap">Suspende quem já estava<br>na fila</div></div><div class="dr ab" id="dr2" style="left:0;top:288px;width:940px;height:98px">
+  <div class="ab db" id="db2" style="left:0;top:10px;width:5px;height:78px;border-radius:3px;background:#E9B949;transform-origin:50% 0"></div>
+  <div class="ab H acc" style="left:46px;top:27px;font-size:42px;padding-bottom:6px">Publicação</div>
+  <div class="ab dt" id="dt2" style="left:392px;top:10px;font:500 34px/39px 'Inter';color:#F4EDE0;white-space:nowrap">União já pode travar<br>precatórios antigos</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#dp",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set(".dr,.dt,.db",{opacity:0});
+    tl.fromTo(".d0",{yPercent:135},{yPercent:0,duration:0.7,ease:"expo.out",stagger:0.06},0.100);
+    tl.fromTo("#dh",{scaleX:0},{scaleX:1,duration:0.8,ease:"power3.inOut"},0.500);
+    tl.fromTo("#dr0",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},2.400);
+    tl.set("#db0",{opacity:1},2.400);
+    tl.fromTo("#db0",{scaleY:0},{scaleY:1,duration:.5,ease:"power3.out",immediateRender:false},2.400);
+    tl.fromTo("#dt0",{opacity:0,y:10},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},5.110);
+    tl.to("#dr0",{opacity:.42,duration:.5},7.550);
+    tl.fromTo("#dr1",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},7.600);
+    tl.set("#db1",{opacity:1},7.600);
+    tl.fromTo("#db1",{scaleY:0},{scaleY:1,duration:.5,ease:"power3.out",immediateRender:false},7.600);
+    tl.fromTo("#dt1",{opacity:0,y:10},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},10.710);
+    tl.to("#dr1",{opacity:.42,duration:.5},13.410);
+    tl.fromTo("#dr2",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},13.460);
+    tl.set("#db2",{opacity:1},13.460);
+    tl.fromTo("#db2",{scaleY:0},{scaleY:1,duration:.5,ease:"power3.out",immediateRender:false},13.460);
+    tl.fromTo("#dt2",{opacity:0,y:10},{opacity:1,y:0,duration:0.55,ease:"power3.out",stagger:0},14.160);
+    tl.to("#dr0,#dr1",{opacity:1,duration:.5},17.700);
+    tl.to("#dp",{opacity:0,y:-24,duration:.32,ease:"power2.in"},19.190);
+
+    window.__timelines["datas"] = tl;
+  </script>
+</template>

@@ -1,0 +1,38 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="salva" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="sa" style="left:70px;top:280px;width:940px;height:350px">
+      <div class="ac ab" id="ac0" style="left:40px;top:44px;width:400px;text-align:center"><svg width="104" height="104" viewBox="0 0 24 24" stroke="#E9B949" stroke-width="1.300" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.500h12v17l-6-4.500-6 4.500z" fill="none"/><path id="af0" d="M6 3.500h12v17l-6-4.500-6 4.500z" fill="#E9B949" stroke="none"/></svg><div class="H" style="font-size:46px;margin-top:20px;color:#F4EDE0">Salve</div><div style="font:500 31px/38px 'Inter';margin-top:12px;color:rgba(244,237,224,.8)">para rever<br>as datas</div></div><div class="ac ab" id="ac1" style="left:500px;top:44px;width:400px;text-align:center"><svg width="104" height="104" viewBox="0 0 24 24" stroke="#E9B949" stroke-width="1.300" stroke-linejoin="round" stroke-linecap="round"><path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z" fill="none"/><path id="af1" d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z" fill="#E9B949" stroke="none"/></svg><div class="H" style="font-size:46px;margin-top:20px;color:#F4EDE0">Envie</div><div style="font:500 31px/38px 'Inter';margin-top:12px;color:rgba(244,237,224,.8)">para quem espera<br>um precatório</div></div>
+      <div class="ab" id="sv" style="left:469px;top:60px;width:1.500px;height:230px;background:linear-gradient(180deg,transparent,rgba(233,185,73,.6),transparent)"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sa",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set(".ac,#af0,#af1,#sv",{opacity:0});
+    tl.fromTo("#ac0",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.120);
+    tl.to("#af0",{opacity:1,duration:.3},0.670);
+    tl.to("#sv",{opacity:1,duration:.5},2.670);
+    tl.fromTo("#ac1",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},2.870);
+    tl.to("#af1",{opacity:1,duration:.3},3.570);
+    tl.to("#sa",{opacity:0,y:-24,duration:.32,ease:"power2.in"},5.930);
+
+    window.__timelines["salva"] = tl;
+  </script>
+</template>

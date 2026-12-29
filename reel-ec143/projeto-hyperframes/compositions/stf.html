@@ -1,0 +1,41 @@
+<template>
+  <style>
+@font-face{font-family:'MontserratV';src:url('assets/fonts/Montserrat.ttf');font-weight:100 900;}
+@font-face{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#F4EDE0;}
+.c{position:absolute;left:0;right:0;text-align:center;}
+.lab{font:600 32px 'Inter';letter-spacing:.24em;color:#F4EDE0;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}
+.H{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}
+.it{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}
+.w{display:inline-block;}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .08em;margin:0 -.04em -.08em;}
+.acc{background:linear-gradient(180deg,#F8E3A6 0%,#E9B949 55%,#C98F24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:#F4EDE0;font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}
+.dot{width:12px;height:12px;border-radius:50%;background:#E9B949;box-shadow:0 0 14px #E9B949;}
+.panel{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}
+.hair{height:1.5px;background:linear-gradient(90deg,#E9B949,rgba(233,185,73,0));transform-origin:0 50%;}
+.ab{position:absolute;left:0;top:0;}
+</style>
+  <div id="root" data-composition-id="stf" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div class="panel" id="sf" style="left:70px;top:290px;width:940px;height:330px">
+      <div class="lab ab" style="left:46px;top:40px;font-size:30px;color:#E9B949">AÇÃO CONTRA A EMENDA</div>
+      <div class="sn ab" id="sn0" style="left:46px;top:112px;width:190px;height:104px;border-radius:18px;border:1.500px solid rgba(233,185,73,.6);background:rgba(233,185,73,.07);display:flex;align-items:center;justify-content:center"><span class="H" style="font-size:44px;line-height:1.050;text-align:center;color:#F4EDE0">OAB</span></div><div class="sn ab" id="sn1" style="left:316px;top:112px;width:190px;height:104px;border-radius:18px;border:1.500px solid rgba(233,185,73,.6);background:rgba(233,185,73,.07);display:flex;align-items:center;justify-content:center"><span class="H" style="font-size:44px;line-height:1.050;text-align:center;color:#F4EDE0">STF</span></div><div class="sn ab" id="sn2" style="left:586px;top:112px;width:308px;height:104px;border-radius:18px;border:1.500px solid rgba(233,185,73,.6);background:rgba(233,185,73,.07);display:flex;align-items:center;justify-content:center"><span class="H" style="font-size:36px;line-height:1.050;text-align:center;color:#E9B949">Julgamento<br>final</span></div>
+      <div class="ab" id="a0" style="left:246px;top:163px;width:60px;height:2px;background:#E9B949;transform-origin:0 50%"></div><div class="ab" id="a1" style="left:516px;top:163px;width:60px;height:2px;background:#E9B949;transform-origin:0 50%"></div>
+      <div class="ab it" id="sx" style="left:46px;top:240px;font-size:48px;color:#F4EDE0">sem decisão rápida</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sf",{opacity:0,y:30,scale:.98},{opacity:1,y:0,scale:1,duration:.8,ease:"expo.out"},0.050);
+    gsap.set(".sn,#sx",{opacity:0});
+    tl.fromTo("#sn0",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},0.170);
+    tl.fromTo("#a0",{scaleX:0},{scaleX:1,duration:0.4,ease:"power3.inOut"},1.270);
+    tl.fromTo("#sn1",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},1.670);
+    tl.fromTo("#a1",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.inOut"},3.970);
+    tl.fromTo("#sn2",{opacity:0,y:12},{opacity:1,y:0,duration:0.5,ease:"power3.out",stagger:0},4.870);
+    tl.fromTo("#sx",{opacity:0,scale:.97,filter:"blur(6px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.6,ease:"power3.out"},6.100);
+    tl.to("#sf",{opacity:0,y:-24,duration:.32,ease:"power2.in"},7.060);
+
+    window.__timelines["stf"] = tl;
+  </script>
+</template>
