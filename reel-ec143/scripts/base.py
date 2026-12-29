@@ -20,7 +20,7 @@ def run(k):
     enc=lambda n,pf,crf:subprocess.Popen(['ffmpeg','-v','error','-y','-threads','1','-f','rawvideo','-pix_fmt',pf,'-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf',crf,'-preset','veryfast','-pix_fmt','yuv420p',n],stdin=subprocess.PIPE)
     ev,em=enc(f'seg/v{k:02d}.mp4','bgr24','13'),enc(f'seg/m{k:02d}.mp4','gray','10')
     yy=np.linspace(0,1,H,dtype=np.float32)[:,None];xx=np.linspace(-1,1,W,dtype=np.float32)[None]
-    vig=1-.28*np.clip(xx**2*.6+(yy*2-1)**2*.6,0,1)
+    vig=1-.08*np.clip(xx**2*.6+(yy*2-1)**2*.6,0,1)
     push=any(abs(p-f0/30)<.45 for p in PUSH);prev=None;top=None;n=0
     while True:
         b=dec.stdout.read(720*1280*3)
@@ -44,14 +44,14 @@ def run(k):
         top=tp if top is None or n<2 else .8*top+.2*tp
         q=cv2.GaussianBlur(cv2.erode(q,np.ones((9,9),np.uint8)),(0,0),4.5);q=cv2.resize(q,(W,H),interpolation=cv2.INTER_CUBIC)
         k_=np.clip((np.arange(H,dtype=np.float32)-(top+70))/90,0,1)[:,None];wide=q*(1-k_)+wide*k_
-        bg=o*np.float32([.40,.46,.52]);bg=np.minimum(bg,.36+bg*.15)
-        pe=np.clip((o-.5)*1.07+.505,0,1)*np.float32([.96,1,1.03])
+        bg=o*np.float32([.80,.83,.86])
+        pe=np.clip(o,0,1)**.86
         o=(bg*(1-wide[...,None])+pe*wide[...,None])*vig[...,None]
         bw=ramp(t,21.95,26.75,.25);cd=ramp(t,2.55,3.96,.18)
         if bw or cd:
             g=o@np.float32([.114,.587,.299]);g=g[...,None]
             if bw:o=o*(1-bw)+np.repeat(g*1.06,3,2)*bw
-            if cd:o=o*(1-.8*cd)+g*np.float32([1.18,1.03,.86])*.8*cd
+            if cd:o=o*(1-.8*cd)+g*np.float32([1.12,1.02,.92])*.8*cd
         o=(np.clip(o,0,1)*255).astype(np.uint8);o=cv2.addWeighted(o,1.35,cv2.GaussianBlur(o,(0,0),1.6),-.35,0)
         ev.stdin.write(o.tobytes());em.stdin.write((M*255).astype(np.uint8).tobytes());n+=1
     for e in(ev,em): e.stdin.close();e.wait()

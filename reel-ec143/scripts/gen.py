@@ -3,7 +3,7 @@ from PIL import ImageFont
 P = sys.argv[1]
 os.makedirs(f"{P}/compositions", exist_ok=True)
 MONT = f"{P}/assets/fonts/Montserrat.ttf"
-DUR = 94.6
+DUR = 98.0
 GOLD, CREAM, INK = "#F5B700", "#F7F0E3", "#2A2216"
 esc = html.escape
 
@@ -36,7 +36,7 @@ BASE_CSS = f"""
 @font-face{{font-family:'PlayfairV';src:url('assets/fonts/PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic;}}
 #root{{position:absolute;inset:0;font-family:'Inter',sans-serif;color:{CREAM};}}
 .c{{position:absolute;left:0;right:0;text-align:center;}}
-.lab{{font:600 32px 'Inter';letter-spacing:.24em;color:{CREAM};white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.65);}}
+.lab{{font:600 32px 'Inter';letter-spacing:.24em;color:{CREAM};white-space:nowrap;text-shadow:0 0 5px rgba(0,0,0,.95),0 0 12px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.85);}}
 .H{{font-family:'MontserratV';font-weight:800;letter-spacing:-.015em;line-height:1;white-space:nowrap;}}
 .it{{font-family:'PlayfairV';font-style:italic;font-weight:500;white-space:nowrap;}}
 .w{{display:inline-block;}}
@@ -44,7 +44,7 @@ BASE_CSS = f"""
 .acc{{background:{GRAD};-webkit-background-clip:text;background-clip:text;color:transparent;}}
 .pill{{display:inline-flex;align-items:center;gap:14px;padding:14px 30px;border-radius:999px;border:1.5px solid rgba(233,185,73,.75);background:rgba(14,11,7,.55);color:{CREAM};font:600 30px 'Inter';letter-spacing:.2em;white-space:nowrap;}}
 .dot{{width:12px;height:12px;border-radius:50%;background:{GOLD};box-shadow:0 0 14px {GOLD};}}
-.panel{{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.78),rgba(10,8,5,.70));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}}
+.panel{{position:absolute;background:linear-gradient(160deg,rgba(26,21,14,.93),rgba(10,8,5,.90));border:1.5px solid rgba(233,185,73,.42);border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.08);}}
 .hair{{height:1.5px;background:linear-gradient(90deg,{GOLD},rgba(233,185,73,0));transform-origin:0 50%;}}
 .ab{{position:absolute;left:0;top:0;}}
 """
@@ -275,16 +275,16 @@ scene("quanto",f"""    <div class="c lab" style="top:300px">{W("QUANTO VALERIA R
 '    tl.set(".q1,#q3",{opacity:0},0);\n'+lab_words('q1',3,[L(82.0),L(82.4),L(82.85)])+f'    tl.fromTo(".q2-0",{{yPercent:135}},{{yPercent:0,duration:.7,ease:"expo.out"}},{L(83.45):.3f});\n    tl.fromTo(".q2-1",{{yPercent:135}},{{yPercent:0,duration:.7,ease:"expo.out"}},{L(84.0):.3f});\n'+soft('#q3',L(84.95),.5)+draw('#ckp40',L(85.6))+out_('.q1,.q2,#q3',d-.33,.3))
 
 # 16 DIRECT
-a,d=add("direct",86.75,87.85); L=lambda t:t-a
+a,d=add("direct",86.75,88.85); L=lambda t:t-a
 scene("direct",f"""    <div class="c lab" style="top:330px">{W("ME CHAMA NO","z1")}</div>
     <div class="c H" style="top:392px;font-size:{fit('DIRECT',760,210,800)}px">{W("*DIRECT*","z2",True)}</div>""",
-'    tl.set(".z1",{opacity:0},0);\n'+lab_words('z1',3,[.04,.12,.2])+rise('.z2',.3,.6))
+'    tl.set(".z1",{opacity:0},0);\n'+lab_words('z1',3,[.04,.12,.2])+rise('.z2',.3,.6)+out_('.z1,.z2',1.25,.6))
 # ================= FECHAMENTO: LOGO ASSINADA =================
 a, d = add("final", 87.85, DUR)
 LG = json.load(open(sys.argv[4])); TEAL, OURO = "#063B40", "#B08A3C"
 mk = "".join(f'<mask id="mk-{k}" maskUnits="userSpaceOnUse" x="-20" y="-20" width="600" height="400"><path class="sg" id="sg-{k}" d="{LG["path"][k]}" pathLength="100" fill="none" stroke="#fff" stroke-width="{w}" stroke-linejoin="round" stroke-dasharray="100 200" stroke-dashoffset="100.5"/></mask>' for k, w in (("v1",34),("v2",30),("c",36),("g",34)))
 im_ = "".join(f'<g mask="url(#mk-{k})"><image href="{LG[k]}" x="0" y="0" width="550" height="345"/></g>' for k in ("v1","v2","c","g"))
-ig = f'<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#F4EDE0" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.400" cy="6.600" r="1.100" fill="#F4EDE0" stroke="none"/></svg>'
+ig = '<svg width="68" height="68" viewBox="0 0 24 24"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6.2" fill="url(#igg)"/><g fill="none" stroke="#fff" stroke-width="1.7"><rect x="4.6" y="4.6" width="14.8" height="14.8" rx="4.4"/><circle cx="12" cy="12" r="3.5"/></g><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg>'
 scene("final", f"""    <div id="f-bg" class="ab" style="width:1080px;height:1920px;background:radial-gradient(90% 60% at 50% 42%,#0F4044 0%,#0A2C30 55%,#061B1E 100%)"></div>
     <svg class="ab" id="f-ln" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="rgba(201,164,85,.35)" stroke-width="1.500"><path d="M95 1420V715a495 495 0 0 1 985-60"/><path d="M0 610 1080 470M0 1500 1080 1360"/></svg>
     <div id="f-card" class="ab" style="left:43px;top:225px;width:994px;height:1165px;border-radius:497px 497px 50px 50px;background:#E8E2D6;border:2px solid #D9C48C;box-shadow:0 40px 110px rgba(0,0,0,.45)">
@@ -296,25 +296,27 @@ scene("final", f"""    <div id="f-bg" class="ab" style="width:1080px;height:1920
       <div class="ab fx" style="left:0;top:752px;width:990px;text-align:center;font:700 31px 'Inter';letter-spacing:.2em;color:#80600F">ATENDIMENTO DIRETO</div>
       <div class="ab fx" style="left:0;top:800px;width:990px;text-align:center;font-family:'PlayR';font-weight:700;font-size:70px;line-height:1.200;color:{TEAL};font-variant-numeric:lining-nums">(82) 99129-4358</div>
       <div class="ab fx" id="f-btn" style="left:165px;top:914px;width:660px;height:100px;border-radius:50px;background:{TEAL};box-shadow:0 14px 34px rgba(6,59,64,.3)">
-        <div id="f-b1" class="ab" style="width:660px;height:100px;display:flex;align-items:center;justify-content:center;gap:16px;font:600 38px 'Inter';color:#F4EDE0">{ig}Seguir @viniciuscaesar_</div>
-        <div id="f-b2" class="ab" style="width:660px;height:100px;display:flex;align-items:center;justify-content:center;gap:16px;font:600 38px 'Inter';color:#F0CF85;opacity:0"><svg width="42" height="42" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="#F0CF85" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>Seguindo</div>
+        <div class="ab" style="left:18px;top:16px;width:68px;height:68px">{ig}</div>
+        <div id="f-b1" class="ab" style="left:92px;width:556px;height:100px;display:flex;align-items:center;justify-content:center;font:600 38px 'Inter';color:#F4EDE0">Seguir @viniciuscaesar_</div>
+        <div id="f-b2" class="ab" style="left:92px;width:556px;height:100px;display:flex;align-items:center;justify-content:center;gap:14px;font:600 38px 'Inter';color:#F0CF85;opacity:0">Seguindo<svg width="42" height="42" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="#F0CF85" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </div>
       <div class="ab fx" style="left:0;top:1040px;width:990px;text-align:center;font:600 34px 'Inter';color:#54685F">Maceió/AL</div>
     </div>""",
-f"""    tl.fromTo("#f-bg",{{clipPath:"circle(0% at 50% 45%)"}},{{clipPath:"circle(150% at 50% 45%)",duration:.8,ease:"power3.inOut"}},0);
-    tl.fromTo("#f-ln",{{opacity:0}},{{opacity:1,duration:1}},.6);
-    tl.fromTo("#f-card",{{opacity:0,y:70}},{{opacity:1,y:0,duration:.9,ease:"expo.out"}},.3);
-    tl.fromTo("#sg-v1",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.58,ease:"power1.inOut"}},.8);
-    tl.fromTo("#sg-v2",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.34,ease:"power2.out"}},1.36);
-    tl.fromTo("#sg-c",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.68,ease:"power1.inOut"}},1.68);
-    tl.fromTo("#sg-g",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.42,ease:"power2.out"}},2.38);
-    tl.fromTo("#f-nm",{{clipPath:"inset(0% 100% 0% 0%)",opacity:0}},{{clipPath:"inset(0% 0% 0% 0%)",opacity:1,duration:.75,ease:"power2.inOut"}},2.35);
-    tl.fromTo("#f-ad",{{opacity:0}},{{opacity:1,duration:.6}},2.85);
-    tl.fromTo("#f-dv",{{scaleX:0}},{{scaleX:1,duration:.7,ease:"power3.inOut"}},2.95);
-{fade('.fx',3.1,.6,16,.1)}    tl.to("#f-btn",{{scale:.97,duration:.12,ease:"power2.in"}},4.85);
-    tl.to("#f-btn",{{scale:1,duration:.4,ease:"power3.out"}},4.97);
-    tl.to("#f-b1",{{opacity:0,duration:.18}},4.95);
-    tl.to("#f-b2",{{opacity:1,duration:.3}},5.05);""",
+f"""    tl.fromTo("#f-bg",{{opacity:0}},{{opacity:1,duration:1.0,ease:"sine.inOut"}},0);
+    tl.fromTo("#f-ln",{{opacity:0}},{{opacity:1,duration:1.4,ease:"sine.inOut"}},.8);
+    tl.fromTo("#f-card",{{opacity:0,y:36}},{{opacity:1,y:0,duration:1.2,ease:"sine.out"}},.55);
+    tl.fromTo("#sg-v1",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.58,ease:"power1.inOut"}},1.3);
+    tl.fromTo("#sg-v2",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.34,ease:"power2.out"}},1.86);
+    tl.fromTo("#sg-c",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.68,ease:"power1.inOut"}},2.18);
+    tl.fromTo("#sg-g",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.5,ease:"power2.out"}},2.88);
+    tl.fromTo("#f-nm",{{opacity:0,y:10}},{{opacity:1,y:0,duration:1.1,ease:"sine.out"}},3.05);
+    tl.fromTo("#f-ad",{{opacity:0,y:10}},{{opacity:1,y:0,duration:1.1,ease:"sine.out"}},3.85);
+    tl.fromTo("#f-dv",{{scaleX:0,opacity:0}},{{scaleX:1,opacity:1,duration:1.2,ease:"sine.inOut"}},4.4);
+    tl.fromTo(".fx",{{opacity:0,y:12}},{{opacity:1,y:0,duration:1.1,ease:"sine.out",stagger:.4}},4.8);
+    tl.to("#f-btn",{{scale:.975,duration:.18,ease:"sine.in"}},7.95);
+    tl.to("#f-btn",{{scale:1,duration:.5,ease:"sine.out"}},8.13);
+    tl.to("#f-b1",{{opacity:0,duration:.35,ease:"sine.inOut"}},8.05);
+    tl.to("#f-b2",{{opacity:1,duration:.5,ease:"sine.inOut"}},8.3);""",
 "@font-face{font-family:'PlayR';src:url('assets/fonts/PlayfairDisplay.ttf');font-weight:400 900;}")
 # ================= LEGENDAS =================
 groups, cur = [], []
@@ -347,10 +349,10 @@ for gi, g in enumerate(groups):
         cap_js += f'    tl.fromTo(".g{gi}w{wi}",{{opacity:.45}},{{opacity:1,duration:.1}},{x["s"]:.3f});\n'
     cap_js += f'    tl.to("#g{gi}",{{opacity:0,duration:.12}},{e:.3f});\n'
 scene("captions", cap_html, "    gsap.set('.cg',{opacity:0});\n" + cap_js,
-      f".cg{{position:absolute;left:130px;right:130px;top:{CAP_Y}px;text-align:center;font-family:'MontserratV';font-weight:800;font-size:54px;letter-spacing:.005em;line-height:1.12;color:{CREAM};text-shadow:0 2px 0 rgba(0,0,0,.3),0 4px 20px rgba(0,0,0,.8);}}")
+      f".cg{{position:absolute;left:130px;right:130px;top:{CAP_Y}px;text-align:center;font-family:'MontserratV';font-weight:800;font-size:54px;letter-spacing:.005em;line-height:1.12;color:{CREAM};text-shadow:0 2px 0 rgba(0,0,0,.4),0 0 10px rgba(0,0,0,.55),0 4px 22px rgba(0,0,0,.85);}}")
 
 # ================= ÍNDICE =================
-hosts = "\n".join(f'      <div id="{c}" data-composition-id="{c}" data-composition-src="compositions/{c}.html" data-start="{a}" data-duration="{round(b-a,3)}" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>' for c, a, b in S)
+hosts = "\n".join(f'      <div id="{c}" data-composition-id="{c}" data-composition-src="compositions/{c}.html" data-start="{a}" data-duration="{round(b-a,3)}" data-track-index="{3 if c=='final' else 2}" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:{6 if c=='final' else 5}"></div>' for c, a, b in S)
 idx = f"""<!doctype html>
 <html lang="pt-BR" data-resolution="portrait" data-composition-variables='[{{"id":"instagram","type":"string","label":"Instagram","default":"@viniciuscaesar_"}},{{"id":"whatsapp","type":"string","label":"WhatsApp","default":"(82) 99129-4358"}}]'>
   <head>
@@ -362,7 +364,7 @@ idx = f"""<!doctype html>
       #root{{position:relative;width:100%;height:100%;overflow:hidden;}}
       #footage{{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;}}
       #leak{{position:absolute;left:-2000px;top:-200px;width:900px;height:2400px;background:linear-gradient(90deg,transparent,rgba(255,200,90,.22),rgba(255,236,200,.3),rgba(255,200,90,.22),transparent);}}
-      #dim{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 36%,rgba(0,0,0,0) 62%,rgba(0,0,0,.45) 100%);}}
+      #dim{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,0) 34%,rgba(0,0,0,0) 74%,rgba(0,0,0,.10) 100%);}}
     </style>
   </head>
   <body>
