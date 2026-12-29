@@ -1,0 +1,15 @@
+const {chromium}=require('playwright'),fs=require('fs'),D=__dirname;
+const b64=(p,m)=>`data:${m};base64,`+fs.readFileSync(p).toString('base64'),F=D+'/../proj/assets/fonts/';
+const ig=`<svg style="position:static" width="58" height="58" viewBox="0 0 24 24"><defs><radialGradient id="g" cx="30%" cy="107%" r="150%"><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6.2" fill="url(#g)"/><g fill="none" stroke="#fff" stroke-width="1.7"><rect x="4.6" y="4.6" width="14.8" height="14.8" rx="4.4"/><circle cx="12" cy="12" r="3.5"/></g><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg>`;
+const html=`<style>@font-face{font-family:PF;src:url(${b64(F+'PlayfairDisplay.ttf','font/ttf')});font-weight:400 900}@font-face{font-family:PI;font-style:italic;src:url(${b64(F+'PlayfairDisplay-Italic.ttf','font/ttf')});font-weight:400 900}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;position:relative;overflow:hidden;color:#1D1A14;background:radial-gradient(90% 60% at 50% 40%,#F8F3E8,#E9DFCA);font-family:Inter}
+div,svg,img{position:absolute}.c{left:0;width:1080px;text-align:center;white-space:nowrap}</style>
+<svg width="1080" height="1920" fill="none" stroke="#D9A63A" stroke-width="8" stroke-linecap="round"><path d="M-20 1180C90 1120 120 860 300 800S900 760 1100 620"/></svg>
+<div class="c" style="top:262px;display:flex;gap:18px;justify-content:center;align-items:center;font-weight:700;font-size:44px;letter-spacing:-.015em">${ig}Vídeo novo no Reels</div>
+<div class="c" style="top:336px;font-family:PF;font-weight:800;font-size:112px;letter-spacing:-.025em;line-height:1.05">Três datas que você</div>
+<div class="c" style="top:458px;font-family:PI;font-style:italic;font-weight:700;font-size:104px;letter-spacing:-.015em;line-height:1.05;color:#A8781C">precisa guardar</div>
+<div style="left:235px;top:622px;width:610px;height:813px;border-radius:44px;overflow:hidden;transform:rotate(-2.5deg);border:8px solid #FFFDF7;box-shadow:0 40px 90px rgba(60,42,8,.36)"><img src="${b64(D+'/capa_1386.png','image/png')}" style="width:594px;left:0;top:-134px"></div>
+<div style="left:768px;top:1140px;width:150px;height:150px;border-radius:50%;background:#D9A63A;border:7px solid #FFFDF7;box-shadow:0 18px 40px rgba(60,42,8,.35)"><svg style="left:0;top:0" width="136" height="136" viewBox="0 0 136 136"><path d="M54 42v52l44-26z" fill="#1D1A14" stroke="#1D1A14" stroke-width="7" stroke-linejoin="round"/></svg></div>
+<div class="c" style="top:1474px;font-weight:700;font-size:42px;letter-spacing:-.015em">Toque para assistir</div>
+<svg width="1080" height="1920" fill="none" stroke="#1D1A14" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M540 1536v34M524 1556l16 16 16-16"/></svg>`;
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({path:D+'/story.png'});await b.close()})();
