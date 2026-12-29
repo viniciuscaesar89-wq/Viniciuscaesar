@@ -93,8 +93,8 @@ a,d=add("hook",0,2.67)
 fs=fit("CONGELADO",930,300,800)
 flakes="".join(f'<div class="fl ab" style="left:{(i*197+60)%1040}px;top:{(i*331)%1500}px;width:{4+i%4*2}px;height:{4+i%4*2}px;border-radius:50%;background:rgba(225,240,255,.75)"></div>' for i in range(26))
 scene("hook",f"""    <div class="ab" id="ice" style="width:1080px;height:1920px;box-shadow:inset 0 0 220px 60px rgba(190,220,245,.34)"></div>{flakes}
-    <div class="c lab" style="top:360px;font-size:34px">{W("O SEU PRECATÓRIO PODE SER","h1")}</div>
-    <div class="c H" style="top:{base_c(fs,655)}px;font-size:{fs}px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.55))">{W("CONGELADO","hb",True,True)}</div>
+    <div class="c lab" style="top:{base_c(fs,596)-58}px;font-size:34px">{W("O SEU PRECATÓRIO PODE SER","h1")}</div>
+    <div class="c H" style="top:{base_c(fs,596)}px;font-size:{fs}px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.55))">{W("CONGELADO","hb",True,True)}</div>
     <div class="c it" id="hz" style="top:{CAP_Y-14}px;font-size:92px;font-weight:700;color:{CREAM};text-shadow:0 6px 28px rgba(0,0,0,.8)">sem prazo</div>""",
 f"""    tl.set("#ice,.fl,#hz",{{opacity:0}},0);
     tl.fromTo(".h1",{{opacity:.001,y:8}},{{opacity:1,y:0,duration:.3,ease:"power3.out",stagger:.07}},0.02);
@@ -108,7 +108,7 @@ f"""    tl.set("#ice,.fl,#hz",{{opacity:0}},0);
 # 2 A MESA
 a,d=add("mesa",2.67,5.93); L=lambda t:t-a
 def node(i,x,icon,lab): return f'''<div class="nd" id="nd{i}" style="position:absolute;left:{x}px;top:48px;width:300px;text-align:center"><div style="width:132px;height:132px;margin:0 auto 22px;border-radius:50%;border:1.5px solid rgba(233,185,73,.6);display:flex;align-items:center;justify-content:center;background:rgba(233,185,73,.06)">{icon}</div><div class="lab" style="font-size:30px;letter-spacing:.14em">{lab}</div></div>'''
-scene("mesa",f"""    <div class="panel" id="ms" style="left:70px;top:290px;width:940px;height:330px">
+scene("mesa",f"""    <div class="panel" id="ms" style="left:70px;top:280px;width:940px;height:330px">
       {node(0,60,ico(BUILD,72),"QUEM DEVE")}{node(1,580,ico(TABLE,72),"QUEM DECIDE")}
       <div class="ab" id="ml" style="left:300px;top:112px;width:340px;height:3px;background:{GOLD};transform-origin:0 50%"></div>
       <div class="c it" id="mt" style="top:246px;font-size:46px;color:{CREAM}">mesma mesa</div>
@@ -118,7 +118,7 @@ panel_in('#ms')+f'    tl.set(".nd,#mt",{{opacity:0}},0);\n'+fade('#nd0',.12,.5)+
 # 3 O QUE É
 a,d=add("prec",7.27,13.80); L=lambda t:t-a
 def row(cls,i,y,lab,h=72,last=False): return f'''<div class="{cls} ab" id="{cls}{i}" style="left:46px;top:{y}px;width:848px;height:{h}px;display:flex;align-items:center;gap:22px;border-bottom:{'none' if last else '1px solid rgba(244,237,224,.12)'}">{check_svg(20+i,40)}<span style="font:500 37px 'Inter';color:{CREAM};white-space:nowrap">{lab}</span></div>'''
-scene("prec",f"""    <div class="panel" id="pr" style="left:70px;top:275px;width:940px;height:360px">
+scene("prec",f"""    <div class="panel" id="pr" style="left:70px;top:238px;width:940px;height:360px">
       <div class="lab" style="position:absolute;left:46px;top:38px;color:{GOLD}">PRECATÓRIO</div>
       <div class="it" id="pd" style="position:absolute;left:46px;top:92px;font-size:55px;color:{CREAM}">o dinheiro que o governo te deve</div>
       <div class="hair ab" id="ph" style="left:46px;top:188px;width:848px"></div>
@@ -130,7 +130,7 @@ panel_in('#pr')+'    tl.set(".pi,#pd",{opacity:0},0);\n'+soft('#pd',L(8.31),.7)+
 a,d=add("fila",13.80,17.93); L=lambda t:t-a
 PER='<circle cx="12" cy="7.500" r="3.600"/><path d="M4.800 20c.6-4.400 3.300-6.600 7.200-6.600s6.600 2.200 7.200 6.600"/>'
 def per(i,g): return f'<div class="pp" style="width:84px;text-align:center"><svg width="{76 if g else 62}" height="{76 if g else 62}" viewBox="0 0 24 24" fill="{GOLD if g else "none"}" stroke="{GOLD if g else "rgba(244,237,224,.55)"}" stroke-width="1.500">{PER}</svg></div>'
-scene("fila",f"""    <div class="panel" id="fp" style="left:70px;top:275px;width:940px;height:350px;overflow:hidden">
+scene("fila",f"""    <div class="panel" id="fp" style="left:70px;top:244px;width:940px;height:350px;overflow:hidden">
       <div style="position:absolute;left:46px;top:32px;display:flex;align-items:center;gap:18px" id="fo">{check_svg(30,40)}<span style="font:500 37px 'Inter';color:{CREAM}">Valor no orçamento</span></div>
       <div class="hair ab" id="fh" style="left:46px;top:98px;width:848px"></div>
       <div class="lab ab" id="fl" style="left:46px;top:128px;font-size:30px;color:{GOLD}">FILA DE PAGAMENTO</div>
@@ -158,13 +158,13 @@ f"""    tl.set(".gn",{{opacity:0}},0);
 
 # 6 EC 143 (atrás)
 a,d=add("ec",22.60,26.43); L=lambda t:t-a
-f7=fit("143",700,350,800); r=""
+f7=fit("143",700,275,800); r=""
 for i,g in enumerate("143"):
     q="".join(f'<div class="acc" {"data-layout-ignore" if j<10 else ""} style="height:{f7}px">{k}</div>' for j,k in enumerate(list(range(10))+[int(g)]))
     r+=f'<span class="m" style="height:{f7}px;line-height:1;padding:0;margin:0"><span class="w r{i}" style="display:block">{q}</span></span>'
-scene("ec",f"""    <div class="c" style="top:270px"><span class="pill" id="ag"><span class="dot"></span>AGORA</span></div>
-    <div class="c lab" style="top:362px">{W("EMENDA CONSTITUCIONAL Nº","e1")}</div>
-    <div class="c H" style="top:{base_c(f7,712)}px;font-size:{f7}px;filter:drop-shadow(0 12px 34px rgba(0,0,0,.55))">{r}</div>""",
+scene("ec",f"""    <div class="c" style="top:246px"><span class="pill" id="ag"><span class="dot"></span>AGORA</span></div>
+    <div class="c lab" style="top:338px">{W("EMENDA CONSTITUCIONAL Nº","e1")}</div>
+    <div class="c H" style="top:{base_c(f7,598)}px;font-size:{f7}px;filter:drop-shadow(0 12px 34px rgba(0,0,0,.55))">{r}</div>""",
 '    tl.set(".e1,#ag,.r0,.r1,.r2",{opacity:0},0);\n'+soft('#ag',.05,.5)+lab_words('e1',3,[L(23.47),L(23.89),L(24.2)])+
 "".join(f'    tl.fromTo(".r{i}",{{y:0}},{{y:-{f7*10},duration:{.9+i*.18:.2f},ease:"expo.out"}},{L(24.25):.3f});\n' for i in range(3))+
 f"""    tl.fromTo(".r0,.r1,.r2",{{opacity:0}},{{opacity:1,duration:.25}},{L(24.25):.3f});
@@ -173,7 +173,7 @@ f"""    tl.fromTo(".r0,.r1,.r2",{{opacity:0}},{{opacity:1,duration:.25}},{L(24.2
 
 # 7 INCIDENTE
 a,d=add("inc",26.43,33.07); L=lambda t:t-a
-scene("inc",f"""    <div class="panel" id="ic" style="left:70px;top:285px;width:940px;height:340px;overflow:hidden">
+scene("inc",f"""    <div class="panel" id="ic" style="left:70px;top:275px;width:940px;height:340px;overflow:hidden">
       <div class="lab ab" id="i0" style="left:46px;top:40px;font-size:30px;color:rgba(244,237,224,.7)">MESMO DEPOIS DE TUDO ISSO</div>
       <div class="ab" id="i1" style="left:46px;top:92px;font:500 40px 'Inter';color:{CREAM};white-space:nowrap">O governo pode pedir uma revisão</div>
       <div class="hair ab" id="i2" style="left:46px;top:164px;width:848px"></div>
@@ -190,7 +190,7 @@ f"""    tl.to("#i6",{{opacity:1,duration:.2}},{L(29.9):.3f});
 
 # 8 SUSPENSO
 a,d=add("susp",33.07,36.63); L=lambda t:t-a
-scene("susp",f"""    <div class="panel" id="su" style="left:70px;top:300px;width:940px;height:300px">
+scene("susp",f"""    <div class="panel" id="su" style="left:70px;top:262px;width:940px;height:300px">
       <div class="lab ab" style="left:46px;top:42px;font-size:32px">PAGAMENTO</div>
       <div class="lab ab" id="s1" style="left:auto;right:46px;top:42px;font-size:32px;color:{GOLD}">SUSPENSO</div>
       <div class="ab" style="left:46px;top:116px;width:848px;height:14px;border-radius:7px;background:rgba(244,237,224,.13)"><div id="sb" style="width:58%;height:14px;border-radius:7px;background:{GRAD};transform-origin:0 50%"></div></div>
@@ -202,7 +202,7 @@ f'    tl.to("#sb",{{filter:"saturate(.15) brightness(.8)",duration:.4}},{L(35.95
 
 # 9 PRAZO EM BRANCO
 a,d=add("prazo",36.63,41.60); L=lambda t:t-a
-scene("prazo",f"""    <div class="panel" id="pz" style="left:70px;top:290px;width:940px;height:330px">
+scene("prazo",f"""    <div class="panel" id="pz" style="left:70px;top:260px;width:940px;height:330px">
       <div class="lab ab" style="left:46px;top:40px;color:{GOLD}">PRAZO DA SUSPENSÃO</div>
       <div class="hair ab" id="z0" style="left:46px;top:100px;width:848px"></div>
       <div class="ab" style="left:46px;top:130px;display:flex;gap:18px">{''.join(f'<div class="bx" style="width:92px;height:112px;border-radius:14px;border:1.500px dashed rgba(233,185,73,.55)"></div>' for _ in range(3))}</div>
@@ -215,24 +215,24 @@ panel_in('#pz')+'    tl.set(".bx,#z1,#z2,#cu",{opacity:0},0);\n'+hair('#z0',.3)+
 # 10 UM ANO, DOIS ANOS (atrás)
 a,d=add("anos",41.60,44.20); L=lambda t:t-a
 fa=fit("2 ANOS?",900,260,800); fb=fit("NINGUÉM SABE",950,240,800)
-scene("anos",f"""    <div class="c H" style="top:{base_c(fa,672)}px;font-size:{fa}px">{W("1 ANO?","y1",True,True)}</div>
-    <div class="c H" style="top:{base_c(fa,672)}px;font-size:{fa}px">{W("2 ANOS?","y2",True,True)}</div>
-    <div class="c H" style="top:{base_c(fb,640)}px;font-size:{fb}px">{W("NINGUÉM SABE","y3",True)}</div>""",
+scene("anos",f"""    <div class="c H" style="top:{base_c(fa,568)}px;font-size:{fa}px">{W("1 ANO?","y1",True,True)}</div>
+    <div class="c H" style="top:{base_c(fa,568)}px;font-size:{fa}px">{W("2 ANOS?","y2",True,True)}</div>
+    <div class="c H" style="top:{base_c(fb,566)}px;font-size:{fb}px">{W("NINGUÉM SABE","y3",True)}</div>""",
 rise('.y1',L(41.68),.5)+f'    tl.to(".y1",{{yPercent:-105,duration:.22,ease:"power2.in"}},{L(42.24):.3f});\n'+rise('.y2',L(42.44),.5)+f'    tl.to(".y2",{{yPercent:-105,duration:.22,ease:"power2.in"}},{L(43.08):.3f});\n'+rise('.y3',L(43.28),.5)+f'    tl.to(".y3",{{opacity:0,duration:.2}},{d-.21:.3f});')
 
 # 11 TRÊS DATAS
 a,d=add("datas",44.20,63.73); L=lambda t:t-a
 D3=[("Até 31/12","O pedido impede a entrada","na fila",46.6,49.31),("31/12 a 1º/2","Suspende quem já estava","na fila",51.8,54.91),("Publicação","União já pode travar","precatórios antigos",57.66,58.36)]
-rr="".join(f'''<div class="dr ab" id="dr{i}" style="left:0;top:{92+i*98}px;width:940px;height:98px">
-  <div class="ab db" id="db{i}" style="left:0;top:10px;width:5px;height:78px;border-radius:3px;background:{GOLD};transform-origin:50% 0"></div>
-  <div class="ab H acc" style="left:46px;top:27px;font-size:42px;padding-bottom:6px">{x}</div>
-  <div class="ab dt" id="dt{i}" style="left:392px;top:10px;font:500 34px/39px 'Inter';color:{CREAM};white-space:nowrap">{y}<br>{z}</div></div>''' for i,(x,y,z,_,_) in enumerate(D3))
+rr="".join(f'''<div class="dr ab" id="dr{i}" style="left:0;top:{90+i*91}px;width:940px;height:91px">
+  <div class="ab db" id="db{i}" style="left:0;top:8px;width:5px;height:74px;border-radius:3px;background:{GOLD};transform-origin:50% 0"></div>
+  <div class="ab H acc" style="left:46px;top:21px;font-size:42px;padding-bottom:6px">{x}</div>
+  <div class="ab dt" id="dt{i}" style="left:392px;top:6px;font:500 34px/39px 'Inter';color:{CREAM};white-space:nowrap">{y}<br>{z}</div></div>''' for i,(x,y,z,_,_) in enumerate(D3))
 js=panel_in('#dp')+'    tl.set(".dr,.dt,.db",{opacity:0},0);\n'+rise('.d0',L(44.3),.7)+hair('#dh',.5)
 for i,(_,_,_,s,e) in enumerate(D3):
     js+=fade(f'#dr{i}',L(s),.5)+f'    tl.set("#db{i}",{{opacity:1}},{L(s):.3f});\n    tl.fromTo("#db{i}",{{scaleY:0}},{{scaleY:1,duration:.5,ease:"power3.out",immediateRender:false}},{L(s):.3f});\n'+fade(f'#dt{i}',L(e),.55,10)
     if i<2: js+=f'    tl.to("#dr{i}",{{opacity:.42,duration:.5}},{L(D3[i+1][3])-.05:.3f});\n'
 js+=f'    tl.to("#dr0,#dr1",{{opacity:1,duration:.5}},{L(61.9):.3f});\n'+panel_out('#dp',d)
-scene("datas",f"""    <div class="panel" id="dp" style="left:70px;top:255px;width:940px;height:392px;overflow:hidden">
+scene("datas",f"""    <div class="panel" id="dp" style="left:70px;top:215px;width:940px;height:368px;overflow:hidden">
       <div class="lab ab" style="left:46px;top:30px;color:{GOLD}">{W("GUARDE ESTAS 3 DATAS","d0",True)}</div>
       <div class="hair ab" id="dh" style="left:46px;top:84px;width:848px"></div>{rr}
     </div>""",js)
@@ -240,7 +240,7 @@ scene("datas",f"""    <div class="panel" id="dp" style="left:70px;top:255px;widt
 # 12 OAB > STF
 a,d=add("stf",63.73,71.13); L=lambda t:t-a
 def st(i,x,w,t): return f'<div class="sn ab" id="sn{i}" style="left:{x}px;top:112px;width:{w}px;height:104px;border-radius:18px;border:1.500px solid rgba(233,185,73,.6);background:rgba(233,185,73,.07);display:flex;align-items:center;justify-content:center"><span class="H" style="font-size:{44 if i<2 else 36}px;line-height:1.050;text-align:center;color:{CREAM if i<2 else GOLD}">{t}</span></div>'
-scene("stf",f"""    <div class="panel" id="sf" style="left:70px;top:290px;width:940px;height:330px">
+scene("stf",f"""    <div class="panel" id="sf" style="left:70px;top:244px;width:940px;height:330px">
       <div class="lab ab" style="left:46px;top:40px;font-size:30px;color:{GOLD}">AÇÃO CONTRA A EMENDA</div>
       {st(0,46,190,'OAB')}{st(1,316,190,'STF')}{st(2,586,308,'Julgamento<br>final')}
       <div class="ab" id="a0" style="left:246px;top:163px;width:60px;height:2px;background:{GOLD};transform-origin:0 50%"></div><div class="ab" id="a1" style="left:516px;top:163px;width:60px;height:2px;background:{GOLD};transform-origin:0 50%"></div>
@@ -251,8 +251,8 @@ panel_in('#sf')+'    tl.set(".sn,#sx",{opacity:0},0);\n'+fade('#sn0',L(63.9),.5)
 # 13 VALENDO HOJE (atrás)
 a,d=add("vale",71.13,74.23); L=lambda t:t-a
 fv=fit("VALENDO",930,280,800)
-scene("vale",f"""    <div class="c lab" style="top:{base_c(fv,665)-54}px;font-size:34px">{W("A REGRA JÁ ESTÁ","v1")}</div>
-    <div class="c H" style="top:{base_c(fv,665)}px;font-size:{fv}px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.5))">{W("VALENDO","v2",True,True)}</div>
+scene("vale",f"""    <div class="c lab" style="top:{base_c(fv,592)-54}px;font-size:34px">{W("A REGRA JÁ ESTÁ","v1")}</div>
+    <div class="c H" style="top:{base_c(fv,592)}px;font-size:{fv}px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.5))">{W("VALENDO","v2",True,True)}</div>
     <div class="c it" id="vh" style="top:{CAP_Y-14}px;font-size:96px;font-weight:700;color:{CREAM};text-shadow:0 6px 28px rgba(0,0,0,.8)">hoje</div>""",
 '    tl.set(".v1,#vh",{opacity:0},0);\n'+lab_words('v1',4,[L(71.85),L(71.97),L(72.27),L(72.49)])+rise('.v2',L(72.6),.8)+soft('#vh',L(73.4),.4)+f'    tl.to(".v2",{{yPercent:105,duration:.3,ease:"power3.in"}},{d-.31:.3f});\n    tl.to(".v1,#vh",{{opacity:0,duration:.2}},{d-.21:.3f});')
 
@@ -260,7 +260,7 @@ scene("vale",f"""    <div class="c lab" style="top:{base_c(fv,665)-54}px;font-si
 a,d=add("salva",74.23,80.50); L=lambda t:t-a
 BM='M6 3.500h12v17l-6-4.500-6 4.500z'; PL='M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z'
 def act(i,x,p,t,s): return f'''<div class="ac ab" id="ac{i}" style="left:{x}px;top:44px;width:400px;text-align:center"><svg width="104" height="104" viewBox="0 0 24 24" stroke="{GOLD}" stroke-width="1.300" stroke-linejoin="round" stroke-linecap="round"><path d="{p}" fill="none"/><path id="af{i}" d="{p}" fill="{GOLD}" stroke="none"/></svg><div class="H" style="font-size:46px;margin-top:20px;color:{CREAM}">{t}</div><div style="font:500 31px/38px 'Inter';margin-top:12px;color:rgba(244,237,224,.8)">{s}</div></div>'''
-scene("salva",f"""    <div class="panel" id="sa" style="left:70px;top:280px;width:940px;height:350px">
+scene("salva",f"""    <div class="panel" id="sa" style="left:70px;top:240px;width:940px;height:350px">
       {act(0,40,BM,'Salve','para rever<br>as datas')}{act(1,500,PL,'Envie','para quem espera<br>um precatório')}
       <div class="ab" id="sv" style="left:469px;top:60px;width:1.500px;height:230px;background:linear-gradient(180deg,transparent,rgba(233,185,73,.6),transparent)"></div>
     </div>""",
@@ -291,8 +291,8 @@ scene("final", f"""    <div id="f-bg" class="ab" style="width:1080px;height:1920
       <div class="ab" style="left:36px;top:36px;width:918px;height:1089px;border-radius:459px 459px 28px 28px;border:1.500px solid rgba(196,158,78,.55)"></div>
       <svg class="ab" style="left:205px;top:150px;overflow:visible" width="550" height="345" viewBox="0 0 550 345"><defs>{mk}</defs>{im_}</svg>
       <img class="ab" id="f-nm" src="{LG['nome']}" style="left:105px;top:507px;width:780px;height:95px">
-      <div class="ab" id="f-ad" style="left:40px;top:612px;width:910px;height:44px;display:flex;align-items:center;justify-content:center;gap:22px"><i style="width:62px;height:2px;background:linear-gradient(90deg,transparent,#B48943)"></i><span style="font-family:'MontserratV';font-weight:500;font-size:32px;letter-spacing:.24em;margin-right:-.24em;color:#A87B33;white-space:nowrap">ADVOGADO E ESPECIALISTA</span><i style="width:62px;height:2px;margin-left:.24em;background:linear-gradient(270deg,transparent,#B48943)"></i></div>
-      <div class="ab" id="f-dv" style="left:85px;top:716px;width:820px;height:1.500px;background:linear-gradient(90deg,transparent,{OURO} 15%,{OURO} 85%,transparent)"></div>
+      <div class="ab" id="f-ad" style="left:40px;top:606px;width:910px;text-align:center;font-family:'MontserratV';font-weight:600;font-size:35px;line-height:45px;color:#94691F;white-space:nowrap">Especialista na compra, venda e<br>compensação tributária de precatórios</div>
+      <div class="ab" id="f-dv" style="left:85px;top:722px;width:820px;height:1.500px;background:linear-gradient(90deg,transparent,{OURO} 15%,{OURO} 85%,transparent)"></div>
       <div class="ab fx" style="left:0;top:752px;width:990px;text-align:center;font:700 31px 'Inter';letter-spacing:.2em;color:#80600F">ATENDIMENTO DIRETO</div>
       <div class="ab fx" style="left:0;top:800px;width:990px;text-align:center;font-family:'PlayR';font-weight:700;font-size:70px;line-height:1.200;color:{TEAL};font-variant-numeric:lining-nums">(82) 99129-4358</div>
       <div class="ab fx" id="f-btn" style="left:165px;top:914px;width:660px;height:100px;border-radius:50px;background:{TEAL};box-shadow:0 14px 34px rgba(6,59,64,.3)">
@@ -304,17 +304,17 @@ scene("final", f"""    <div id="f-bg" class="ab" style="width:1080px;height:1920
 f"""    tl.fromTo("#f-bg",{{clipPath:"circle(0% at 50% 45%)"}},{{clipPath:"circle(150% at 50% 45%)",duration:.8,ease:"power3.inOut"}},0);
     tl.fromTo("#f-ln",{{opacity:0}},{{opacity:1,duration:1}},.6);
     tl.fromTo("#f-card",{{opacity:0,y:70}},{{opacity:1,y:0,duration:.9,ease:"expo.out"}},.3);
-    tl.fromTo("#sg-v1",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.85,ease:"power1.inOut"}},.9);
-    tl.fromTo("#sg-v2",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.5,ease:"power2.out"}},1.72);
-    tl.fromTo("#sg-c",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:1.0,ease:"power1.inOut"}},2.22);
-    tl.fromTo("#sg-g",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.6,ease:"power2.out"}},3.3);
-    tl.fromTo("#f-nm",{{clipPath:"inset(0% 100% 0% 0%)",opacity:0}},{{clipPath:"inset(0% 0% 0% 0%)",opacity:1,duration:.9,ease:"power2.inOut"}},3.25);
-    tl.fromTo("#f-ad",{{opacity:0}},{{opacity:1,duration:.6}},3.8);
-    tl.fromTo("#f-dv",{{scaleX:0}},{{scaleX:1,duration:.7,ease:"power3.inOut"}},3.8);
-{fade('.fx',3.95,.6,16,.1)}    tl.to("#f-btn",{{scale:.97,duration:.12,ease:"power2.in"}},5.55);
-    tl.to("#f-btn",{{scale:1,duration:.4,ease:"power3.out"}},5.67);
-    tl.to("#f-b1",{{opacity:0,duration:.18}},5.65);
-    tl.to("#f-b2",{{opacity:1,duration:.3}},5.75);""",
+    tl.fromTo("#sg-v1",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.58,ease:"power1.inOut"}},.8);
+    tl.fromTo("#sg-v2",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.34,ease:"power2.out"}},1.36);
+    tl.fromTo("#sg-c",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.68,ease:"power1.inOut"}},1.68);
+    tl.fromTo("#sg-g",{{strokeDashoffset:100.5}},{{strokeDashoffset:0,duration:.42,ease:"power2.out"}},2.38);
+    tl.fromTo("#f-nm",{{clipPath:"inset(0% 100% 0% 0%)",opacity:0}},{{clipPath:"inset(0% 0% 0% 0%)",opacity:1,duration:.75,ease:"power2.inOut"}},2.35);
+    tl.fromTo("#f-ad",{{opacity:0}},{{opacity:1,duration:.6}},2.85);
+    tl.fromTo("#f-dv",{{scaleX:0}},{{scaleX:1,duration:.7,ease:"power3.inOut"}},2.95);
+{fade('.fx',3.1,.6,16,.1)}    tl.to("#f-btn",{{scale:.97,duration:.12,ease:"power2.in"}},4.85);
+    tl.to("#f-btn",{{scale:1,duration:.4,ease:"power3.out"}},4.97);
+    tl.to("#f-b1",{{opacity:0,duration:.18}},4.95);
+    tl.to("#f-b2",{{opacity:1,duration:.3}},5.05);""",
 "@font-face{font-family:'PlayR';src:url('assets/fonts/PlayfairDisplay.ttf');font-weight:400 900;}")
 # ================= LEGENDAS =================
 groups, cur = [], []

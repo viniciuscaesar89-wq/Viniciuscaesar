@@ -21,7 +21,7 @@ def run(k):
     ev,em=enc(f'seg/v{k:02d}.mp4','bgr24','13'),enc(f'seg/m{k:02d}.mp4','gray','10')
     yy=np.linspace(0,1,H,dtype=np.float32)[:,None];xx=np.linspace(-1,1,W,dtype=np.float32)[None]
     vig=1-.28*np.clip(xx**2*.6+(yy*2-1)**2*.6,0,1)
-    push=any(abs(p-f0/30)<.45 for p in PUSH);prev=None;n=0
+    push=any(abs(p-f0/30)<.45 for p in PUSH);prev=None;top=None;n=0
     while True:
         b=dec.stdout.read(720*1280*3)
         if len(b)<720*1280*3: break
@@ -39,6 +39,11 @@ def run(k):
         M=np.clip(M,0,1);o/=255
         # fundo mais escuro e quente; pessoa preservada
         wide=cv2.GaussianBlur(cv2.erode(M,np.ones((9,9),np.uint8)),(0,0),2.2)
+        # cabelo: transição larga e estável, por dentro do contorno, sem serrilhado
+        q=cv2.resize(M,(270,480),interpolation=cv2.INTER_AREA);rw=(q>.4).sum(1)>8;tp=float(np.argmax(rw))*4 if rw.any() else 640.
+        top=tp if top is None or n<2 else .8*top+.2*tp
+        q=cv2.GaussianBlur(cv2.erode(q,np.ones((9,9),np.uint8)),(0,0),4.5);q=cv2.resize(q,(W,H),interpolation=cv2.INTER_CUBIC)
+        k_=np.clip((np.arange(H,dtype=np.float32)-(top+70))/90,0,1)[:,None];wide=q*(1-k_)+wide*k_
         bg=o*np.float32([.40,.46,.52]);bg=np.minimum(bg,.36+bg*.15)
         pe=np.clip((o-.5)*1.07+.505,0,1)*np.float32([.96,1,1.03])
         o=(bg*(1-wide[...,None])+pe*wide[...,None])*vig[...,None]
